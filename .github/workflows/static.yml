@@ -5,6 +5,10 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  # Fired by the jimmy_in_the_house_website repo whenever it changes, so the
+  # /jimmy-in-the-house/ section redeploys without touching this repo.
+  repository_dispatch:
+    types: [jimmy-updated]
 
 permissions:
   contents: read
@@ -29,6 +33,18 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
+
+      # Jimmy in the House lives in its own repo but is served from this site
+      # at /jimmy-in-the-house/. Pull its latest master into that folder.
+      - name: Pull in Jimmy in the House
+        uses: actions/checkout@v7
+        with:
+          repository: tmoessing/jimmy_in_the_house_website
+          ref: master
+          path: jimmy-in-the-house
+
+      - name: Strip repo-only files from Jimmy
+        run: rm -rf jimmy-in-the-house/.git jimmy-in-the-house/.github jimmy-in-the-house/.vscode jimmy-in-the-house/CNAME
 
       # Regenerate meals/data/meals.json from the recipe .md files, so adding a
       # recipe never requires running the build by hand. Problems in a recipe
