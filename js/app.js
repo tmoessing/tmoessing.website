@@ -17,6 +17,9 @@ export function initApp() {
         const title = document.querySelector('.profile-title');
         const titleHTML = title?.dataset[`${mode}Title`];
         if (titleHTML) title.innerHTML = titleHTML;
+
+        // The mobile quick links differ per mode (CSS shows .professional-action or .personal-action)
+        document.body.dataset.profileMode = mode;
     };
 
     // Export functions to window for HTML onclick attributes
