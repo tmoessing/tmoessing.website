@@ -246,14 +246,72 @@ export class ContentLoader {
             });
         };
 
-        const jumpToPicks = (tag) => {
-            const tagU = (tag || 'All').toUpperCase();
+        // Highlights a chip and the matching sidebar sub-link. Skips work when nothing changed.
+        let activePickTag = null;
+        const setActivePick = (tagU) => {
+            if (tagU === activePickTag) return;
+            activePickTag = tagU;
             this.styleFilterChips(filterBar, tagU);
-
-            // Highlight the matching sidebar sub-link
             document.querySelectorAll('.nav-sublink[data-pick-tag]').forEach(link => {
                 link.classList.toggle('active', link.dataset.pickTag === tagU);
             });
+        };
+
+        // --- Scroll-spy: light up the chip for the section being read ---
+        // While a chip click is smooth-scrolling, the spy waits; otherwise the highlight
+        // would flicker through every section on the way.
+        let spyPaused = false;
+        let spyResumeTimer;
+        const spy = () => {
+            if (spyPaused) return;
+            // Only while the picks list is on screen
+            if (libraryResultsContainer.offsetParent === null) return;
+            const groups = libraryResultsContainer.querySelectorAll('.library-group');
+            if (!groups.length) return;
+
+            // A section is "current" once its header reaches the sticky chip bar
+            const barBottom = parseFloat(getComputedStyle(picksSection).getPropertyValue('--below-filter-bar')) || 0;
+            const line = barBottom + 24;
+            let current = 'ALL';
+            groups.forEach(g => {
+                if (g.getBoundingClientRect().top <= line) current = g.dataset.tag;
+            });
+            // The last sections can't reach the bar, so the bottom of the page counts as the last one
+            const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+            if (atBottom && current !== 'ALL') current = groups[groups.length - 1].dataset.tag;
+            setActivePick(current);
+        };
+        // After a chip jump the clicked chip stays lit (it may not line up exactly, e.g. TECH at the
+        // bottom of the page); the spy takes over again on the next real scroll.
+        const resumeSpy = () => {
+            clearTimeout(spyResumeTimer);
+            spyPaused = false;
+        };
+        let spyFrame = 0;
+        const onSpyScroll = () => {
+            if (spyFrame) return;
+            spyFrame = requestAnimationFrame(() => { spyFrame = 0; spy(); });
+        };
+        // The user grabbing the page ends a chip jump early
+        const onUserScroll = () => resumeSpy();
+
+        // The picks section can be re-rendered, so drop the previous listeners first
+        this.picksSpyCleanup?.();
+        window.addEventListener('scroll', onSpyScroll, { passive: true });
+        window.addEventListener('scrollend', resumeSpy);
+        window.addEventListener('wheel', onUserScroll, { passive: true });
+        window.addEventListener('touchstart', onUserScroll, { passive: true });
+        this.picksSpyCleanup = () => {
+            window.removeEventListener('scroll', onSpyScroll);
+            window.removeEventListener('scrollend', resumeSpy);
+            window.removeEventListener('wheel', onUserScroll);
+            window.removeEventListener('touchstart', onUserScroll);
+            clearTimeout(spyResumeTimer);
+        };
+
+        const jumpToPicks = (tag) => {
+            const tagU = (tag || 'All').toUpperCase();
+            setActivePick(tagU);
 
             const target = tagU === 'ALL'
                 ? null
@@ -264,6 +322,14 @@ export class ContentLoader {
                 const top = target
                     ? target.getBoundingClientRect().top + window.scrollY - parseFloat(getComputedStyle(target).scrollMarginTop || 0)
                     : 0;
+                const maxTop = document.documentElement.scrollHeight - window.innerHeight;
+                // Already there: no scroll will happen, so no scrollend either
+                if (Math.abs(Math.min(top, maxTop) - window.scrollY) < 2) return;
+
+                spyPaused = true;
+                // Fallback for browsers without the scrollend event
+                clearTimeout(spyResumeTimer);
+                spyResumeTimer = setTimeout(resumeSpy, 1200);
                 window.scrollTo({ top, behavior: 'smooth' });
             });
         };
