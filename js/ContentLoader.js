@@ -178,22 +178,17 @@ export class ContentLoader {
         libraryResultsContainer.className = 'personal-sub-view';
         picksSection.appendChild(libraryResultsContainer);
 
-        const renderFilteredLibrary = (filterTag) => {
+        // Every tag gets its own section; the chips jump to a section instead of filtering.
+        const renderLibrary = () => {
             libraryResultsContainer.innerHTML = '';
 
-            const filtered = filterTag === 'All' 
-                ? libraryItems 
-                : libraryItems.filter(item => item.tags && item.tags.split(this.parser.TAG_SPLIT_REGEX).some(t => t.trim().toUpperCase() === filterTag.toUpperCase()));
-
             // Group by tag: a card with several tags shows up under each of them.
-            // When a tag is selected, only that tag's group is shown.
             const groups = {};
-            filtered.forEach(item => {
+            libraryItems.forEach(item => {
                 const itemTags = item.tags
                     ? [...new Set(item.tags.split(this.parser.TAG_SPLIT_REGEX).map(t => t.trim().toUpperCase()).filter(Boolean))]
                     : ['OTHER'];
-                const groupTags = filterTag === 'All' ? itemTags : [filterTag.toUpperCase()];
-                groupTags.forEach(tag => {
+                itemTags.forEach(tag => {
                     if (!groups[tag]) groups[tag] = [];
                     groups[tag].push(item);
                 });
@@ -225,6 +220,7 @@ export class ContentLoader {
                 // Each tag gets its own section so its header only sticks while that section is on screen
                 const groupSection = document.createElement('section');
                 groupSection.className = 'library-group';
+                groupSection.dataset.tag = tagName;
                 libraryResultsContainer.appendChild(groupSection);
 
                 // Centered header, coloured to match the tag's chip
@@ -248,15 +244,30 @@ export class ContentLoader {
                 });
                 groupSection.appendChild(groupContainer);
             });
+        };
 
-            this.styleFilterChips(filterBar, filterTag);
+        const jumpToPicks = (tag) => {
+            const tagU = (tag || 'All').toUpperCase();
+            this.styleFilterChips(filterBar, tagU);
 
             // Highlight the matching sidebar sub-link
             document.querySelectorAll('.nav-sublink[data-pick-tag]').forEach(link => {
-                link.classList.toggle('active', link.dataset.pickTag === filterTag.toUpperCase());
+                link.classList.toggle('active', link.dataset.pickTag === tagU);
+            });
+
+            const target = tagU === 'ALL'
+                ? null
+                : [...libraryResultsContainer.querySelectorAll('.library-group')].find(g => g.dataset.tag === tagU);
+            // Let any view switch / layout settle before scrolling. The offset is computed by hand
+            // because scrollIntoView lands too high under the sticky mobile top bar.
+            requestAnimationFrame(() => {
+                const top = target
+                    ? target.getBoundingClientRect().top + window.scrollY - parseFloat(getComputedStyle(target).scrollMarginTop || 0)
+                    : 0;
+                window.scrollTo({ top, behavior: 'smooth' });
             });
         };
-        this.filterPicks = renderFilteredLibrary;
+        this.filterPicks = jumpToPicks;
 
         libraryTags.forEach(tag => {
             const tagBtn = document.createElement('button');
@@ -280,7 +291,7 @@ export class ContentLoader {
             }
             
             tagBtn.onclick = () => {
-                renderFilteredLibrary(tag);
+                jumpToPicks(tag);
                 // replaceState keeps the URL shareable without triggering a hashchange re-render
                 const slug = tag.toLowerCase().replace(/\s+/g, '-');
                 history.replaceState(null, '', tag === 'All' ? '#/personal/sick-picks-and-plugs' : `#/personal/sick-picks-and-plugs/${slug}`);
@@ -319,7 +330,8 @@ export class ContentLoader {
         projectsSection.appendChild(gridContainer);
 
         // Initial render of library items
-        renderFilteredLibrary('All');
+        renderLibrary();
+        this.styleFilterChips(filterBar, 'All');
 
         // Projects below - Pulls from both Professional and Personal
         const allProjects = [
@@ -362,7 +374,7 @@ export class ContentLoader {
                 window.scrollToThreadsIfRequested?.(hash);
             } else if (hash.startsWith('#/personal')) {
                 window.switchPersonalView('picks', false);
-                if (typeof window.pickTagFromHash === 'function') renderFilteredLibrary(window.pickTagFromHash(hash));
+                if (typeof window.pickTagFromHash === 'function') jumpToPicks(window.pickTagFromHash(hash));
             }
         }
     }

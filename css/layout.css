@@ -127,6 +127,8 @@
 /* One wrapper per tag, so its sticky header lets go when the section ends */
 .library-group {
   margin-top: var(--spacing-xl);
+  /* Chip jumps land just under the sticky filter bar */
+  scroll-margin-top: calc(var(--below-filter-bar, 0px) + var(--spacing-sm));
 }
 
 .library-tag-header {
