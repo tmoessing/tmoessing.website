@@ -163,8 +163,14 @@
   .mobile-action-link.linkedin { color: #0077b5; }
   .mobile-action-link.facebook { color: #1877f2; }
   .mobile-action-link.threads { color: var(--text-primary); }
-  .mobile-action-text { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.1; }
-  .mobile-action-text small { font-size: 0.6rem; font-weight: 600; color: var(--text-muted); }
+  .mobile-action-text { display: flex; flex-direction: column; align-items: center; gap: 1px; line-height: 1; }
+  .mobile-action-text small {
+    font-size: 0.55rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
 
   /* Professional: Resume, Email, LinkedIn. Personal: Facebook, Threads, Email. */
   .mobile-action-link.personal-action { display: none; }
