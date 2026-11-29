@@ -129,4 +129,5 @@ why: It's proactive and suggests things for me. I don't have to prompt it.
 description: Nonprofit behind Home Assistant, ESPHome, Zigbee2MQTT, and more. It fights for smart homes built on privacy, choice, and sustainability, so your devices work locally and you stay in control.
 link: https://www.openhomefoundation.org/
 tags: TECH, PRIVACY
+image: assets/picks_and_plugs/open_home_foundation.png
 why: Your smart home should work for you, not for some company's cloud. Love that these projects are protected by a nonprofit.
