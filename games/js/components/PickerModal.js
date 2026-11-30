@@ -14,9 +14,8 @@
  * Respects prefers-reduced-motion (skips reel + confetti).
  */
 import { CATEGORIES, CORE_CATEGORIES } from "../../data/games.js";
-import { matchGame, sortGames, tagPill, placeholderDataURI, esc } from "../filters.js";
+import { matchGame, tagPill, placeholderDataURI, esc } from "../filters.js";
 import { icon } from "../icons.js";
-import { createGameCard } from "./GameCard.js";
 import { lockScroll, unlockScroll, openGameDetails } from "./GameDetailsModal.js";
 
 const PLAYER_NUMBERS = [
@@ -464,7 +463,6 @@ function runReel(matches, chosen) {
 
 function renderResult(game, matches) {
   const singleMatch = matches.length === 1;
-  const others = sortGames(matches.filter((g) => g.id !== game.id), "alpha");
   const cover = game.cover || placeholderDataURI(game.title);
   const fallback = placeholderDataURI(game.title);
   const tags = (game.tags || []).map(tagPill).join("");
@@ -488,19 +486,7 @@ function renderResult(game, matches) {
         </button>
         <button type="button" class="btn btn-outline" id="picker-close">Close</button>
       </div>
-    </div>
-    ${others.length ? `
-    <section class="picker-others" aria-label="Other matching games">
-      <h3 class="picker-others-title">Other options <span class="picker-others-count">${others.length}</span></h3>
-      <div class="games-grid picker-grid" id="picker-others-grid"></div>
-    </section>` : ""}`;
-
-  const othersGrid = content().querySelector("#picker-others-grid");
-  if (othersGrid) {
-    const frag = document.createDocumentFragment();
-    others.forEach((g) => frag.appendChild(createGameCard(g)));
-    othersGrid.appendChild(frag);
-  }
+    </div>`;
 
   content().querySelector("#picker-play-now").addEventListener("click", () => openGameDetails(game));
   content().querySelector("#picker-again").addEventListener("click", pickRandom);
