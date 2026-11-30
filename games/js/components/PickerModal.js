@@ -8,16 +8,15 @@
  *
  *   openPick(games)
  *     Picks a random game from `games` (whatever the library list currently
- *     shows), revealed via a shuffle-reel + confetti, with the other options
- *     listed below and a Pick Again button.
+ *     shows), revealed by a spinning prize wheel + confetti, then the game's full
+ *     details (links, how to play) with a Spin Again button.
  *
- * Respects prefers-reduced-motion (skips reel + confetti).
+ * Respects prefers-reduced-motion (skips the wheel + confetti).
  */
 import { CATEGORIES, CORE_CATEGORIES } from "../../data/games.js";
-import { matchGame, sortGames, tagPill, placeholderDataURI, esc } from "../filters.js";
+import { matchGame, esc } from "../filters.js";
 import { icon } from "../icons.js";
-import { createGameCard } from "./GameCard.js";
-import { lockScroll, unlockScroll, openGameDetails } from "./GameDetailsModal.js";
+import { lockScroll, unlockScroll, detailsHTML, wireDetails } from "./GameDetailsModal.js";
 
 const PLAYER_NUMBERS = [
   ["any", "Any"],
@@ -408,7 +407,7 @@ function wireFilters() {
   });
 }
 
-/* ---------- view: random pick (reel + reveal) ---------- */
+/* ---------- view: random pick (wheel + reveal) ---------- */
 
 function pickRandom() {
   const matches = pool;
@@ -424,86 +423,161 @@ function pickRandom() {
   runReel(matches, chosen);
 }
 
+/* ---------- spinning wheel ---------- */
+
+const WHEEL_MAX_SLICES = 12;
+const WHEEL_COLORS = ["#2563eb", "#7c3aed", "#db2777", "#dc2626", "#ea580c", "#16a34a", "#0891b2", "#4f46e5"];
+const SPIN_MS = 4600;
+
+const polar = (r, deg) => {
+  const rad = (deg * Math.PI) / 180;
+  return `${(r * Math.sin(rad)).toFixed(2)},${(-r * Math.cos(rad)).toFixed(2)}`;
+};
+
+const shortLabel = (t, max) => (t.length > max ? t.slice(0, max - 1).trimEnd() + "…" : t);
+
+/** Up to 12 slices: the chosen game plus random others, in shuffled order. */
+function wheelSlices(matches, chosen) {
+  const others = matches.filter((g) => g.id !== chosen.id);
+  for (let i = others.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [others[i], others[j]] = [others[j], others[i]];
+  }
+  const slices = [chosen, ...others.slice(0, WHEEL_MAX_SLICES - 1)];
+  for (let i = slices.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [slices[i], slices[j]] = [slices[j], slices[i]];
+  }
+  return slices;
+}
+
+function wheelSVG(slices) {
+  const n = slices.length;
+  const seg = 360 / n;
+  const R = 92;
+  const P = WHEEL_COLORS.length;
+  const fontSize = n <= 4 ? 9 : n <= 8 ? 7.5 : 6.5;
+  const maxChars = n <= 4 ? 13 : 16;
+
+  const parts = slices.map((g, i) => {
+    const a0 = i * seg;
+    const a1 = a0 + seg;
+    const mid = a0 + seg / 2;
+    // Never let the last slice match the first one's color.
+    const color = i === n - 1 && n > 1 && n % P === 1 ? WHEEL_COLORS[3] : WHEEL_COLORS[i % P];
+    const path = n === 1
+      ? `<circle r="${R}" fill="${color}"/>`
+      : `<path d="M0,0 L${polar(R, a0)} A${R},${R} 0 ${seg > 180 ? 1 : 0} 1 ${polar(R, a1)} Z" fill="${color}"/>`;
+    return `
+      <g class="wheel-slice" data-i="${i}">
+        ${path}
+        <text transform="rotate(${mid - 90})" x="${R - 8}" y="0" text-anchor="end" dominant-baseline="central"
+              font-size="${fontSize}">${esc(shortLabel(g.title, maxChars))}</text>
+      </g>`;
+  });
+
+  const pegs = slices
+    .map((_, i) => `<circle class="wheel-peg" cx="${polar(R + 3.5, i * seg).split(",")[0]}" cy="${polar(R + 3.5, i * seg).split(",")[1]}" r="1.8"/>`)
+    .join("");
+
+  return `
+    <svg class="wheel-svg" viewBox="-100 -100 200 200" aria-hidden="true">
+      <circle class="wheel-rim" r="${R + 3.5}"/>
+      ${parts.join("")}
+      <circle class="wheel-shine" r="${R}"/>
+      ${pegs}
+    </svg>`;
+}
+
 function runReel(matches, chosen) {
+  const slices = wheelSlices(matches, chosen);
+  const n = slices.length;
+  const seg = 360 / n;
+  const win = slices.findIndex((g) => g.id === chosen.id);
+
   content().innerHTML = `
-    <div class="picker-reel-wrap">
-      <div class="picker-reel">
-        <img class="reel-cover" alt="">
-        <div class="reel-title"></div>
+    <div class="picker-wheel-wrap">
+      <div class="wheel-stage">
+        <div class="wheel-pointer" aria-hidden="true"></div>
+        <div class="wheel-rotor">${wheelSVG(slices)}</div>
+        <div class="wheel-hub" aria-hidden="true">${icon("dice", "icon-md")}</div>
       </div>
-      <p class="reel-caption">Rolling the dice…</p>
+      <p class="wheel-caption" aria-live="polite">Spinning…</p>
+      ${matches.length > n ? `<p class="wheel-note">${n} of ${matches.length} games on the wheel, every one has a fair shot</p>` : ""}
     </div>`;
 
-  const reel = content().querySelector(".picker-reel");
-  const img = reel.querySelector(".reel-cover");
-  const title = reel.querySelector(".reel-title");
+  const rotor = content().querySelector(".wheel-rotor");
+  const pointer = content().querySelector(".wheel-pointer");
+  const caption = content().querySelector(".wheel-caption");
 
-  let delay = 60;
-  let elapsed = 0;
-  const total = 1600;
+  // Land the winning slice's middle under the pointer (with a little jitter
+  // so it doesn't always stop dead center), after 6–8 full turns.
+  const jitter = (Math.random() - 0.5) * seg * 0.7;
+  const turns = 6 + Math.floor(Math.random() * 3);
+  const target = turns * 360 - (win * seg + seg / 2) - jitter;
 
-  const tick = () => {
-    if (!overlay) return; // closed mid-animation
-    const g = matches[Math.floor(Math.random() * matches.length)];
-    img.src = g.cover || placeholderDataURI(g.title);
-    title.textContent = g.title;
-    reel.classList.remove("cycle");
-    void reel.offsetWidth; // restart animation
-    reel.classList.add("cycle");
+  requestAnimationFrame(() => {
+    rotor.style.transition = `transform ${SPIN_MS}ms cubic-bezier(0.1, 0.75, 0.12, 1)`;
+    rotor.style.transform = `rotate(${target}deg)`;
+  });
 
-    elapsed += delay;
-    delay *= 1.18;
-    if (elapsed < total) {
-      setTimeout(tick, delay);
-    } else {
-      renderResult(chosen, matches);
+  // Follow the rotor: name the slice under the pointer and flick the pointer
+  // each time a peg passes it.
+  let lastIdx = -1;
+  let done = false;
+  const follow = () => {
+    if (!overlay || done) return;
+    const m = getComputedStyle(rotor).transform;
+    if (m && m !== "none") {
+      const [a, b] = m.slice(m.indexOf("(") + 1).split(",").map(parseFloat);
+      const deg = ((Math.atan2(b, a) * 180) / Math.PI + 360) % 360;
+      const idx = Math.floor(((360 - deg) % 360) / seg) % n;
+      if (idx !== lastIdx) {
+        lastIdx = idx;
+        caption.textContent = slices[idx].title;
+        pointer.classList.remove("tick");
+        void pointer.offsetWidth;
+        pointer.classList.add("tick");
+      }
     }
+    requestAnimationFrame(follow);
   };
-  tick();
+  requestAnimationFrame(follow);
+
+  const finish = () => {
+    if (done || !overlay) return;
+    done = true;
+    caption.textContent = chosen.title;
+    caption.classList.add("landed");
+    content().querySelector(`.wheel-slice[data-i="${win}"]`)?.classList.add("winner");
+    content().querySelector(".wheel-stage")?.classList.add("landed");
+    setTimeout(() => overlay && renderResult(chosen, matches), 900);
+  };
+  rotor.addEventListener("transitionend", finish, { once: true });
+  setTimeout(finish, SPIN_MS + 300); // in case transitionend never fires
 }
 
 function renderResult(game, matches) {
   const singleMatch = matches.length === 1;
-  const others = sortGames(matches.filter((g) => g.id !== game.id), "alpha");
-  const cover = game.cover || placeholderDataURI(game.title);
-  const fallback = placeholderDataURI(game.title);
-  const tags = (game.tags || []).map(tagPill).join("");
 
   content().innerHTML = `
     <div class="picker-result">
-      ${singleMatch ? `<p class="picker-note">Only one game in your list. It was meant to be.</p>` : ""}
-      <img class="picker-result-cover" src="${esc(cover)}" alt="${esc(game.title)} cover"
-           onerror="this.onerror=null;this.src='${esc(fallback)}';">
-      <h2 class="picker-result-title">${esc(game.title)}</h2>
-      <p class="picker-result-desc">${esc(game.description || "")}</p>
-      <div class="card-tags picker-result-tags">${tags}</div>
-      <div class="picker-result-actions">
-        <button type="button" class="btn btn-primary btn-icon" id="picker-play-now">
-          ${icon("info", "icon-md")}
-          View Details
-        </button>
-        <button type="button" class="btn btn-secondary btn-icon" id="picker-again">
-          ${icon("refresh", "icon-md")}
-          Pick Again
-        </button>
-        <button type="button" class="btn btn-outline" id="picker-close">Close</button>
+      <div class="picker-result-head">
+        <p class="picker-result-kicker">${singleMatch ? "Only one game in your list. It was meant to be." : "The wheel has spoken"}</p>
+        <div class="picker-result-actions">
+          ${singleMatch ? "" : `
+          <button type="button" class="btn btn-primary btn-icon" id="picker-again">
+            ${icon("refresh", "icon-md")}
+            Spin Again
+          </button>`}
+          <button type="button" class="btn btn-outline" id="picker-close">Close</button>
+        </div>
       </div>
-    </div>
-    ${others.length ? `
-    <section class="picker-others" aria-label="Other matching games">
-      <h3 class="picker-others-title">Other options <span class="picker-others-count">${others.length}</span></h3>
-      <div class="games-grid picker-grid" id="picker-others-grid"></div>
-    </section>` : ""}`;
+      <div class="picker-result-details">${detailsHTML(game)}</div>
+    </div>`;
 
-  const othersGrid = content().querySelector("#picker-others-grid");
-  if (othersGrid) {
-    const frag = document.createDocumentFragment();
-    others.forEach((g) => frag.appendChild(createGameCard(g)));
-    othersGrid.appendChild(frag);
-  }
-
-  content().querySelector("#picker-play-now").addEventListener("click", () => openGameDetails(game));
-  content().querySelector("#picker-again").addEventListener("click", pickRandom);
+  wireDetails(content(), game);
+  content().querySelector("#picker-again")?.addEventListener("click", pickRandom);
   content().querySelector("#picker-close").addEventListener("click", closePicker);
 
   if (!reduceMotion()) spawnConfetti();

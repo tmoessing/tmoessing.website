@@ -98,7 +98,10 @@ export function matchGame(game, filters) {
 
 const avgPlaytime = (g) => (g.playtimeMin + g.playtimeMax) / 2;
 
-/** Return a new, sorted array. key: alpha | playtime | players | complexity. */
+/**
+ * Return a new, sorted array. key: alpha | playtime | players | complexity.
+ * Personal favorites always come first, sorted the same way among themselves.
+ */
 export function sortGames(games, key) {
   const arr = [...games];
   switch (key) {
@@ -121,6 +124,8 @@ export function sortGames(games, key) {
       arr.sort((a, b) => a.title.localeCompare(b.title, undefined, { numeric: true }));
       break;
   }
+  // Stable sort: favorites float to the top, each group keeps the order above.
+  arr.sort((a, b) => (b.favorite ? 1 : 0) - (a.favorite ? 1 : 0));
   return arr;
 }
 

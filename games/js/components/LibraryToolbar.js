@@ -1,5 +1,5 @@
 /**
- * The row under the hero: search on the left, favorites / filters / view /
+ * The row under the hero: search on the left, filters / view /
  * sort / Pick a Game on the right, and the preset filter chips underneath.
  */
 import { icon } from "../icons.js";
@@ -28,22 +28,11 @@ export function FiltersButton() {
   `;
 }
 
-export function FavoritesToggle() {
-  return `
-    <button type="button" id="favorites-toggle" class="btn btn-secondary btn-icon favorites-toggle"
-            aria-pressed="false" title="Show only personal favorites">
-      ${icon("star", "icon-md")}
-      Favorites
-    </button>
-  `;
-}
-
 export function LibraryToolbar() {
   return `
     <div class="library-toolbar">
       ${SearchBox()}
       <div class="toolbar-controls">
-        ${FavoritesToggle()}
         ${FiltersButton()}
         ${ViewToggle()}
         ${SortSelect()}
