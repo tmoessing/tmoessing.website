@@ -284,6 +284,15 @@ export function initApp() {
         });
     }
 
+    // Professional sections scroll via the chip bar's spy so they land just under the sticky bar
+    const scrollToSection = (link, section) => {
+        if (link.classList.contains('resume-nav') && window.contentLoader?.jumpToProfessional) {
+            window.contentLoader.jumpToProfessional(section.id);
+        } else {
+            section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    };
+
     // Smooth scrolling & mobile menu close on link click
     document.querySelectorAll('.nav-link, .sidebar-btn, .social-link').forEach(link => {
         link.addEventListener('click', function(e) {
@@ -310,11 +319,11 @@ export function initApp() {
                     // replaceState avoids a hashchange that would re-run switchView and scroll to top.
                     history.replaceState(null, '', view === 'library' ? '#/personal' : '#/professional');
                     // Wait a frame so the view is visible before scrolling to it.
-                    requestAnimationFrame(() => targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+                    requestAnimationFrame(() => scrollToSection(this, targetSection));
                     return;
                 }
 
-                targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                scrollToSection(this, targetSection);
             }
         });
     });

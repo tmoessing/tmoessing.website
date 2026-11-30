@@ -82,8 +82,93 @@ export class ContentLoader {
         this.renderer.renderSection(c.volunteer, '#volunteer-container', this.renderer.createExperienceCard);
         this.renderer.renderSection(c.interests, '#interests-container', this.renderer.createExperienceCard);
 
+        this.buildProfessionalChips();
+
         // Unified Personal View
         this.populatePersonalUnified();
+    }
+
+    /**
+     * Sticky chip bar over the Professional page: one chip per section that has content,
+     * with a scroll-spy that lights the chip (and sidebar link) for the section being read.
+     */
+    buildProfessionalChips() {
+        const main = document.querySelector('.professional-main');
+        if (!main) return;
+        main.querySelector('.professional-chip-bar')?.remove();
+
+        // How many entries a section holds (null for prose-only sections like About); 0 hides it
+        const countOf = (section) => {
+            if (section.id === 'skills') return section.querySelectorAll('.skill-item').length || null;
+            const container = section.querySelector('[id$="-container"]');
+            return container ? container.children.length : null;
+        };
+        const sections = [...main.querySelectorAll(':scope > .section')].filter(section => {
+            const count = countOf(section);
+            const empty = count === 0 || (count === null && !section.textContent.replace(section.querySelector('.section-title')?.textContent || '', '').trim());
+            section.classList.toggle('section-empty', empty);
+            return !empty;
+        });
+        if (!sections.length) return;
+
+        // Sidebar: hide links to empty sections
+        document.querySelectorAll('.nav-link.resume-nav[href^="#"]').forEach(link => {
+            const section = document.getElementById(link.getAttribute('href').slice(1));
+            if (section) link.classList.toggle('nav-hidden', section.classList.contains('section-empty'));
+        });
+
+        const bar = document.createElement('div');
+        bar.className = 'card-tags picks-filter-bar professional-chip-bar';
+        bar.setAttribute('role', 'navigation');
+        bar.setAttribute('aria-label', 'Professional sections');
+        main.prepend(bar);
+        this.stickBelowHeader(bar, 'professional');
+
+        let active = null;
+        const setActive = (id) => {
+            if (id === active) return;
+            active = id;
+            bar.querySelectorAll('.skill-tag').forEach(btn => {
+                const on = btn.dataset.section === id;
+                btn.classList.toggle('is-active', on);
+                if (on) btn.setAttribute('aria-current', 'true');
+                else btn.removeAttribute('aria-current');
+            });
+            document.querySelectorAll('.nav-link.resume-nav').forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+            });
+            // Keep the lit chip in view when the bar scrolls sideways on phones
+            const btn = bar.querySelector(`[data-section="${id}"]`);
+            if (btn && bar.scrollWidth > bar.clientWidth) {
+                bar.scrollTo({ left: btn.offsetLeft - (bar.clientWidth - btn.offsetWidth) / 2, behavior: 'smooth' });
+            }
+        };
+
+        const jump = this.chipScrollSpy({
+            name: 'professional',
+            barHost: main,
+            topKey: sections[0].id,
+            isShown: () => main.offsetParent !== null,
+            getSections: () => sections,
+            keyOf: s => s.id,
+            setActive
+        });
+        // Sidebar section links use this too, so they land just under the chip bar
+        this.jumpToProfessional = jump;
+
+        const titles = sections.map(s => s.querySelector('.section-title')?.textContent.trim() || s.id);
+        const hues = this.renderer.tagHues(titles);
+        sections.forEach((section, i) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'skill-tag tag-chip';
+            btn.dataset.section = section.id;
+            btn.textContent = titles[i].toUpperCase();
+            btn.setAttribute('style', this.renderer.tagChipStyle(hues[i]));
+            btn.onclick = () => jump(section.id);
+            bar.appendChild(btn);
+        });
+        setActive(sections[0].id);
     }
 
     populatePersonalUnified() {
@@ -257,82 +342,17 @@ export class ContentLoader {
             });
         };
 
-        // --- Scroll-spy: light up the chip for the section being read ---
-        // While a chip click is smooth-scrolling, the spy waits; otherwise the highlight
-        // would flicker through every section on the way.
-        let spyPaused = false;
-        let spyResumeTimer;
-        const spy = () => {
-            if (spyPaused) return;
-            // Only while the picks list is on screen
-            if (libraryResultsContainer.offsetParent === null) return;
-            const groups = libraryResultsContainer.querySelectorAll('.library-group');
-            if (!groups.length) return;
-
-            // A section is "current" once its header reaches the sticky chip bar
-            const barBottom = parseFloat(getComputedStyle(picksSection).getPropertyValue('--below-filter-bar')) || 0;
-            const line = barBottom + 24;
-            let current = 'ALL';
-            groups.forEach(g => {
-                if (g.getBoundingClientRect().top <= line) current = g.dataset.tag;
-            });
-            // The last sections can't reach the bar, so the bottom of the page counts as the last one
-            const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-            if (atBottom && current !== 'ALL') current = groups[groups.length - 1].dataset.tag;
-            setActivePick(current);
-        };
-        // After a chip jump the clicked chip stays lit (it may not line up exactly, e.g. TECH at the
-        // bottom of the page); the spy takes over again on the next real scroll.
-        const resumeSpy = () => {
-            clearTimeout(spyResumeTimer);
-            spyPaused = false;
-        };
-        let spyFrame = 0;
-        const onSpyScroll = () => {
-            if (spyFrame) return;
-            spyFrame = requestAnimationFrame(() => { spyFrame = 0; spy(); });
-        };
-        // The user grabbing the page ends a chip jump early
-        const onUserScroll = () => resumeSpy();
-
-        // The picks section can be re-rendered, so drop the previous listeners first
-        this.picksSpyCleanup?.();
-        window.addEventListener('scroll', onSpyScroll, { passive: true });
-        window.addEventListener('scrollend', resumeSpy);
-        window.addEventListener('wheel', onUserScroll, { passive: true });
-        window.addEventListener('touchstart', onUserScroll, { passive: true });
-        this.picksSpyCleanup = () => {
-            window.removeEventListener('scroll', onSpyScroll);
-            window.removeEventListener('scrollend', resumeSpy);
-            window.removeEventListener('wheel', onUserScroll);
-            window.removeEventListener('touchstart', onUserScroll);
-            clearTimeout(spyResumeTimer);
-        };
-
-        const jumpToPicks = (tag) => {
-            const tagU = (tag || 'All').toUpperCase();
-            setActivePick(tagU);
-
-            const target = tagU === 'ALL'
-                ? null
-                : [...libraryResultsContainer.querySelectorAll('.library-group')].find(g => g.dataset.tag === tagU);
-            // Let any view switch / layout settle before scrolling. The offset is computed by hand
-            // because scrollIntoView lands too high under the sticky mobile top bar.
-            requestAnimationFrame(() => {
-                const top = target
-                    ? target.getBoundingClientRect().top + window.scrollY - parseFloat(getComputedStyle(target).scrollMarginTop || 0)
-                    : 0;
-                const maxTop = document.documentElement.scrollHeight - window.innerHeight;
-                // Already there: no scroll will happen, so no scrollend either
-                if (Math.abs(Math.min(top, maxTop) - window.scrollY) < 2) return;
-
-                spyPaused = true;
-                // Fallback for browsers without the scrollend event
-                clearTimeout(spyResumeTimer);
-                spyResumeTimer = setTimeout(resumeSpy, 1200);
-                window.scrollTo({ top, behavior: 'smooth' });
-            });
-        };
+        // Scroll-spy: the chip for the section being read lights up; chip clicks smooth-scroll
+        const jumpToPicks = this.chipScrollSpy({
+            name: 'picks',
+            barHost: picksSection,
+            topKey: 'ALL',
+            isShown: () => libraryResultsContainer.offsetParent !== null,
+            getSections: () => [...libraryResultsContainer.querySelectorAll('.library-group')],
+            keyOf: g => g.dataset.tag,
+            setActive: setActivePick,
+            normalize: tag => (tag || 'All').toUpperCase()
+        });
         this.filterPicks = jumpToPicks;
 
         libraryTags.forEach(tag => {
@@ -448,7 +468,85 @@ export class ContentLoader {
      * Keeps a sticky element just under the page's own sticky header. On phones the sidebar
      * becomes a sticky top bar, so the offset is its height; on desktop it is fixed at the side, so 0.
      */
-    stickBelowHeader(el) {
+    /**
+     * Scroll-spy for a sticky chip bar. While scrolling, setActive(key) gets the section whose
+     * top has reached the bar. Returns jump(key), which lights that chip and smooth-scrolls to
+     * its section (topKey scrolls to the top of the page). `name` keeps one set of listeners
+     * per bar, so re-rendering a bar replaces its old spy instead of stacking another.
+     */
+    chipScrollSpy({ name, barHost, topKey, isShown, getSections, keyOf, setActive, normalize = k => k }) {
+        // While a chip click is smooth-scrolling, the spy waits; otherwise the highlight
+        // would flicker through every section on the way.
+        let paused = false;
+        let resumeTimer;
+        const spy = () => {
+            if (paused || !isShown()) return;
+            const sections = getSections();
+            if (!sections.length) return;
+
+            // A section is "current" once its top reaches the sticky chip bar
+            const barBottom = parseFloat(getComputedStyle(barHost).getPropertyValue('--below-filter-bar')) || 0;
+            const line = barBottom + 24;
+            let current = topKey;
+            sections.forEach(s => {
+                if (s.getBoundingClientRect().top <= line) current = keyOf(s);
+            });
+            // The last sections can't reach the bar, so the bottom of the page counts as the last one
+            const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+            if (atBottom && current !== topKey) current = keyOf(sections[sections.length - 1]);
+            setActive(current);
+        };
+        // After a chip jump the clicked chip stays lit (it may not line up exactly, e.g. a short
+        // section at the bottom of the page); the spy takes over again on the next real scroll.
+        const resume = () => {
+            clearTimeout(resumeTimer);
+            paused = false;
+        };
+        let frame = 0;
+        const onScroll = () => {
+            if (frame) return;
+            frame = requestAnimationFrame(() => { frame = 0; spy(); });
+        };
+
+        this.spyCleanups ??= {};
+        this.spyCleanups[name]?.();
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('scrollend', resume);
+        // The user grabbing the page ends a chip jump early
+        window.addEventListener('wheel', resume, { passive: true });
+        window.addEventListener('touchstart', resume, { passive: true });
+        this.spyCleanups[name] = () => {
+            window.removeEventListener('scroll', onScroll);
+            window.removeEventListener('scrollend', resume);
+            window.removeEventListener('wheel', resume);
+            window.removeEventListener('touchstart', resume);
+            clearTimeout(resumeTimer);
+        };
+
+        return (rawKey) => {
+            const key = normalize(rawKey);
+            setActive(key);
+            const target = key === topKey ? null : getSections().find(s => keyOf(s) === key);
+            // Let any view switch / layout settle before scrolling. The offset is computed by hand
+            // because scrollIntoView lands too high under the sticky mobile top bar.
+            requestAnimationFrame(() => {
+                const top = target
+                    ? target.getBoundingClientRect().top + window.scrollY - parseFloat(getComputedStyle(target).scrollMarginTop || 0)
+                    : 0;
+                const maxTop = document.documentElement.scrollHeight - window.innerHeight;
+                // Already there: no scroll will happen, so no scrollend either
+                if (Math.abs(Math.min(top, maxTop) - window.scrollY) < 2) return;
+
+                paused = true;
+                // Fallback for browsers without the scrollend event
+                clearTimeout(resumeTimer);
+                resumeTimer = setTimeout(resume, 1200);
+                window.scrollTo({ top, behavior: 'smooth' });
+            });
+        };
+    }
+
+    stickBelowHeader(el, name = 'picks') {
         const header = document.querySelector('.sidebar');
         const update = () => {
             const stuck = header && getComputedStyle(header).position === 'sticky';
@@ -457,8 +555,9 @@ export class ContentLoader {
             // Section headers stick just under this bar
             el.parentElement?.style.setProperty('--below-filter-bar', `${top + el.offsetHeight}px`);
         };
-        // The picks section can be re-rendered, so drop the previous listeners first
-        this.stickyCleanup?.();
+        // A bar can be re-rendered, so drop its previous listeners first
+        this.stickyCleanups ??= {};
+        this.stickyCleanups[name]?.();
         let observer;
         window.addEventListener('resize', update);
         if (header && window.ResizeObserver) {
@@ -467,7 +566,7 @@ export class ContentLoader {
             observer.observe(el); // the bar gets taller when its chips wrap
         }
         requestAnimationFrame(update);
-        this.stickyCleanup = () => {
+        this.stickyCleanups[name] = () => {
             window.removeEventListener('resize', update);
             observer?.disconnect();
         };
