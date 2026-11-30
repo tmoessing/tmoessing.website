@@ -196,6 +196,7 @@ body.dark-mode .library-tag-header::after { background: hsl(var(--h, 217) 90% 65
   padding: 12px 0 var(--spacing-sm);
   border-bottom: 1px solid var(--border-color-light);
   gap: 12px 14px;
+  justify-content: center;
 }
 .picks-filter-bar .skill-tag { position: relative; }
 .picks-filter-bar .skill-tag:not(.tag-chip) .tag-count { background: var(--primary-blue); color: #fff; }
