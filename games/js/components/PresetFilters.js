@@ -10,6 +10,7 @@
  */
 import { GAMES } from "../../data/games.js";
 import { esc } from "../filters.js";
+import { icon } from "../icons.js";
 
 const has = (g, tag) => [...(g.tags || []), ...(g.categories || [])].includes(tag);
 
@@ -20,7 +21,7 @@ export const PRESETS = [
   {
     id: "anywhere",
     label: "Play Anywhere",
-    emoji: "🙌",
+    icon: "pin",
     title: "Nothing needed but people, plus maybe paper and pens",
     // Paper-and-pencil games count only if they aren't a boxed product
     // (no BGG page), so The Game of Things stays out but Fishbowl is in.
@@ -29,14 +30,14 @@ export const PRESETS = [
   {
     id: "deck",
     label: "Just Need a Deck",
-    emoji: "🃏",
+    icon: "cards",
     title: "Playable with a standard 52-card deck",
     match: (g) => has(g, "Classic Deck")
   },
   {
     id: "zoom",
     label: "Over Zoom",
-    emoji: "💻",
+    icon: "video",
     title: "Works over a video call, including online games",
     reveal: true,
     match: (g) => has(g, "Zoom Friendly")
@@ -44,7 +45,7 @@ export const PRESETS = [
   {
     id: "online",
     label: "Online & Apps",
-    emoji: "📱",
+    icon: "phone",
     title: "Video games and phone apps (hidden by default)",
     reveal: true,
     match: (g) => isDigital(g)
@@ -52,49 +53,49 @@ export const PRESETS = [
   {
     id: "party",
     label: "Party",
-    emoji: "🎉",
+    icon: "party",
     title: "Party games",
     match: (g) => has(g, "Party")
   },
   {
     id: "quick",
     label: "Quick",
-    emoji: "⚡",
+    icon: "zap",
     title: "Done in 30 minutes or less",
     match: (g) => g.playtimeMax <= 30
   },
   {
     id: "big-group",
     label: "Big Group",
-    emoji: "👯",
+    icon: "crowd",
     title: "Plays 10 or more",
     match: (g) => g.maxPlayers >= 10
   },
   {
     id: "two-player",
     label: "Two Player",
-    emoji: "👥",
+    icon: "pair",
     title: "Works with just 2 players",
     match: (g) => g.minPlayers <= 2
   },
   {
     id: "teams",
     label: "Teams",
-    emoji: "🤝",
+    icon: "swords",
     title: "Work together with your team against the other team",
     match: (g) => has(g, "Team Play")
   },
   {
     id: "social-deduction",
     label: "Social Deduction",
-    emoji: "🕵️",
+    icon: "detective",
     title: "Secret roles, bluffing, and figuring out who's lying",
     match: (g) => has(g, "Social Deduction")
   },
   {
     id: "strategy",
     label: "Strategy",
-    emoji: "🧠",
+    icon: "target",
     title: "Strategy games",
     match: (g) => has(g, "Strategy")
   }
@@ -106,7 +107,7 @@ export function PresetFilters() {
     const count = GAMES.filter((g) => p.match(g) && (p.reveal || !isDigital(g))).length;
     return `
       <button type="button" class="preset-chip" data-preset="${p.id}" aria-pressed="false" title="${esc(p.title)}">
-        <span class="preset-emoji" aria-hidden="true">${p.emoji}</span>
+        ${icon(p.icon, "preset-icon")}
         <span>${esc(p.label)}</span>
         <span class="preset-count" aria-label="${count} games">${count}</span>
       </button>`;
