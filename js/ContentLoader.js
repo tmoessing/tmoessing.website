@@ -91,14 +91,13 @@ export class ContentLoader {
     /**
      * Sticky chip bar over the Professional page: one chip per section that has content,
      * with a scroll-spy that lights the chip (and sidebar link) for the section being read.
-     * Sidebar links and chips also show how many entries each section holds, e.g. "Experience (6)".
      */
     buildProfessionalChips() {
         const main = document.querySelector('.professional-main');
         if (!main) return;
         main.querySelector('.professional-chip-bar')?.remove();
 
-        // How many entries a section holds; null for prose-only sections like About
+        // How many entries a section holds (null for prose-only sections like About); 0 hides it
         const countOf = (section) => {
             if (section.id === 'skills') return section.querySelectorAll('.skill-item').length || null;
             const container = section.querySelector('[id$="-container"]');
@@ -112,20 +111,10 @@ export class ContentLoader {
         });
         if (!sections.length) return;
 
-        // Sidebar: "(n)" after each section link, and hide links to empty sections
+        // Sidebar: hide links to empty sections
         document.querySelectorAll('.nav-link.resume-nav[href^="#"]').forEach(link => {
             const section = document.getElementById(link.getAttribute('href').slice(1));
-            if (!section) return;
-            link.classList.toggle('nav-hidden', section.classList.contains('section-empty'));
-            const count = countOf(section);
-            let badge = link.querySelector('.nav-count');
-            if (count === null) { badge?.remove(); return; }
-            if (!badge) {
-                badge = document.createElement('span');
-                badge.className = 'nav-count';
-                link.appendChild(badge);
-            }
-            badge.textContent = `(${count})`;
+            if (section) link.classList.toggle('nav-hidden', section.classList.contains('section-empty'));
         });
 
         const bar = document.createElement('div');
@@ -176,14 +165,6 @@ export class ContentLoader {
             btn.dataset.section = section.id;
             btn.textContent = titles[i].toUpperCase();
             btn.setAttribute('style', this.renderer.tagChipStyle(hues[i]));
-            const count = countOf(section);
-            if (count !== null) {
-                const badge = document.createElement('span');
-                badge.className = 'tag-count';
-                badge.textContent = count;
-                badge.setAttribute('aria-label', `${count} entries`);
-                btn.appendChild(badge);
-            }
             btn.onclick = () => jump(section.id);
             bar.appendChild(btn);
         });
