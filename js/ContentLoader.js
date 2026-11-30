@@ -153,7 +153,7 @@ export class ContentLoader {
             });
         };
 
-        const libraryTags = ['All', ...sortTags(rawTags)];
+        const libraryTags = sortTags(rawTags);
 
         // Show how many picks each sidebar tag holds, e.g. "Dev (3)"
         document.querySelectorAll('.nav-sublink[data-pick-tag]').forEach(link => {
@@ -341,26 +341,22 @@ export class ContentLoader {
             tagBtn.dataset.tag = tag.toUpperCase();
             tagBtn.style.cursor = 'pointer';
             tagBtn.style.transition = 'all 0.2s ease';
-            const count = tag === 'All'
-                ? libraryItems.length
-                : libraryItems.filter(item => item.tags && item.tags.split(this.parser.TAG_SPLIT_REGEX).some(t => t.trim().toUpperCase() === tag.toUpperCase())).length;
+            const count = libraryItems.filter(item => item.tags && item.tags.split(this.parser.TAG_SPLIT_REGEX).some(t => t.trim().toUpperCase() === tag.toUpperCase())).length;
             tagBtn.textContent = tag.toUpperCase();
             const countBadge = document.createElement('span');
             countBadge.className = 'tag-count';
             countBadge.textContent = count;
             countBadge.setAttribute('aria-label', `${count} picks`);
             tagBtn.appendChild(countBadge);
-            if (tag !== 'All') {
-                // Same colour the tag gets on the cards below
-                tagBtn.classList.add('tag-chip');
-                tagBtn.setAttribute('style', this.renderer.tagChipStyle(this.renderer.tagHues([tag])[0]));
-            }
-            
+            // Same colour the tag gets on the cards below
+            tagBtn.classList.add('tag-chip');
+            tagBtn.setAttribute('style', this.renderer.tagChipStyle(this.renderer.tagHues([tag])[0]));
+
             tagBtn.onclick = () => {
                 jumpToPicks(tag);
                 // replaceState keeps the URL shareable without triggering a hashchange re-render
                 const slug = tag.toLowerCase().replace(/\s+/g, '-');
-                history.replaceState(null, '', tag === 'All' ? '#/personal/sick-picks-and-plugs' : `#/personal/sick-picks-and-plugs/${slug}`);
+                history.replaceState(null, '', `#/personal/sick-picks-and-plugs/${slug}`);
             };
             filterBar.appendChild(tagBtn);
         });
