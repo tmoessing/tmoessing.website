@@ -201,3 +201,32 @@ body.dark-mode .library-tag-header::after { background: hsl(var(--h, 217) 90% 65
 .picks-filter-bar .skill-tag { position: relative; }
 .picks-filter-bar .skill-tag:not(.tag-chip) .tag-count { background: var(--primary-blue); color: #fff; }
 .picks-filter-bar .skill-tag:not(.tag-chip)[aria-pressed="true"] .tag-count { background: #fff; color: var(--primary-blue); }
+
+/* Professional section chips: pinned above the sections, section titles stick just under it */
+.professional-chip-bar {
+  z-index: 950; /* over the sticky section titles (50 desktop / 900 phones), under the top bar */
+  margin-bottom: var(--spacing-lg);
+}
+.professional-main .section {
+  scroll-margin-top: var(--below-filter-bar, 0px);
+}
+.professional-main .section-title {
+  top: var(--below-filter-bar, 0px);
+}
+.section.section-empty,
+.nav-link.nav-hidden { display: none !important; }
+
+@media (max-width: 1024px) {
+  .professional-main .section-title { top: var(--below-filter-bar, var(--mobile-header-height)); }
+  /* One swipeable row on phones instead of several wrapped rows eating the screen */
+  .card-tags.professional-chip-bar {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 12px var(--spacing-sm) var(--spacing-sm);
+    margin: 0 calc(-1 * var(--spacing-sm)) var(--spacing-md);
+  }
+  .professional-chip-bar::-webkit-scrollbar { display: none; }
+  .professional-chip-bar .skill-tag { flex-shrink: 0; }
+}
