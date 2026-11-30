@@ -21,7 +21,7 @@
  *   howToPlay    { goal: string, steps: string[] } short rules summary
  *   howToPlayVideo YouTube 'How to Play' URL (string)
  *   playUrl      link to play it online right now (optional; shows a Play Now button)
- *   favorite     true for a personal favorite (optional; shows a star + Favorites filter)
+ *   favorite     true for a personal favorite (optional; shows a star and sorts to the top)
  *
  * Data here is author-controlled static content. If untrusted data is ever
  * added, switch user-facing fields from innerHTML to textContent.
