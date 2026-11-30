@@ -164,6 +164,7 @@ function detailsHTML(game) {
         </div>
         <p class="game-details-desc">${esc(game.description || "")}</p>
         <div class="game-details-links">
+          ${game.playUrl ? `<a href="${esc(game.playUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">${icon("play", "icon-md")} Play Now</a>` : ""}
           ${game.bggUrl ? `<a href="${esc(game.bggUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">${icon("globe", "icon-md")} BoardGameGeek</a>` : ""}
           <button type="button" class="btn btn-secondary btn-sm share-btn">${icon("share", "icon-md")} <span class="share-label">Share</span></button>
         </div>
