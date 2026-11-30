@@ -20,6 +20,7 @@
  *   bggUrl       BoardGameGeek URL (string)
  *   howToPlay    { goal: string, steps: string[] } short rules summary
  *   howToPlayVideo YouTube 'How to Play' URL (string)
+ *   playUrl      link to play it online right now (optional; shows a Play Now button)
  *   favorite     true for a personal favorite (optional; shows a star + Favorites filter)
  *
  * Data here is author-controlled static content. If untrusted data is ever
@@ -1661,5 +1662,249 @@ export const GAMES = [
       ]
     },
     howToPlayVideo: "https://www.youtube.com/results?search_query=spaceteam+app+gameplay"
+  },
+  {
+    id: "codenames-online",
+    title: "Codenames Online",
+    aka: "Codenames + Codenames Duet",
+    cover: "../games/images/codenames-online.jpg",
+    description: "The official free browser version of Codenames from its publisher, with no accounts or downloads. Spymasters give one-word clues to get their team to guess the right agents on a 5×5 grid. It includes Codenames Duet, the two-player co-op version, so it works for date night or a big Zoom call.",
+    minPlayers: 2,
+    maxPlayers: 10,
+    playtimeMin: 15,
+    playtimeMax: 30,
+    categories: ["Party", "Word Game"],
+    complexity: "easy",
+    bggWeight: null,
+    tags: ["Video Game", "Play Online", "Free", "No Login", "Browser", "Team Play", "Word Association", "Zoom Friendly"],
+    bggUrl: "",
+    howToPlay: {
+      goal: "Classic: be the first team to find all your agents. Duet: work together to find all 15 agents without hitting an assassin.",
+      steps: [
+        "Tap Play Now to open the family room, or start a new room at codenames.game. Pick Codenames or Codenames Duet.",
+        "Send the room link to everyone. No sign-up needed, and it works on phones and laptops.",
+        "Classic: split into two teams and pick a spymaster for each. Spymasters see which words belong to which team.",
+        "Spymasters take turns giving a one-word clue plus a number, like \"Ocean, 2.\" Their team taps words to guess. Hit the other team's word and your turn ends. Hit the assassin and you lose.",
+        "Duet: two players each see half the key and take turns giving each other clues against a timer."
+      ]
+    },
+    howToPlayVideo: "https://www.youtube.com/watch?v=9BSi6Gi3Bzo",
+    playUrl: "https://codenames.game/r/buhaj-kogov"
+  },
+  {
+    id: "skribbl-io",
+    title: "skribbl.io",
+    cover: "../games/images/skribbl-io.jpg",
+    description: "A free online drawing-and-guessing game, like Pictionary in your browser. One player draws a secret word while everyone else races to type the answer in the chat. The faster you guess, the more points you get. Make a private room and send the link, with no login needed.",
+    minPlayers: 2,
+    maxPlayers: 20,
+    playtimeMin: 10,
+    playtimeMax: 30,
+    categories: ["Party", "Word Game"],
+    complexity: "easy",
+    bggWeight: null,
+    tags: ["Video Game", "Play Online", "Free", "No Login", "Browser", "Drawing", "Guessing", "Zoom Friendly"],
+    bggUrl: "",
+    howToPlay: {
+      goal: "Score the most points by guessing other players' drawings fast and drawing your own words clearly.",
+      steps: [
+        "Tap Play Now, pick a name and avatar, and choose Create Private Room. Send the invite link to your friends.",
+        "The host sets the rounds, drawing time, and language. You can also add your own custom words, like inside jokes.",
+        "On your turn, pick one of three words and draw it. No letters or numbers allowed!",
+        "Everyone else types guesses in the chat. Faster correct guesses earn more points, and the artist scores when people guess right.",
+        "After every player has drawn in each round, the player with the most points wins."
+      ]
+    },
+    howToPlayVideo: "https://www.youtube.com/results?search_query=how+to+play+skribbl.io",
+    playUrl: "https://skribbl.io/"
+  },
+  {
+    id: "onuw-online",
+    title: "One Night Ultimate Werewolf Online",
+    cover: "../games/images/onuw-online.jpg",
+    description: "Free browser version of One Night Ultimate Werewolf on netgames.io. Everyone gets a secret role, special characters act during one quick night, and then you have a few minutes to argue, accuse, and vote. It supports up to 29 players, so it's great for a big Zoom call.",
+    minPlayers: 3,
+    maxPlayers: 29,
+    playtimeMin: 10,
+    playtimeMax: 15,
+    categories: ["Social Deduction", "Bluffing", "Party"],
+    complexity: "easy",
+    bggWeight: null,
+    tags: ["Video Game", "Play Online", "Free", "No Login", "netgames.io", "Hidden Roles", "Deduction", "Zoom Friendly"],
+    bggUrl: "",
+    howToPlay: {
+      goal: "Villagers win by eliminating at least one Werewolf. Werewolves win by surviving the vote.",
+      steps: [
+        "Tap Play Now, then New Game. Share the 4-letter room code so everyone can join from their phone.",
+        "Pick which roles are in the game. Everyone secretly gets a role: Villager, Werewolf, or a special character like the Seer or Robber.",
+        "During the night, special roles take their actions on their phones, like peeking at cards or swapping roles.",
+        "When day breaks, discuss who you think is a Werewolf. Roles may have changed overnight, so bluff carefully!",
+        "Everyone votes at once. The player with the most votes is eliminated, and roles are revealed."
+      ]
+    },
+    howToPlayVideo: "https://www.youtube.com/results?search_query=how+to+play+one+night+ultimate+werewolf",
+    playUrl: "https://netgames.io/games/onu-werewolf/"
+  },
+  {
+    id: "codewords",
+    title: "Codewords",
+    cover: "../games/images/codewords.jpg",
+    description: "A free Codenames-style word game on netgames.io. Two teams race to find their secret words on a 5×5 grid using one-word clues from their Codemaster, and nobody wants to touch the Corrupted Codeword.",
+    minPlayers: 4,
+    maxPlayers: 20,
+    playtimeMin: 15,
+    playtimeMax: 30,
+    categories: ["Party", "Word Game"],
+    complexity: "easy",
+    bggWeight: null,
+    tags: ["Video Game", "Play Online", "Free", "No Login", "netgames.io", "Team Play", "Word Association", "Clue Giving", "Zoom Friendly"],
+    bggUrl: "",
+    howToPlay: {
+      goal: "Be the first team to reveal all your Codewords without picking the Corrupted Codeword.",
+      steps: [
+        "Tap Play Now, then New Game, and share the room code.",
+        "Split into two teams and pick a Codemaster for each. Codemasters see which words belong to which team.",
+        "Codemasters take turns giving a one-word clue and a number. Their team guesses words one at a time.",
+        "Keep guessing while you're right. Pick a wrong word and your turn ends.",
+        "Pick the Corrupted Codeword and your team loses instantly."
+      ]
+    },
+    howToPlayVideo: "https://www.youtube.com/results?search_query=how+to+play+codewords",
+    playUrl: "https://netgames.io/games/codewords/"
+  },
+  {
+    id: "secret-sith",
+    title: "Secret Sith",
+    cover: "../games/images/secret-sith.jpg",
+    description: "A free game on netgames.io based on Secret Hitler, with a galactic senate theme. Hidden Separatists, led by a secret Palpatine, try to pass their policies while the Loyalists try to work out who's lying. Expect accusations, betrayals, and very suspicious votes.",
+    minPlayers: 5,
+    maxPlayers: 10,
+    playtimeMin: 30,
+    playtimeMax: 45,
+    categories: ["Social Deduction", "Bluffing", "Strategy"],
+    complexity: "medium",
+    bggWeight: null,
+    tags: ["Video Game", "Play Online", "Free", "No Login", "netgames.io", "Hidden Roles", "Voting", "Political", "Zoom Friendly"],
+    bggUrl: "",
+    howToPlay: {
+      goal: "Loyalists win by passing 5 Loyalist policies or eliminating Palpatine. Separatists win by passing 6 Separatist policies, or by electing Palpatine as Chancellor after 3 Separatist policies.",
+      steps: [
+        "Tap Play Now, then New Game, and share the room code. You need 5 to 10 players.",
+        "Everyone gets a secret role: Loyalist, Separatist, or Palpatine. The Separatists know each other, and Palpatine's identity is hidden.",
+        "Each round the President nominates a Chancellor and everyone votes on the pair.",
+        "If the vote passes, the President draws 3 policies, discards one, and passes 2 to the Chancellor, who enacts one. Anyone can lie about what they drew.",
+        "Separatist policies unlock powers like investigating a player or eliminating one. Use them wisely."
+      ]
+    },
+    howToPlayVideo: "https://www.youtube.com/results?search_query=how+to+play+secret+sith",
+    playUrl: "https://netgames.io/games/secret-sith/"
+  },
+  {
+    id: "spyfall",
+    title: "Spyfall",
+    cover: "../games/images/spyfall.jpg",
+    description: "Free on netgames.io. Everyone knows the secret location, like a beach, a casino, or a submarine, except one player: the spy. Take turns asking each other sneaky questions to expose the spy without giving the location away.",
+    minPlayers: 3,
+    maxPlayers: 20,
+    playtimeMin: 10,
+    playtimeMax: 20,
+    categories: ["Social Deduction", "Bluffing", "Party"],
+    complexity: "easy",
+    bggWeight: null,
+    tags: ["Video Game", "Play Online", "Free", "No Login", "netgames.io", "Hidden Roles", "Questions", "Deduction", "Zoom Friendly"],
+    bggUrl: "",
+    howToPlay: {
+      goal: "Non-spies win by finding the spy. The spy wins by staying hidden or by guessing the location.",
+      steps: [
+        "Tap Play Now, then New Game, and share the room code.",
+        "Everyone's phone shows the same location and a role there, except the spy, whose phone just says “Spy.”",
+        "Take turns asking any player a question about the location, like “How often do you come here?” Answer vaguely enough not to tip off the spy.",
+        "Anyone can call a vote to accuse someone. If the vote is unanimous, the accused is revealed.",
+        "The spy can stop the game at any time to guess the location. Guess right and the spy wins."
+      ]
+    },
+    howToPlayVideo: "https://www.youtube.com/results?search_query=how+to+play+spyfall",
+    playUrl: "https://netgames.io/games/spyfall/"
+  },
+  {
+    id: "love-letter",
+    title: "Love Letter",
+    cover: "../games/images/love-letter.jpg",
+    description: "A free version of the classic microgame on netgames.io. With only 16 cards, each player holds a single card and tries to be the last suitor standing, or to hold the highest card when the deck runs out. Every card has a power, like guessing someone's hand or swapping cards.",
+    minPlayers: 2,
+    maxPlayers: 4,
+    playtimeMin: 10,
+    playtimeMax: 20,
+    categories: ["Card Game", "Bluffing", "Family"],
+    complexity: "easy",
+    bggWeight: null,
+    tags: ["Video Game", "Play Online", "Free", "No Login", "netgames.io", "Deduction", "Hand Management", "Player Elimination", "Zoom Friendly"],
+    bggUrl: "",
+    howToPlay: {
+      goal: "Get your letter to the princess by being the last player in the round or holding the highest card at the end. Win enough rounds to win the game.",
+      steps: [
+        "Tap Play Now, then New Game, and share the room code with up to 3 friends.",
+        "Everyone starts with one card. On your turn, draw a second card and play one of the two.",
+        "Each card's power triggers when played, like guessing another player's card to knock them out, peeking at a hand, or comparing hands.",
+        "Get knocked out and you're done for the round. Be careful with the Princess: discard her and you're out.",
+        "The round ends when one player is left or the deck runs out. Then the highest card wins the round."
+      ]
+    },
+    howToPlayVideo: "https://www.youtube.com/results?search_query=how+to+play+love+letter",
+    playUrl: "https://netgames.io/games/love-letter/"
+  },
+  {
+    id: "avalon",
+    title: "Avalon",
+    cover: "../games/images/avalon.jpg",
+    description: "Free on netgames.io. Loyal servants of Arthur go on quests while hidden minions of Mordred secretly sabotage them. Merlin knows who's evil but has to stay hidden, because if the minions find him at the end, they win anyway.",
+    minPlayers: 5,
+    maxPlayers: 10,
+    playtimeMin: 30,
+    playtimeMax: 45,
+    categories: ["Social Deduction", "Bluffing", "Strategy"],
+    complexity: "medium",
+    bggWeight: null,
+    tags: ["Video Game", "Play Online", "Free", "No Login", "netgames.io", "Hidden Roles", "Voting", "Team Play", "Zoom Friendly"],
+    bggUrl: "",
+    howToPlay: {
+      goal: "Good wins by completing 3 of 5 quests and keeping Merlin hidden. Evil wins by failing 3 quests or by identifying Merlin at the end.",
+      steps: [
+        "Tap Play Now, then New Game, and share the room code. You need 5 to 10 players.",
+        "Everyone gets a secret role. Evil players see each other, and Merlin sees who's evil.",
+        "Each round, the leader proposes a team for the quest and everyone votes to approve or reject it.",
+        "Approved team members secretly choose Success or Fail. One Fail card usually sinks the quest.",
+        "If good completes 3 quests, evil gets one final chance to guess who Merlin is."
+      ]
+    },
+    howToPlayVideo: "https://www.youtube.com/results?search_query=how+to+play+avalon",
+    playUrl: "https://netgames.io/games/avalon/"
+  },
+  {
+    id: "enigma",
+    title: "Enigma",
+    cover: "../games/images/enigma.jpg",
+    description: "A free game on netgames.io based on Decrypto. Each team shares 4 secret keywords and sends coded messages through clues. The other team hears every clue too and tries to crack your code, so you have to be clever without being obvious.",
+    minPlayers: 4,
+    maxPlayers: 20,
+    playtimeMin: 15,
+    playtimeMax: 45,
+    categories: ["Party", "Word Game"],
+    complexity: "medium",
+    bggWeight: null,
+    tags: ["Video Game", "Play Online", "Free", "No Login", "netgames.io", "Team Play", "Clue Giving", "Codes", "Zoom Friendly"],
+    bggUrl: "",
+    howToPlay: {
+      goal: "Intercept 2 of the other team's messages before your team miscommunicates 2 of your own.",
+      steps: [
+        "Tap Play Now, then New Game, and share the room code. Split into two teams.",
+        "Each team gets 4 numbered keywords that only they can see.",
+        "Each round, one player on each team gets a 3-digit code, like 3-1-4, and gives one clue per digit that points to those keywords.",
+        "Teammates try to decode the number. The other team tries to intercept it by guessing too.",
+        "Two successful intercepts win the game, and two miscommunications lose it."
+      ]
+    },
+    howToPlayVideo: "https://www.youtube.com/results?search_query=how+to+play+enigma",
+    playUrl: "https://netgames.io/games/enigma/"
   }
 ];
