@@ -137,7 +137,7 @@ function howToPlayHTML(game) {
     </section>`;
 }
 
-function detailsHTML(game) {
+export function detailsHTML(game) {
   const cover = game.cover || placeholderDataURI(game.title);
   const fallback = placeholderDataURI(game.title);
   const cats = (game.categories || [])
@@ -173,6 +173,12 @@ function detailsHTML(game) {
       </div>
     </div>
     ${howToPlayHTML(game)}`;
+}
+
+/** Wire the interactive bits (video, share) of a rendered detailsHTML(). */
+export function wireDetails(root, game) {
+  wireVideo(root);
+  wireShare(root, game);
 }
 
 /** Swap a video thumbnail for the real (privacy-enhanced) YouTube player. */
@@ -229,8 +235,7 @@ export function openGameDetails(game, { fromHistory = false } = {}) {
   currentGameId = game.id;
   pushedHistory = !fromHistory;
   if (!fromHistory) pushGame(game.id);
-  wireVideo(overlay);
-  wireShare(overlay, game);
+  wireDetails(overlay, game);
 }
 
 export function currentDetailsId() {
