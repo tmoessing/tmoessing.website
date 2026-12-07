@@ -304,10 +304,15 @@
   margin-top: 0;
 }
 .meals-grid.list-view .meal-cat-chips .skill-tag { white-space: nowrap; flex-shrink: 0; padding: 2px 8px; font-size: 0.7rem; }
-.meals-grid.list-view .meal-desc,
-.meals-grid.list-view .meal-card-actions { display: none; }
+.meals-grid.list-view .meal-desc { display: none; }
+/* Add to cart sits at the far right of the row */
+.meals-grid.list-view .meal-card-actions { margin: 0 0 0 auto; flex-wrap: nowrap; flex-shrink: 0; }
+.meals-grid.list-view .meal-cart-btn { white-space: nowrap; }
+.meals-grid.list-view .meal-cart-store { display: none; }
 @media (max-width: 640px) {
   .meals-grid.list-view .meal-cat-chips { display: none; }
+  .meals-grid.list-view .meal-cart-label { display: none; }
+  .meals-grid.list-view .meal-cart-btn .mi { margin-right: 0; }
   .meals-grid.list-view .meal-chip:not(:first-child) { display: none; }
 }
 
