@@ -72,6 +72,13 @@ tags: LIFE HACK
 image: assets/picks_and_plugs/byu_att.png
 why: Same network, lower bill. Free money if you're eligible.
 
+### BYU Personal Finance
+
+description: BYU's complete personal finance college course, free online. It covers budgeting, investing, debt, insurance, retirement, and more.
+link: https://personalfinance.byu.edu/complete-college-course
+tags: LIFE HACK
+why: Teaches great finance strategies and tips. A whole college class's worth of money skills for free.
+
 ### Claude Code
 
 description: Anthropic's agentic coding tool. It reads your codebase, edits files, runs commands, and ships changes from your terminal, IDE, desktop, or the web.
