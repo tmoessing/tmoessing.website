@@ -18,7 +18,6 @@ import {
   money,
   servingsLabel,
   totalMinutes,
-  groceryLink,
   walmartItems,
   googleCalendarUrl,
   upcomingWeek
@@ -112,7 +111,6 @@ function detailsHTML(meal) {
     })
     .join("");
 
-  const walmart = groceryLink(meal, "walmart");
   const cartItems = walmartItems([{ meal, times: 1 }]);
   const source = meal.recipeSource && /^https?:\/\//i.test(meal.recipeSource) ? meal.recipeSource : null;
   // "Plan Meal Prep" reveals next week's Monday–Sunday; each day is a link that
@@ -131,7 +129,6 @@ function detailsHTML(meal) {
     <div class="meal-details-actions">
       <button type="button" class="btn btn-primary btn-sm" id="meal-view-recipe">📖 View Recipe</button>
       ${cartItems.length ? `<button type="button" class="btn btn-secondary btn-sm" id="meal-cart-btn" aria-expanded="false" aria-controls="meal-cart-panel">🛒 Add to Walmart cart</button>` : ""}
-      ${walmart ? `<a href="${esc(walmart)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">🛒 Walmart Grocery List</a>` : ""}
       <button type="button" class="btn btn-secondary btn-sm" id="meal-plan-btn" aria-expanded="false" aria-controls="meal-plan-days">📅 Plan Meal Prep</button>
       ${source ? `<a href="${esc(source)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">🌐 Original Recipe</a>` : ""}
     </div>

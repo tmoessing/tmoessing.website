@@ -14,7 +14,6 @@ categories:
 tags:
   - Family Recipe
   - One Pot
-walmartList: https://www.walmart.com/lists/WL/e958d40b-3ae4-4e32-9bc7-f666aa6f2998
 walmart:
   - 46575468 | 1 | Great Value Original Premium Sausage Roll, 16 oz | sausage
   - 10534044 | 1 | Great Value Chili Beans, 15.5 oz | chili beans

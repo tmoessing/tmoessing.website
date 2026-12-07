@@ -4,8 +4,6 @@
  *   - a Google Calendar button per planned day (5 PM meal-prep events)
  *   - a grocery-run calendar event carrying the combined shopping list
  *   - one "Add week to cart" link for the checked Walmart products of all meals
- *   - a step-through "Shop at Walmart" button over each recipe's Walmart list
- *     for recipes that have a `walmartList`
  *   - one merged ingredient checklist with Copy
  *
  * The plan is saved in localStorage per week, so it survives closing the page
@@ -18,7 +16,6 @@ import {
   calendarEventUrl,
   combineIngredients,
   bulletList,
-  groceryLink,
   walmartItems
 } from "./util.js";
 import { walmartCartHTML, wireWalmartCart } from "./WalmartCart.js";
@@ -39,7 +36,7 @@ let plan = null;
 /* ---------- persistence ---------- */
 
 function emptyPlan(weekKey) {
-  return { week: weekKey, days: {}, grocery: { type: "", day: "" }, shopped: [], checked: [], cart: {} };
+  return { week: weekKey, days: {}, grocery: { type: "", day: "" }, checked: [], cart: {} };
 }
 
 function loadPlan(weekKey) {
@@ -249,42 +246,18 @@ function groceryCalendarUrl(g, day, entries) {
   if (meals.length) details.push(`For: ${meals.join(", ")}`);
   const items = combineIngredients(entries).map((i) => i.text);
   if (items.length) details.push(`Shopping list:\n${bulletList(items, 60)}`);
-  const lists = entries
-    .map((e) => [e.meal.title, groceryLink(e.meal, "walmart")])
-    .filter(([, url]) => url)
-    .map(([title, url]) => `${title}: ${url}`);
-  if (lists.length) details.push(`Walmart lists:\n${lists.join("\n")}`);
   return calendarEventUrl({ title: g.title, day, minutes: g.minutes, details: details.join("\n\n") });
 }
 
 function walmartHTML(entries) {
   if (!entries.length) return `<p class="planner-note">Plan some meals and their Walmart products show up here.</p>`;
-  const withList = entries.filter((e) => groceryLink(e.meal, "walmart"));
   const cartItems = walmartItems(entries);
-  const without = entries.filter((e) => !groceryLink(e.meal, "walmart") && !(e.meal.walmart || []).length);
-  plan.shopped = plan.shopped.filter((s) => withList.some((e) => e.meal.slug === s));
-
+  const without = entries.filter((e) => !(e.meal.walmart || []).length);
   const cartHTML = cartItems.length ? walmartCartHTML(cartItems, plan.cart) : "";
-
-  let main = "";
-  if (withList.length) {
-    const next = withList.find((e) => !plan.shopped.includes(e.meal.slug));
-    const done = withList.length - withList.filter((e) => !plan.shopped.includes(e.meal.slug)).length;
-    main = next
-      ? `<a class="btn btn-primary" id="planner-walmart-next" data-slug="${esc(next.meal.slug)}"
-            href="${esc(groceryLink(next.meal, "walmart"))}" target="_blank" rel="noopener noreferrer">
-           🛒 Open ${esc(next.meal.title)} list (${done + 1} of ${withList.length})</a>
-         <p class="planner-note">On Walmart, tap <strong>Add all to cart</strong>, then come back for the next list. Your cart becomes the week's combined list.</p>`
-      : `<p class="planner-done">✓ All ${withList.length} Walmart list${withList.length === 1 ? "" : "s"} opened. Check your cart!</p>
-         <button type="button" class="btn btn-outline btn-sm" id="planner-walmart-reset">Start over</button>`;
-    main += `<ul class="planner-shoplist">${withList
-      .map((e) => `<li class="${plan.shopped.includes(e.meal.slug) ? "done" : ""}">${plan.shopped.includes(e.meal.slug) ? "✓" : "○"} ${esc(e.meal.title)}</li>`)
-      .join("")}</ul>`;
-  }
   const missing = without.length
     ? `<p class="planner-note">No Walmart products yet for: ${without.map((e) => esc(e.meal.title)).join(", ")}. Add them as <code>walmart:</code> in the recipe file.</p>`
     : "";
-  return cartHTML + main + missing;
+  return cartHTML + missing;
 }
 
 function ingredientsHTML(entries) {
@@ -353,22 +326,6 @@ function wire(entries) {
       savePlan();
     }
   });
-
-  const next = root.querySelector("#planner-walmart-next");
-  if (next)
-    next.addEventListener("click", () => {
-      // The link itself opens Walmart in a new tab; advance the step-through.
-      plan.shopped.push(next.dataset.slug);
-      savePlan();
-      setTimeout(render, 0);
-    });
-  const reset = root.querySelector("#planner-walmart-reset");
-  if (reset)
-    reset.addEventListener("click", () => {
-      plan.shopped = [];
-      savePlan();
-      render();
-    });
 
   root.querySelectorAll(".planner-ingredients input[data-item]").forEach((box) =>
     box.addEventListener("change", () => {

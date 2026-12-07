@@ -15,7 +15,6 @@ categories:
   - Quick Meals
 tags:
   - Weeknight
-walmartList: https://www.walmart.com/lists/WL/c7936b36-0a9e-45de-8f6a-9890c1a193c5
 walmart:
   - 44390952 | 1 | Fresh Green Whole Asparagus Bunch | asparagus
   - 13033144 | 1 | Great Value Alfredo Pasta Sauce, 16 oz | Alfredo sauce

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:58:57.210Z",
+  "generatedAt": "2026-12-07T22:54:14.749Z",
   "categories": [
     "Breakfast",
     "Main Course",
@@ -429,7 +429,6 @@
       "tags": [
         "Weeknight"
       ],
-      "walmartList": "https://www.walmart.com/lists/WL/c7936b36-0a9e-45de-8f6a-9890c1a193c5",
       "walmart": [
         {
           "id": "44390952",
@@ -1280,7 +1279,6 @@
         "Sheet Pan"
       ],
       "recipeSource": "https://www.walmart.com/i/recipes/Chicken-sausage-sheet-pan-dinner/846993",
-      "walmartList": "https://www.walmart.com/lists/WL/3215fcc6-da41-46e8-9de0-766df1803eb4",
       "walmart": [
         {
           "id": "129692794",
@@ -1873,7 +1871,6 @@
       "tags": [
         "Breakfast for Dinner"
       ],
-      "walmartList": "https://www.walmart.com/lists/WL/8ec74abe-0818-4797-9f62-cee9d4a3d3ad",
       "walmart": [
         {
           "id": "172844767",
@@ -2095,7 +2092,6 @@
         "Lunch",
         "Sandwich"
       ],
-      "walmartList": "https://www.walmart.com/lists/WL/ce189f62-2351-415e-ac11-84af9455a408",
       "walmart": [
         {
           "id": "46491756",
@@ -4372,7 +4368,6 @@
         "Family Recipe",
         "One Pot"
       ],
-      "walmartList": "https://www.walmart.com/lists/WL/e958d40b-3ae4-4e32-9bc7-f666aa6f2998",
       "walmart": [
         {
           "id": "46575468",

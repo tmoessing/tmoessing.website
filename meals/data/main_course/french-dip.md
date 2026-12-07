@@ -14,7 +14,6 @@ categories:
 tags:
   - Lunch
   - Sandwich
-walmartList: https://www.walmart.com/lists/WL/ce189f62-2351-415e-ac11-84af9455a408
 walmart:
   - 46491756 | 1 | Freshness Guaranteed French Bread Loaf, 14 oz | French bread
   - 15543985 | 1 | Land O'Frost Premium Roast Beef, 10 oz | roast beef

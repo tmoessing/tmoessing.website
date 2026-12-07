@@ -15,7 +15,6 @@ tags:
   - Weeknight
   - Sheet Pan
 recipeSource: https://www.walmart.com/i/recipes/Chicken-sausage-sheet-pan-dinner/846993
-walmartList: https://www.walmart.com/lists/WL/3215fcc6-da41-46e8-9de0-766df1803eb4
 walmart:
   - 129692794 | 1 | Great Value Original Breakfast Pork Sausage Links, 12 oz | sausage
   - 44390964 | 1 | Fresh Whole Sweet Potato | sweet potato

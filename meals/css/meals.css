@@ -519,16 +519,12 @@
 .planner-grocery-row .btn { text-decoration: none; }
 .planner-note { font-size: 0.85rem; color: var(--text-muted); margin-top: var(--spacing-sm); }
 .planner-note code { font-size: 0.8rem; }
-.planner-done { font-weight: 700; color: var(--text-primary); margin-bottom: var(--spacing-sm); }
-#planner-walmart-next, .walmart-add { text-decoration: none; }
+.walmart-add { text-decoration: none; }
 .walmart-cart .walmart-items input:checked + .planner-item-text { text-decoration: none; color: inherit; }
 .walmart-cart .walmart-items input:not(:checked) + .planner-item-text { color: var(--text-muted); }
 .walmart-add[aria-disabled="true"] { opacity: 0.5; pointer-events: none; }
 .walmart-cart .planner-note { margin: 0 0 var(--spacing-sm); }
 .walmart-cart-actions { display: flex; flex-wrap: wrap; gap: var(--spacing-sm); margin-bottom: var(--spacing-sm); }
-.planner-shoplist { list-style: none; margin: var(--spacing-sm) 0 0; padding: 0; color: var(--text-secondary); font-size: 0.9rem; }
-.planner-shoplist li { padding: 2px 0; }
-.planner-shoplist li.done { color: var(--text-muted); text-decoration: line-through; }
 .planner-ingredients { list-style: none; margin: 0 0 var(--spacing-md); padding: 0; columns: 2 260px; column-gap: var(--spacing-xl); }
 .planner-ingredients li { break-inside: avoid; padding: 3px 0; }
 .planner-ingredients label { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; cursor: pointer; color: var(--text-secondary); }
