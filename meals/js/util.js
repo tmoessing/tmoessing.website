@@ -95,17 +95,7 @@ export function sortMeals(meals, key) {
   return arr;
 }
 
-/* ---------- grocery providers (extensible) ---------- */
-
-/**
- * Resolve a meal's grocery-list link. Today only Walmart, but keyed by provider
- * so more can be added without touching the modal.
- */
-export function groceryLink(meal, provider = "walmart") {
-  const providers = { walmart: meal.walmartList };
-  const url = providers[provider];
-  return url && /^https?:\/\//i.test(url) ? url : null;
-}
+/* ---------- Walmart cart ---------- */
 
 /** Walmart's multi-item cart link: items=ID|QTY,ID|QTY,... */
 const WALMART_CART_URL = "https://affil.walmart.com/cart/addToCart?items=";

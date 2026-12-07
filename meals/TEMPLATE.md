@@ -29,7 +29,6 @@ tags:
 
 # Optional links. Leave blank to hide the button.
 recipeSource:       # where the recipe came from (URL)
-walmartList:        # a Walmart grocery-list URL
 
 # Optional: products for the "Add to Walmart cart" button, one per line:
 #   ID | quantity | product name | which ingredient it's for
