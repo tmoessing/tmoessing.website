@@ -45,10 +45,9 @@ export function createMealCard(meal) {
         <span class="meal-chip" title="Servings">🍽 ${esc(servingsLabel(meal.servings))}</span>
       </div>
       ${cats ? `<div class="meal-cat-chips card-tags">${cats}</div>` : ""}
-      <div class="meal-card-actions">
-        <button class="btn btn-primary btn-sm meal-view-btn" type="button">📖 View Recipe</button>
-        ${meal.walmart && meal.walmart.length ? `<button class="btn btn-secondary btn-sm meal-cart-btn" type="button" aria-label="Add to Walmart cart: ${esc(meal.title)}">🛒 Add to Walmart cart</button>` : ""}
-      </div>
+      ${meal.walmart && meal.walmart.length ? `<div class="meal-card-actions">
+        <button class="btn btn-secondary btn-sm meal-cart-btn" type="button" aria-label="Add to Walmart cart: ${esc(meal.title)}">🛒 Add to Walmart cart</button>
+      </div>` : ""}
     </div>
   `;
 
