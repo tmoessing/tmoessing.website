@@ -9,6 +9,7 @@
  * - lockScroll() / unlockScroll(): ref-counted body scroll lock, shared with
  *   the week planner so stacked modals don't unlock the page prematurely.
  */
+import { icon } from "./icons.js";
 import {
   esc,
   getTagStyle,
@@ -52,7 +53,7 @@ function openModal(html) {
   overlay.className = "meal-modal-overlay details-overlay";
   overlay.innerHTML = `
     <div class="meal-modal" role="dialog" aria-modal="true" aria-label="Meal details">
-      <button class="meal-modal-close" type="button" aria-label="Close">✕</button>
+      <button class="meal-modal-close" type="button" aria-label="Close">${icon("x")}</button>
       <div class="meal-modal-body">${html}</div>
     </div>`;
   document.body.appendChild(overlay);
@@ -78,13 +79,13 @@ function destroyOverlay() {
 
 function metaRow(meal) {
   const items = [];
-  if (Number(meal.prepTime) > 0) items.push(`⏱ Prep ${minutesLabel(meal.prepTime)}`);
-  if (Number(meal.cookTime) > 0) items.push(`🔥 Cook ${minutesLabel(meal.cookTime)}`);
+  if (Number(meal.prepTime) > 0) items.push(["clock", `Prep ${minutesLabel(meal.prepTime)}`]);
+  if (Number(meal.cookTime) > 0) items.push(["flame", `Cook ${minutesLabel(meal.cookTime)}`]);
   const total = totalMinutes(meal);
-  if (total > 0) items.push(`⏲ Total ${minutesLabel(total)}`);
-  if (Number(meal.estimatedCost) > 0) items.push(`💲 ${money(meal.estimatedCost)}`);
-  if (Number(meal.servings) > 0) items.push(`🍽 ${servingsLabel(meal.servings)}`);
-  return items.map((t) => `<span class="meal-meta">${esc(t)}</span>`).join("");
+  if (total > 0) items.push(["timer", `Total ${minutesLabel(total)}`]);
+  if (Number(meal.estimatedCost) > 0) items.push(["dollar", money(meal.estimatedCost)]);
+  if (Number(meal.servings) > 0) items.push(["utensils", servingsLabel(meal.servings)]);
+  return items.map(([name, t]) => `<span class="meal-meta">${icon(name)}${esc(t)}</span>`).join("");
 }
 
 function nutritionRow(meal) {
@@ -127,10 +128,10 @@ function detailsHTML(meal) {
 
   const actions = `
     <div class="meal-details-actions">
-      <button type="button" class="btn btn-primary btn-sm" id="meal-view-recipe">📖 View Recipe</button>
-      ${cartItems.length ? `<button type="button" class="btn btn-secondary btn-sm" id="meal-cart-btn" aria-expanded="false" aria-controls="meal-cart-panel">🛒 Add to Walmart cart</button>` : ""}
-      <button type="button" class="btn btn-secondary btn-sm" id="meal-plan-btn" aria-expanded="false" aria-controls="meal-plan-days">📅 Plan Meal Prep</button>
-      ${source ? `<a href="${esc(source)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">🌐 Original Recipe</a>` : ""}
+      <button type="button" class="btn btn-primary btn-sm" id="meal-view-recipe">${icon("book")}View Recipe</button>
+      ${cartItems.length ? `<button type="button" class="btn btn-secondary btn-sm" id="meal-cart-btn" aria-expanded="false" aria-controls="meal-cart-panel">${icon("cart")}Add to Walmart cart</button>` : ""}
+      <button type="button" class="btn btn-secondary btn-sm" id="meal-plan-btn" aria-expanded="false" aria-controls="meal-plan-days">${icon("calendar")}Plan Meal Prep</button>
+      ${source ? `<a href="${esc(source)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">${icon("globe")}Original Recipe</a>` : ""}
     </div>
     ${cartItems.length ? `<div class="meal-plan-days" id="meal-cart-panel" hidden>${walmartCartHTML(cartItems)}</div>` : ""}
     <div class="meal-plan-days" id="meal-plan-days" hidden>

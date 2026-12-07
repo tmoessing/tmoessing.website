@@ -3,6 +3,7 @@
  * tick the products you need, then one link adds just those to the cart.
  */
 import { esc, walmartCartUrl } from "./util.js";
+import { icon } from "./icons.js";
 
 /** Optional products start unticked; everything else starts ticked. */
 function startsChecked(item, saved) {
@@ -55,7 +56,7 @@ export function wireWalmartCart(root, items, { label, onChange } = {}) {
       link.removeAttribute("href"); // nothing ticked: not a link
       link.setAttribute("aria-disabled", "true");
     }
-    link.textContent = `🛒 ${label} (${on.size} of ${items.length})`;
+    link.innerHTML = `${icon("cart")}${esc(label)} (${on.size} of ${items.length})`;
     all.textContent = on.size === items.length ? "Uncheck all" : "Check all";
   };
   const changed = () => {

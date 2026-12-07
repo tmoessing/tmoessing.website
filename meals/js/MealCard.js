@@ -11,6 +11,7 @@ import {
   money,
   servingsLabel
 } from "./util.js";
+import { icon } from "./icons.js";
 
 export function createMealCard(meal) {
   const card = document.createElement("article");
@@ -27,7 +28,7 @@ export function createMealCard(meal) {
     .slice(0, 3)
     .map((c) => {
       const s = getTagStyle(c);
-      return `<span class="skill-tag" style="background:${s.bg};color:${s.text};border-color:transparent;">🏷 ${esc(c)}</span>`;
+      return `<span class="skill-tag" style="background:${s.bg};color:${s.text};border-color:transparent;">${icon("tag")}${esc(c)}</span>`;
     })
     .join("");
 
@@ -37,16 +38,16 @@ export function createMealCard(meal) {
            loading="lazy" onerror="this.onerror=null;this.src='${esc(fallback)}';">
     </div>
     <div class="meal-card-body">
-      <h3 class="meal-title">${esc(meal.title)}${meal.hidden === true ? ` <span class="meal-hidden-badge" title="Hidden: only shown with ?hidden in the address">🙈 Hidden</span>` : ""}</h3>
+      <h3 class="meal-title">${esc(meal.title)}${meal.hidden === true ? ` <span class="meal-hidden-badge" title="Hidden: only shown with ?hidden in the address">${icon("eyeOff")}Hidden</span>` : ""}</h3>
       <p class="meal-desc">${esc(meal.description || "")}</p>
       <div class="meal-chips">
-        <span class="meal-chip" title="Prep time">⏱ ${esc(minutesLabel(meal.prepTime))}</span>
-        <span class="meal-chip" title="Estimated cost">💲 ${esc(money(meal.estimatedCost))}</span>
-        <span class="meal-chip" title="Servings">🍽 ${esc(servingsLabel(meal.servings))}</span>
+        <span class="meal-chip" title="Prep time">${icon("clock")} ${esc(minutesLabel(meal.prepTime))}</span>
+        <span class="meal-chip" title="Estimated cost">${icon("dollar")} ${esc(money(meal.estimatedCost))}</span>
+        <span class="meal-chip" title="Servings">${icon("utensils")} ${esc(servingsLabel(meal.servings))}</span>
       </div>
       ${cats ? `<div class="meal-cat-chips card-tags">${cats}</div>` : ""}
       ${meal.walmart && meal.walmart.length ? `<div class="meal-card-actions">
-        <button class="btn btn-secondary btn-sm meal-cart-btn" type="button" aria-label="Add to Walmart cart: ${esc(meal.title)}">🛒 Add to Walmart cart</button>
+        <button class="btn btn-secondary btn-sm meal-cart-btn" type="button" aria-label="Add to Walmart cart: ${esc(meal.title)}">${icon("cart")}Add to Walmart cart</button>
       </div>` : ""}
     </div>
   `;
