@@ -19,9 +19,9 @@ const VIEWS = ["grid", "compact", "list"];
 function readStoredView() {
   try {
     const v = localStorage.getItem(VIEW_KEY);
-    return VIEWS.includes(v) ? v : "grid";
+    return VIEWS.includes(v) ? v : "list";
   } catch {
-    return "grid";
+    return "list";
   }
 }
 const DATA_URL = "../meals/data/meals.json?v=1";
