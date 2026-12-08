@@ -7,11 +7,8 @@ servings: 6
 estimatedCost: 7
 categories:
   - Side Dish
-  - Comfort Food
-  - Budget Friendly
 tags:
   - Grandma
-  - Soup
 walmart:
   - 10403017 | 1 | Great Value All-Purpose Flour, 5 lb | flour
   - 16627955 | 1 | Great Value Double Acting Baking Powder, 8.1 oz | baking powder

@@ -9,7 +9,6 @@ categories:
   - Dessert
 tags:
   - Grandma
-  - Holiday
 walmart:
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar

@@ -7,12 +7,6 @@ servings: 3
 estimatedCost: 7
 categories:
   - Main Course
-  - Chicken
-  - Comfort Food
-  - Quick Meals
-tags:
-  - Crescent Rolls
-  - Kid Friendly
 walmart:
   - 42613740 | 1 | Great Value Less Sodium Chunk Chicken Breast, 12.5 oz | cooked chicken
   - 10452429 | 1 | Great Value Cream Cheese Brick, 8 oz | cream cheese

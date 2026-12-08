@@ -7,13 +7,6 @@ servings: 4
 estimatedCost: 4
 categories:
   - Main Course
-  - Chicken
-  - Pork
-  - Healthy
-  - Budget Friendly
-tags:
-  - Weeknight
-  - Sheet Pan
 recipeSource: https://www.walmart.com/i/recipes/Chicken-sausage-sheet-pan-dinner/846993
 walmart:
   - 129692794 | 1 | Great Value Original Breakfast Pork Sausage Links, 12 oz | sausage

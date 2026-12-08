@@ -7,14 +7,6 @@ servings: 4
 estimatedCost: 17
 categories:
   - Main Course
-  - Chicken
-  - Rice
-  - Mexican
-  - High Protein
-  - Meal Prep
-tags:
-  - Foil Packet
-  - Make Ahead
 walmart:
   - 10315395 | 1 | Great Value Long Grain Rice, 5 lb | rice
   - 379517847 | 1 | Great Value Taco Seasoning Mix, 1 oz | taco seasoning

@@ -7,12 +7,6 @@ servings: 4
 estimatedCost: 5
 categories:
   - Side Dish
-  - Vegetarian
-  - Gluten Free
-  - Budget Friendly
-tags:
-  - Potatoes
-  - Microwave
 walmart:
   - 44391004 | 4 | Russet Baking Potato, Each | potatoes
   - 10315102 | 1 | Great Value Extra Virgin Olive Oil, 17 fl oz | olive oil

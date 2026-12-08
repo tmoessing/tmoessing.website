@@ -7,12 +7,8 @@ servings: 4
 estimatedCost: 31
 categories:
   - Side Dish
-  - Vegetarian
-  - Asian
-  - Healthy
 tags:
   - Grandma
-  - Salad
 walmart:
   - 41752773 | 1 | Fresh Lemon, Each | lemon juice
   - 51259212 | 1 | Yellow Onion, Each | onion

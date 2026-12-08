@@ -7,13 +7,6 @@ servings: 4
 estimatedCost: 7
 categories:
   - Main Course
-  - Pork
-  - Comfort Food
-  - Budget Friendly
-  - Quick Meals
-tags:
-  - Family Recipe
-  - One Pot
 walmart:
   - 46575468 | 1 | Great Value Original Premium Sausage Roll, 16 oz | sausage
   - 10534044 | 1 | Great Value Chili Beans, 15.5 oz | chili beans

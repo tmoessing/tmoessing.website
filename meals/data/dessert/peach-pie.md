@@ -7,11 +7,8 @@ servings: 8
 estimatedCost: 13
 categories:
   - Dessert
-  - American
 tags:
   - Grandma
-  - Pie
-  - Summer
 walmart:
   - 10403017 | 1 | Great Value All-Purpose Flour, 5 lb | flour
   - 41752773 | 1 | Fresh Lemon, Each | lemon

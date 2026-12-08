@@ -7,11 +7,8 @@ servings: 6
 estimatedCost: 14
 categories:
   - Main Course
-  - Seafood
-  - Comfort Food
 tags:
   - Grandma
-  - Soup
 walmart:
   - 51259212 | 1 | Yellow Onion, Each | onions
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter

@@ -7,12 +7,8 @@ servings: 8
 estimatedCost: 3
 categories:
   - Side Dish
-  - Vegetarian
-  - Vegan
-  - Gluten Free
 tags:
   - Grandma
-  - Canning
 walmart:
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar
 ---

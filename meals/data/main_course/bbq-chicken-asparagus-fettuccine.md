@@ -7,14 +7,6 @@ servings: 4
 estimatedCost: 20
 categories:
   - Main Course
-  - Chicken
-  - Pasta
-  - Italian
-  - High Protein
-  - Grill
-  - Quick Meals
-tags:
-  - Weeknight
 walmart:
   - 44390952 | 1 | Fresh Green Whole Asparagus Bunch | asparagus
   - 13033144 | 1 | Great Value Alfredo Pasta Sauce, 16 oz | Alfredo sauce

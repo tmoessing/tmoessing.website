@@ -7,8 +7,6 @@ servings: 8
 estimatedCost: 7
 categories:
   - Dessert
-  - Comfort Food
-  - Budget Friendly
 tags:
   - Grandma
 walmart:

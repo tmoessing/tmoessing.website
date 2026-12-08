@@ -7,16 +7,6 @@ servings: 6
 estimatedCost: 8
 categories:
   - Main Course
-  - Chicken
-  - Comfort Food
-  - Meal Prep
-  - Budget Friendly
-  - American
-tags:
-  - Bisquick
-  - Weeknight
-  - Freezer Friendly
-  - Casserole
 recipeSource: https://www.allrecipes.com/recipe/179376/impossibly-easy-chicken-pot-pie/
 walmart:
   - 817042496 | 1 | Great Value Mixed Vegetables, 12 oz (Frozen) | frozen mixed vegetables

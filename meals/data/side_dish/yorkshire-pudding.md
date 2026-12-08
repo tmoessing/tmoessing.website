@@ -7,8 +7,6 @@ servings: 8
 estimatedCost: 12
 categories:
   - Side Dish
-  - Comfort Food
-  - Budget Friendly
 tags:
   - Grandma
 walmart:

@@ -7,14 +7,6 @@ servings: 24
 estimatedCost: 10
 categories:
   - Side Dish
-  - Vegetarian
-  - Budget Friendly
-tags:
-  - Mission Friend
-  - Bread
-  - Rolls
-  - No Knead
-  - Recipe Card
 walmart:
   - 453472924 | 1 | Great Value Active Dry Yeast, 0.25 oz, 3 Count | yeast
   - 10403017 | 1 | Great Value All-Purpose Flour, 5 lb | flour

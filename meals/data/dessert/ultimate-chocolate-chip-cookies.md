@@ -9,7 +9,6 @@ categories:
   - Dessert
 tags:
   - Grandma
-  - Cookies
 walmart:
   - 10315012 | 1 | Great Value Light Brown Sugar, 32 oz | brown sugar
   - 10450114 | 1 | Great Value Whole Vitamin D Milk, Gallon | milk

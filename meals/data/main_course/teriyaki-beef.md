@@ -7,9 +7,6 @@ servings: 6
 estimatedCost: 44
 categories:
   - Main Course
-  - Beef
-  - Asian
-  - High Protein
 tags:
   - Grandma
 walmart:

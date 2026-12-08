@@ -7,10 +7,6 @@ servings: 36
 estimatedCost: 4
 categories:
   - Dessert
-  - Budget Friendly
-tags:
-  - Cookies
-  - Family Favorite
 walmart:
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter
   - 10447786 | 1 | C&H Pure Cane Dark Brown Sugar, 2 lb | dark brown sugar

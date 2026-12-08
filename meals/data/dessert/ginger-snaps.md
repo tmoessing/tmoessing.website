@@ -7,10 +7,8 @@ servings: 36
 estimatedCost: 29
 categories:
   - Dessert
-  - Budget Friendly
 tags:
   - Grandma
-  - Cookies
 walmart:
   - 103020312 | 1 | Great Value White Large Eggs, 12 Count | egg
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar

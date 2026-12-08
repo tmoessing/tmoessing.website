@@ -617,5 +617,8 @@
 /* Stroke icons (meals/js/icons.js): 1em square, a little space before the label. */
 .icon.mi { width: 1em; height: 1em; vertical-align: -0.125em; }
 .btn .mi, .picker-pill .mi, .meal-meta .mi, .skill-tag .mi, .meal-hidden-badge .mi, .planner-title .mi { margin-right: 0.35em; }
-.planner-cal .mi, .meal-modal-close .mi { margin-right: 0; }
+.planner-cal .mi, .meal-modal-close .mi, .course-icon-chip .mi { margin-right: 0; }
+/* Course chip on cards: just the icon, a touch larger than the label text. */
+.skill-tag.course-icon-chip { display: inline-flex; align-items: center; justify-content: center; }
+.course-icon-chip .mi { width: 1.25em; height: 1.25em; }
 .meal-modal-close .mi { width: 1.1em; height: 1.1em; }

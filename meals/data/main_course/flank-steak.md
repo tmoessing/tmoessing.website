@@ -7,9 +7,6 @@ servings: 4
 estimatedCost: 38
 categories:
   - Main Course
-  - Beef
-  - High Protein
-  - Grill
 tags:
   - Grandma
 walmart:

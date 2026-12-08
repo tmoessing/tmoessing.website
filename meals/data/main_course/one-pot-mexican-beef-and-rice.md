@@ -7,13 +7,8 @@ servings: 6
 estimatedCost: 23
 categories:
   - Main Course
-  - Beef
-  - Rice
-  - Mexican
-  - Comfort Food
 tags:
   - Want to Try
-  - One Pot
 recipeSource: https://www.walmart.com/i/recipes/One-pot-mexican-beef-and-rice-with-cheese/845694
 walmart:
   - 936536712 | 1 | 73% Lean Ground Beef, 1 lb Roll (Frozen) | ground beef

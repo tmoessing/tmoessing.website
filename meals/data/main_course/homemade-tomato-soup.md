@@ -7,13 +7,8 @@ servings: 48
 estimatedCost: 9
 categories:
   - Main Course
-  - Vegetarian
-  - Comfort Food
 tags:
   - Grandma
-  - Canning
-  - Soup
-  - Big Batch
 walmart:
   - 24269854 | 3 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter
   - 44390945 | 6 | Fresh Green Bell Pepper, Each | green peppers

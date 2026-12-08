@@ -7,13 +7,6 @@ servings: 4
 estimatedCost: 15
 categories:
   - Main Course
-  - Chicken
-  - High Protein
-  - Low Carb
-  - Quick Meals
-tags:
-  - Weeknight
-  - Easy Cleanup
 walmart:
   - 10414680 | 1 | Great Value Boneless Skinless Chicken Breasts, 3 lb (Frozen) | chicken breasts
   - 10309038 | 1 | Grill Mates Garlic, Herb & Wine Marinade Mix, 0.87 oz | Grill Mates seasoning

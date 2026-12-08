@@ -1,6 +1,7 @@
 /**
  * Factory for a single meal card. Cover on the left, info on the right, with
  * emoji info-chips (prep time / cost / servings) and colored category chips.
+ * The course (Breakfast, Main Course, …) shows as an icon-only chip.
  * The whole card is a keyboard-operable button that opens the details modal.
  */
 import {
@@ -12,6 +13,15 @@ import {
   servingsLabel
 } from "./util.js";
 import { icon } from "./icons.js";
+
+/** Course categories that show as an icon instead of their name. */
+const COURSE_ICONS = {
+  Breakfast: "eggFried",
+  "Main Course": "cookingPot",
+  Dessert: "cakeSlice",
+  "Side Dish": "salad",
+  Snack: "popcorn"
+};
 
 export function createMealCard(meal) {
   const card = document.createElement("article");
@@ -28,6 +38,9 @@ export function createMealCard(meal) {
     .slice(0, 3)
     .map((c) => {
       const s = getTagStyle(c);
+      if (COURSE_ICONS[c]) {
+        return `<span class="skill-tag course-icon-chip" title="${esc(c)}" role="img" aria-label="${esc(c)}" style="background:${s.bg};color:${s.text};border-color:transparent;">${icon(COURSE_ICONS[c])}</span>`;
+      }
       return `<span class="skill-tag" style="background:${s.bg};color:${s.text};border-color:transparent;">${icon("tag")}${esc(c)}</span>`;
     })
     .join("");

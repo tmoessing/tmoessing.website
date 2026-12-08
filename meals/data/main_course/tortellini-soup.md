@@ -7,15 +7,6 @@ servings: 8
 estimatedCost: 14
 categories:
   - Main Course
-  - Pork
-  - Pasta
-  - Italian
-  - Comfort Food
-  - Quick Meals
-tags:
-  - Mission Friend
-  - Soup
-  - Crock Pot Friendly
 walmart:
   - 40711369 | 1 | Marketside Mild Ground Italian Sausage, 1 lb | Italian sausage
   - 51259212 | 1 | Yellow Onion, Each | onion

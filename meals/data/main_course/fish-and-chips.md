@@ -7,8 +7,6 @@ servings: 4
 estimatedCost: 12
 categories:
   - Main Course
-  - Seafood
-  - Comfort Food
 tags:
   - Grandma
 walmart:

@@ -7,13 +7,8 @@ servings: 10
 estimatedCost: 17
 categories:
   - Main Course
-  - Pasta
-  - Italian
-  - Vegetarian
-  - Comfort Food
 tags:
   - Grandma
-  - Soup
 walmart:
   - 10899013 | 2 | Great Value Chicken Broth, 32 oz | chicken broth
   - 10450990 | 4 | Great Value Diced Tomatoes, 14.5 oz | tomatoes

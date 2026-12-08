@@ -8,11 +8,8 @@ estimatedCost: 10
 categories:
   - Side Dish
   - Dessert
-  - Vegetarian
 tags:
   - Grandma
-  - Jell-O Salad
-  - Holiday
 walmart:
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar
   - 13812772 | 1 | Jell-O Orange Gelatin Dessert Mix, 3 oz | orange Jell-O

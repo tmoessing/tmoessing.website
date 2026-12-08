@@ -7,13 +7,6 @@ servings: 4
 estimatedCost: 10
 categories:
   - Main Course
-  - Vegetarian
-  - Italian
-  - Budget Friendly
-tags:
-  - Pizza
-  - Calzones
-  - Dough
 walmart:
   - 453472924 | 1 | Great Value Active Dry Yeast, 0.25 oz, 3 Count | active dry yeast
   - 10315102 | 1 | Great Value Extra Virgin Olive Oil, 17 fl oz | olive oil

@@ -7,13 +7,6 @@ servings: 4
 estimatedCost: 11
 categories:
   - Breakfast
-  - Pork
-  - High Protein
-  - American
-  - Comfort Food
-  - Budget Friendly
-tags:
-  - Breakfast for Dinner
 walmart:
   - 172844767 | 1 | Great Value Large White Eggs, 18 Count | eggs
   - 46575468 | 1 | Great Value Original Premium Sausage Roll, 16 oz | sausage

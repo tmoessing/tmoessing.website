@@ -7,12 +7,6 @@ servings: 4
 estimatedCost: 12
 categories:
   - Breakfast
-  - Vegetarian
-  - Budget Friendly
-  - Quick Meals
-tags:
-  - Blender
-  - Dutch Baby
 walmart:
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter
   - 103020312 | 1 | Great Value White Large Eggs, 12 Count | eggs

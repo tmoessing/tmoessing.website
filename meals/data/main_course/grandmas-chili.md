@@ -7,14 +7,6 @@ servings: 4
 estimatedCost: 7
 categories:
   - Main Course
-  - Beef
-  - High Protein
-  - Comfort Food
-  - Budget Friendly
-  - Quick Meals
-tags:
-  - Family Recipe
-  - One Pot
 walmart:
   - 936536712 | 1 | 73% Lean Ground Beef, 1 lb Roll (Frozen) | ground beef
   - 10534038 | 1 | Great Value Black Beans, 15 oz | black beans

@@ -7,10 +7,6 @@ servings: 48
 estimatedCost: 7
 categories:
   - Dessert
-  - Budget Friendly
-tags:
-  - Mission Friend
-  - Cookies
 walmart:
   - 10315012 | 1 | Great Value Light Brown Sugar, 32 oz | brown sugar
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter

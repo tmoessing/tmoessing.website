@@ -7,13 +7,8 @@ servings: 24
 estimatedCost: 6
 categories:
   - Side Dish
-  - Vegetarian
-  - Meal Prep
 tags:
   - Grandma
-  - Bread
-  - Make Ahead
-  - Holiday
 walmart:
   - 453472924 | 1 | Great Value Active Dry Yeast, 0.25 oz, 3 Count | yeast
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar

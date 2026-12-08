@@ -7,12 +7,6 @@ servings: 6
 estimatedCost: 20
 categories:
   - Main Course
-  - Beef
-  - Mexican
-  - Comfort Food
-tags:
-  - Family Favorite
-  - Casserole
 walmart:
   - 936536712 | 1 | 73% Lean Ground Beef, 1 lb Roll (Frozen) | ground beef
   - 51259212 | 1 | Yellow Onion, Each | onion

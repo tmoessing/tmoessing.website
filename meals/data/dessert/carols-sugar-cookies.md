@@ -9,8 +9,6 @@ categories:
   - Dessert
 tags:
   - Grandma
-  - Cookies
-  - Holiday
 walmart:
   - 10403017 | 1 | Great Value All-Purpose Flour, 5 lb | flour
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar

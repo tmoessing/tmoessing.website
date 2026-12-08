@@ -7,12 +7,8 @@ servings: 8
 estimatedCost: 27
 categories:
   - Dessert
-  - American
 tags:
   - Grandma
-  - Pie
-  - Holiday
-  - Thanksgiving
 walmart:
   - 10450114 | 1 | Great Value Whole Vitamin D Milk, Gallon | whole milk
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar

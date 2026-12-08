@@ -7,12 +7,8 @@ servings: 4
 estimatedCost: 23
 categories:
   - Side Dish
-  - Vegetarian
-  - Healthy
-  - Quick Meals
 tags:
   - Grandma
-  - Holiday
 walmart:
   - 10315102 | 1 | Great Value Extra Virgin Olive Oil, 17 fl oz | olive oil
   - 44391023 | 1 | Fresh Green Beans, Bag | green beans

@@ -7,14 +7,6 @@ servings: 24
 estimatedCost: 2
 categories:
   - Dessert
-  - Quick Meals
-  - Budget Friendly
-tags:
-  - Mission Friend
-  - Cookies
-  - Cake Mix
-  - Freezer Friendly
-  - Holiday Baking
 walmart:
   - 704543727 | 1 | Pillsbury Moist Supreme Lemon Cake Mix, 15.25 oz | lemon cake mix
   - 10451002 | 1 | Great Value Vegetable Oil, 48 fl oz | vegetable oil
