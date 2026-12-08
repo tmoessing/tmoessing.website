@@ -21,7 +21,6 @@ walmart:
   - 15716722 | 1 | Grandma's Original Unsulphured Molasses, 12 fl oz | molasses
   - 165382310 | 1 | Great Value Ground Ginger, 1.5 oz | ground ginger
   - 10535119 | 1 | McCormick Ground Cloves, 0.9 oz | ground cloves
-hidden: true
 ---
 ## Ingredients
 - ¾ cup shortening

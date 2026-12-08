@@ -19,7 +19,6 @@ walmart:
   - 160597260 | 1 | Fresh Cilantro, 1 Bunch | cilantro (optional)
   - 44390944 | 3 | Fresh Roma Tomato, Each | tomatoes
   - 44391008 | 1 | Fresh Lime, Each | lime juice
-hidden: true
 ---
 ## Ingredients
 - 3 tomatoes, diced

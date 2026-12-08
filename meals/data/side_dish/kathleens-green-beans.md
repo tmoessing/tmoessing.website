@@ -19,7 +19,6 @@ walmart:
   - 217612954 | 1 | Great Value Crushed Red Pepper, 1.75 oz | red pepper flakes
   - 10307414 | 1 | Kikkoman Teriyaki Marinade & Sauce, 10 fl oz | teriyaki sauce
   - 15841137 | 1 | Great Value Blanched and Slivered Almonds, 10 oz | slivered almonds
-hidden: true
 ---
 ## Ingredients
 - 1 lb fresh green beans

@@ -21,7 +21,6 @@ walmart:
   - 10403017 | 1 | Great Value All-Purpose Flour, 5 lb | flour
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar
   - 51259411 | 1 | Fresh Celery Stalk, Each | celery
-hidden: true
 ---
 ## Ingredients
 - ½ bushel ripe tomatoes (25 lbs)

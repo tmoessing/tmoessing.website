@@ -17,7 +17,6 @@ walmart:
   - 10292454 | 1 | Steinfeld's Home Style Sauerkraut, 32 oz | sauerkraut
   - 23816525 | 1 | Great Value Hickory Smoked Bacon, 12 oz | bacon
   - 31016108 | 1 | Morton & Bassett Caraway Seeds, 2 oz | caraway seeds
-hidden: true
 ---
 ## Ingredients
 - 1 jar (32 oz) Steinfelder sauerkraut

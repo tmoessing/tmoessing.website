@@ -24,7 +24,6 @@ walmart:
   - 631368530 | 1 | Great Value Oregano Leaves, 0.87 oz | oregano
   - 20511545 | 2 | Great Value Cheese Tortellini, 19 oz (Frozen) | tortellini
   - 51259411 | 1 | Fresh Celery Stalk, Each | celery
-hidden: true
 ---
 ## Ingredients
 - 2 quarts chicken broth

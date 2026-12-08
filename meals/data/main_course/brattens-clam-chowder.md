@@ -21,7 +21,6 @@ walmart:
   - 10450338 | 1 | Great Value Half & Half, 32 fl oz | half-and-half
   - 10294375 | 3 | Snow's Chopped Clams, 6.5 oz | clams
   - 10451498 | 2 | Great Value Sliced Potatoes, 15 oz | sliced potatoes
-hidden: true
 ---
 ## Ingredients
 - 1 cup diced onions

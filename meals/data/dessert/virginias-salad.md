@@ -20,7 +20,6 @@ walmart:
   - 10451003 | 1 | Great Value Fruit Cocktail in Juice, 15 oz | fruit cocktail
   - 10450339 | 1 | Great Value Heavy Whipping Cream, 16 oz | whipped cream
   - 10452420 | 1 | Great Value Shredded Mild Cheddar, 8 oz | cheddar cheese
-hidden: true
 ---
 ## Ingredients
 - 1 package orange Jell-O

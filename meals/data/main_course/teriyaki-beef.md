@@ -23,7 +23,6 @@ walmart:
   - 10315653 | 1 | Great Value Naturally Brewed Soy Sauce, 15 fl oz | soy sauce
   - 10292196 | 1 | La Choy Sliced Water Chestnuts, 8 oz | water chestnuts
   - 664106906 | 1 | Great Value Corn Starch, 16 oz | cornstarch
-hidden: true
 ---
 ## Ingredients
 - 2 lbs round steak

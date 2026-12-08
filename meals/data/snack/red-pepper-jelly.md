@@ -20,7 +20,6 @@ walmart:
   - 217612954 | 1 | Great Value Crushed Red Pepper, 1.75 oz | red pepper flakes
   - 10292610 | 1 | Sure-Jell Pectin for Less or No Sugar Needed Recipes, 1.75 oz | pectin
   - 524659395 | 1 | Great Value White Wine Vinegar, 12.7 fl oz | white-wine vinegar
-hidden: true
 ---
 ## Ingredients
 - 1 ½ lb red bell peppers (about 3), cut into 1-inch pieces (6 cups)

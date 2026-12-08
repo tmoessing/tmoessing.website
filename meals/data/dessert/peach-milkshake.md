@@ -15,7 +15,6 @@ tags:
 walmart:
   - 20525252 | 1 | Great Value Homestyle Vanilla Ice Cream, 48 fl oz | vanilla ice cream
   - 216218066 | 2 | Fresh Yellow Peach, Each | peaches
-hidden: true
 ---
 ## Ingredients
 - Vanilla ice cream

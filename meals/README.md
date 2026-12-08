@@ -77,6 +77,16 @@ node meals/build.mjs --strict  # same, but exit with an error if anything's off
 Start a file name with `_` (e.g. `_lasagna.md`) to keep it out of the library
 while you work on it. Rename it to drop the `_` when it's ready.
 
+## Grandma's and Want to Try recipes
+
+Two tags are kept out of the library by default:
+
+- **`Grandma`:** these show up only when you press the **Grandma's** button, which
+  switches the list to Grandma's recipes alone.
+- **`Want to Try`:** press **Show Want to Try** to add these to the list.
+
+They're still in the week planner and still open from a direct link.
+
 ## Hidden recipes
 
 Add `hidden: true` to a recipe's top block to keep it off the library, the

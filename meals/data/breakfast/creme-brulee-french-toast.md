@@ -22,7 +22,6 @@ walmart:
   - 185701051 | 1 | Great Value Thick Sliced Texas Toast, 20 oz | Texas toast
   - 10450338 | 1 | Great Value Half & Half, 32 fl oz | half-and-half
   - 492758994 | 1 | Great Value Pure Maple Syrup, 32 fl oz | maple syrup
-hidden: true
 ---
 ## Ingredients
 **French toast**

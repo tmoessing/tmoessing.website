@@ -21,7 +21,6 @@ walmart:
   - 839181576 | 1 | Great Value Deep Dish Pie Crusts, 9 in, 2 Count (Frozen) | pie crusts
   - 216218066 | 8 | Fresh Yellow Peach, Each | peaches
   - 10535128 | 1 | McCormick Ground Nutmeg, 1.1 oz | ground nutmeg
-hidden: true
 ---
 ## Ingredients
 - 2 pie crust disks (1 for the bottom, 1 for the lattice top)

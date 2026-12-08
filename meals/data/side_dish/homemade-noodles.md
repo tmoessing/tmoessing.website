@@ -16,7 +16,6 @@ walmart:
   - 103020312 | 1 | Great Value White Large Eggs, 12 Count | egg
   - 10450114 | 1 | Great Value Whole Vitamin D Milk, Gallon | milk
   - 10403017 | 1 | Great Value All-Purpose Flour, 5 lb | flour
-hidden: true
 ---
 ## Ingredients
 - 1 beaten egg

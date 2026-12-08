@@ -17,7 +17,6 @@ walmart:
   - 10451315 | 1 | Baby Peeled Carrots, 1 lb | carrots
   - 874892530 | 1 | Colorado Premium Fresh Corned Beef Brisket Point, 2-4.2 lb | corned beef
   - 10292454 | 1 | Steinfeld's Home Style Sauerkraut, 32 oz | sauerkraut
-hidden: true
 ---
 ## Ingredients
 - 1 corned beef roast

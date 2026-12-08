@@ -20,7 +20,6 @@ walmart:
   - 162577028 | 1 | Fresh Navel Orange, Each | orange juice
   - 10450339 | 1 | Great Value Heavy Whipping Cream, 16 oz | whipping cream
   - 10534165 | 1 | Great Value Sweetened Condensed Milk, 14 oz | condensed milk
-hidden: true
 ---
 ## Ingredients
 - 3 cups mashed peaches

@@ -15,7 +15,6 @@ tags:
   - Canning
 walmart:
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar
-hidden: true
 ---
 ## Ingredients
 - Tomatoes (Romas make the best sauce)
