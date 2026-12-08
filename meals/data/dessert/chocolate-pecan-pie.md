@@ -23,7 +23,6 @@ walmart:
   - 432520440 | 1 | Great Value Pecan Halves, 8 oz | pecans
   - 839181576 | 1 | Great Value Deep Dish Pie Crusts, 9 in, 2 Count (Frozen) | pie crust
   - 20525252 | 1 | Great Value Homestyle Vanilla Ice Cream, 48 fl oz | vanilla ice cream
-hidden: true
 ---
 ## Ingredients
 - ½ cup sugar

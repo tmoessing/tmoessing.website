@@ -23,7 +23,6 @@ walmart:
   - 780477258 | 1 | Spice Islands Sesame Seed, 2.2 oz | sesame seeds
   - 23848086 | 1 | Marketside Fresh Baby Spinach, 11 oz | spinach
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar
-hidden: true
 ---
 ## Ingredients
 **Salad**

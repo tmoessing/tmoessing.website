@@ -19,7 +19,6 @@ walmart:
   - 10315486 | 1 | Great Value Baking Soda, 1 lb | baking soda
   - 777839120 | 1 | Jif Creamy Peanut Butter, 16 oz | peanut butter
   - 867099108 | 1 | Crisco All-Vegetable Shortening, 48 oz | shortening
-hidden: true
 ---
 ## Ingredients
 - ¾ cup Jif creamy peanut butter

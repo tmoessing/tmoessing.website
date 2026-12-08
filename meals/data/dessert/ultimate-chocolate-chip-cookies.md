@@ -20,7 +20,6 @@ walmart:
   - 42306176 | 1 | Great Value Semi-Sweet Chocolate Chips, 12 oz | chocolate chips
   - 426222521 | 1 | Crisco Butter Flavor Shortening, 48 oz | butter-flavor shortening
   - 432520440 | 1 | Great Value Pecan Halves, 8 oz | pecans (optional)
-hidden: true
 ---
 ## Ingredients
 - ¾ stick Crisco butter-flavor shortening

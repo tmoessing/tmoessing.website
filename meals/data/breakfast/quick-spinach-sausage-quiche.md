@@ -20,7 +20,6 @@ walmart:
   - 10450114 | 1 | Great Value Whole Vitamin D Milk, Gallon | milk
   - 278655658 | 1 | Birds Eye Creamy Spinach Bake, 13 oz (Frozen) | spinach souffle (creamed spinach)
   - 839181576 | 1 | Great Value Deep Dish Pie Crusts, 9 in, 2 Count (Frozen) | pie crust
-hidden: true
 ---
 ## Ingredients
 - 1 tbsp butter

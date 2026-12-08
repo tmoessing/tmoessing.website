@@ -18,7 +18,6 @@ walmart:
   - 21368021 | 1 | Great Value Pure Vanilla Extract, 1 fl oz | vanilla
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter
   - 12335111 | 1 | Great Value Original Sour Cream, 16 oz | sour cream
-hidden: true
 ---
 ## Ingredients
 - 3 ¼ cups flour

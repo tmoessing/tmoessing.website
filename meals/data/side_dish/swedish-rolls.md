@@ -22,7 +22,6 @@ walmart:
   - 103020312 | 1 | Great Value White Large Eggs, 12 Count | egg yolks
   - 10450339 | 1 | Great Value Heavy Whipping Cream, 16 oz | heavy cream
   - 10534163 | 1 | Great Value Evaporated Milk, 12 fl oz | evaporated milk
-hidden: true
 ---
 ## Ingredients
 **Yeast mixture**

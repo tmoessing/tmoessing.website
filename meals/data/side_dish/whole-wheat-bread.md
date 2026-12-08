@@ -21,7 +21,6 @@ walmart:
   - 10450114 | 1 | Great Value Whole Vitamin D Milk, Gallon | milk
   - 10403017 | 2 | Great Value All-Purpose Flour, 5 lb | white flour
   - 10311314 | 1 | Gold Medal Whole Wheat Flour, 5 lb | whole wheat flour
-hidden: true
 ---
 ## Ingredients
 **Bowl 1**

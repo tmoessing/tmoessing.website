@@ -16,7 +16,6 @@ walmart:
   - 41752773 | 4 | Fresh Lemon, Each | lemons
   - 103020312 | 1 | Great Value White Large Eggs, 12 Count | egg yolks
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter
-hidden: true
 ---
 ## Ingredients
 - 1 cup granulated sugar

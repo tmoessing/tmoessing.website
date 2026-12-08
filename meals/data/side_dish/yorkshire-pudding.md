@@ -16,7 +16,6 @@ walmart:
   - 10450114 | 1 | Great Value Whole Vitamin D Milk, Gallon | milk
   - 103020312 | 1 | Great Value White Large Eggs, 12 Count | eggs
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter
-hidden: true
 ---
 ## Ingredients
 - 1 cup flour

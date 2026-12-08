@@ -24,7 +24,6 @@ walmart:
   - 165382310 | 1 | Great Value Ground Ginger, 1.5 oz | ground ginger
   - 15716722 | 1 | Grandma's Original Unsulphured Molasses, 12 fl oz | molasses
   - 839181576 | 1 | Great Value Deep Dish Pie Crusts, 9 in, 2 Count (Frozen) | pie crust
-hidden: true
 ---
 ## Ingredients
 - 3 cups mashed pumpkin (1 large can)
