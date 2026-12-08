@@ -41,7 +41,7 @@ const STRICT = process.argv.includes("--strict");
 // in case they're a typo like `prepTme`.
 const KNOWN_FIELDS = [
   "title", "description", "prepTime", "cookTime", "totalTime", "servings",
-  "estimatedCost", "categories", "tags", "image", "walmartList", "walmart", "recipeSource",
+  "estimatedCost", "categories", "tags", "image", "walmart", "recipeSource",
   "prepDuration", "nutrition", "hidden",
   // reserved for future UI features
   "rating", "timesCooked", "lastCooked", "difficulty", "favorite"
@@ -261,7 +261,7 @@ function parseMeal(file, text) {
   // normalize empty container keys
   if (meal.categories == null) meal.categories = [];
   if (meal.tags == null) meal.tags = [];
-  // drop blank optional fields (e.g. `walmartList:` left empty) so the UI
+  // drop blank optional fields (e.g. `recipeSource:` left empty) so the UI
   // hides those buttons and the JSON stays clean
   for (const [k, v] of Object.entries(meal)) {
     if (v === null || v === "") delete meal[k];

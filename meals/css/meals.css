@@ -304,10 +304,15 @@
   margin-top: 0;
 }
 .meals-grid.list-view .meal-cat-chips .skill-tag { white-space: nowrap; flex-shrink: 0; padding: 2px 8px; font-size: 0.7rem; }
-.meals-grid.list-view .meal-desc,
-.meals-grid.list-view .meal-card-actions { display: none; }
+.meals-grid.list-view .meal-desc { display: none; }
+/* Add to cart sits at the far right of the row */
+.meals-grid.list-view .meal-card-actions { margin: 0 0 0 auto; flex-wrap: nowrap; flex-shrink: 0; }
+.meals-grid.list-view .meal-cart-btn { white-space: nowrap; }
+.meals-grid.list-view .meal-cart-store { display: none; }
 @media (max-width: 640px) {
   .meals-grid.list-view .meal-cat-chips { display: none; }
+  .meals-grid.list-view .meal-cart-label { display: none; }
+  .meals-grid.list-view .meal-cart-btn .mi { margin-right: 0; }
   .meals-grid.list-view .meal-chip:not(:first-child) { display: none; }
 }
 
@@ -519,16 +524,12 @@
 .planner-grocery-row .btn { text-decoration: none; }
 .planner-note { font-size: 0.85rem; color: var(--text-muted); margin-top: var(--spacing-sm); }
 .planner-note code { font-size: 0.8rem; }
-.planner-done { font-weight: 700; color: var(--text-primary); margin-bottom: var(--spacing-sm); }
-#planner-walmart-next, .walmart-add { text-decoration: none; }
+.walmart-add { text-decoration: none; }
 .walmart-cart .walmart-items input:checked + .planner-item-text { text-decoration: none; color: inherit; }
 .walmart-cart .walmart-items input:not(:checked) + .planner-item-text { color: var(--text-muted); }
 .walmart-add[aria-disabled="true"] { opacity: 0.5; pointer-events: none; }
 .walmart-cart .planner-note { margin: 0 0 var(--spacing-sm); }
 .walmart-cart-actions { display: flex; flex-wrap: wrap; gap: var(--spacing-sm); margin-bottom: var(--spacing-sm); }
-.planner-shoplist { list-style: none; margin: var(--spacing-sm) 0 0; padding: 0; color: var(--text-secondary); font-size: 0.9rem; }
-.planner-shoplist li { padding: 2px 0; }
-.planner-shoplist li.done { color: var(--text-muted); text-decoration: line-through; }
 .planner-ingredients { list-style: none; margin: 0 0 var(--spacing-md); padding: 0; columns: 2 260px; column-gap: var(--spacing-xl); }
 .planner-ingredients li { break-inside: avoid; padding: 3px 0; }
 .planner-ingredients label { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; cursor: pointer; color: var(--text-secondary); }
@@ -612,3 +613,9 @@
   background: #fde68a;
   color: #78350f;
 }
+
+/* Stroke icons (meals/js/icons.js): 1em square, a little space before the label. */
+.icon.mi { width: 1em; height: 1em; vertical-align: -0.125em; }
+.btn .mi, .picker-pill .mi, .meal-meta .mi, .skill-tag .mi, .meal-hidden-badge .mi, .planner-title .mi { margin-right: 0.35em; }
+.planner-cal .mi, .meal-modal-close .mi { margin-right: 0; }
+.meal-modal-close .mi { width: 1.1em; height: 1.1em; }

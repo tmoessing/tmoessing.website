@@ -4,8 +4,6 @@
  *   - a Google Calendar button per planned day (5 PM meal-prep events)
  *   - a grocery-run calendar event carrying the combined shopping list
  *   - one "Add week to cart" link for the checked Walmart products of all meals
- *   - a step-through "Shop at Walmart" button over each recipe's Walmart list
- *     for recipes that have a `walmartList`
  *   - one merged ingredient checklist with Copy
  *
  * The plan is saved in localStorage per week, so it survives closing the page
@@ -18,16 +16,16 @@ import {
   calendarEventUrl,
   combineIngredients,
   bulletList,
-  groceryLink,
   walmartItems
 } from "./util.js";
+import { icon } from "./icons.js";
 import { walmartCartHTML, wireWalmartCart } from "./WalmartCart.js";
 import { lockScroll, unlockScroll } from "./MealDetailsModal.js";
 
 const STORE_KEY = "meal-week-plan";
 const GROCERY = {
-  shop: { label: "🛒 Shop", minutes: 60, title: "Grocery Shopping" },
-  pickup: { label: "🚗 Pickup", minutes: 10, title: "Grocery Pickup" }
+  shop: { label: "Shop", icon: "cart", minutes: 60, title: "Grocery Shopping" },
+  pickup: { label: "Pickup", icon: "car", minutes: 10, title: "Grocery Pickup" }
 };
 
 let overlay = null;
@@ -39,7 +37,7 @@ let plan = null;
 /* ---------- persistence ---------- */
 
 function emptyPlan(weekKey) {
-  return { week: weekKey, days: {}, grocery: { type: "", day: "" }, shopped: [], checked: [], cart: {} };
+  return { week: weekKey, days: {}, grocery: { type: "", day: "" }, checked: [], cart: {} };
 }
 
 function loadPlan(weekKey) {
@@ -113,7 +111,7 @@ export function openWeekPlanner(meals) {
   overlay.className = "meal-modal-overlay planner-overlay";
   overlay.innerHTML = `
     <div class="meal-modal planner-modal" role="dialog" aria-modal="true" aria-label="Plan the week">
-      <button class="meal-modal-close" type="button" aria-label="Close">✕</button>
+      <button class="meal-modal-close" type="button" aria-label="Close">${icon("x")}</button>
       <div class="planner-content"></div>
     </div>`;
   document.body.appendChild(overlay);
@@ -154,7 +152,7 @@ function render() {
   const last = week[6].date.toLocaleDateString(undefined, { month: "short", day: "numeric" });
 
   content().innerHTML = `
-    <h2 class="planner-title">🗓️ Plan the Week</h2>
+    <h2 class="planner-title">${icon("calendar")}Plan the Week</h2>
     <p class="planner-sub">Week of ${esc(first)} – ${esc(last)}. Pick a recipe for any day (or leave it empty).</p>
 
     <section class="planner-section">
@@ -202,7 +200,7 @@ function dayRow(d) {
       ${
         meal
           ? `<a class="btn btn-secondary btn-sm planner-cal" href="${esc(googleCalendarUrl(meal, d.date))}" target="_blank" rel="noopener noreferrer"
-               title="Add to Google Calendar (5 PM)" aria-label="Add ${esc(meal.title)} on ${esc(d.label)} to Google Calendar">📅</a>`
+               title="Add to Google Calendar (5 PM)" aria-label="Add ${esc(meal.title)} on ${esc(d.label)} to Google Calendar">${icon("calendar")}</a>`
           : `<span class="planner-cal-spacer" aria-hidden="true"></span>`
       }
     </div>`;
@@ -229,7 +227,7 @@ function groceryHTML(entries) {
         <label>Day
           <select id="planner-grocery-day" class="planner-select">${dayOptions}</select>
         </label>
-        <a class="btn btn-secondary btn-sm" href="${esc(cal)}" target="_blank" rel="noopener noreferrer">📅 Add ${esc(g.title.toLowerCase())} to calendar</a>
+        <a class="btn btn-secondary btn-sm" href="${esc(cal)}" target="_blank" rel="noopener noreferrer">${icon("calendar")}Add ${esc(g.title.toLowerCase())} to calendar</a>
       </div>
       <p class="planner-note">5:00 PM, ${g.minutes} min. ${entries.length ? "The shopping list goes in the event notes." : "Plan some meals to put the shopping list in the event notes."}</p>`;
   }
@@ -237,8 +235,8 @@ function groceryHTML(entries) {
   return `
     <div class="pill-row" role="group" aria-label="Grocery run type">
       ${typeBtn("", "None")}
-      ${typeBtn("shop", `${GROCERY.shop.label} (${GROCERY.shop.minutes / 60} hr)`)}
-      ${typeBtn("pickup", `${GROCERY.pickup.label} (${GROCERY.pickup.minutes} min)`)}
+      ${typeBtn("shop", `${icon(GROCERY.shop.icon)}${GROCERY.shop.label} (${GROCERY.shop.minutes / 60} hr)`)}
+      ${typeBtn("pickup", `${icon(GROCERY.pickup.icon)}${GROCERY.pickup.label} (${GROCERY.pickup.minutes} min)`)}
     </div>
     ${detail}`;
 }
@@ -249,42 +247,18 @@ function groceryCalendarUrl(g, day, entries) {
   if (meals.length) details.push(`For: ${meals.join(", ")}`);
   const items = combineIngredients(entries).map((i) => i.text);
   if (items.length) details.push(`Shopping list:\n${bulletList(items, 60)}`);
-  const lists = entries
-    .map((e) => [e.meal.title, groceryLink(e.meal, "walmart")])
-    .filter(([, url]) => url)
-    .map(([title, url]) => `${title}: ${url}`);
-  if (lists.length) details.push(`Walmart lists:\n${lists.join("\n")}`);
   return calendarEventUrl({ title: g.title, day, minutes: g.minutes, details: details.join("\n\n") });
 }
 
 function walmartHTML(entries) {
   if (!entries.length) return `<p class="planner-note">Plan some meals and their Walmart products show up here.</p>`;
-  const withList = entries.filter((e) => groceryLink(e.meal, "walmart"));
   const cartItems = walmartItems(entries);
-  const without = entries.filter((e) => !groceryLink(e.meal, "walmart") && !(e.meal.walmart || []).length);
-  plan.shopped = plan.shopped.filter((s) => withList.some((e) => e.meal.slug === s));
-
+  const without = entries.filter((e) => !(e.meal.walmart || []).length);
   const cartHTML = cartItems.length ? walmartCartHTML(cartItems, plan.cart) : "";
-
-  let main = "";
-  if (withList.length) {
-    const next = withList.find((e) => !plan.shopped.includes(e.meal.slug));
-    const done = withList.length - withList.filter((e) => !plan.shopped.includes(e.meal.slug)).length;
-    main = next
-      ? `<a class="btn btn-primary" id="planner-walmart-next" data-slug="${esc(next.meal.slug)}"
-            href="${esc(groceryLink(next.meal, "walmart"))}" target="_blank" rel="noopener noreferrer">
-           🛒 Open ${esc(next.meal.title)} list (${done + 1} of ${withList.length})</a>
-         <p class="planner-note">On Walmart, tap <strong>Add all to cart</strong>, then come back for the next list. Your cart becomes the week's combined list.</p>`
-      : `<p class="planner-done">✓ All ${withList.length} Walmart list${withList.length === 1 ? "" : "s"} opened. Check your cart!</p>
-         <button type="button" class="btn btn-outline btn-sm" id="planner-walmart-reset">Start over</button>`;
-    main += `<ul class="planner-shoplist">${withList
-      .map((e) => `<li class="${plan.shopped.includes(e.meal.slug) ? "done" : ""}">${plan.shopped.includes(e.meal.slug) ? "✓" : "○"} ${esc(e.meal.title)}</li>`)
-      .join("")}</ul>`;
-  }
   const missing = without.length
     ? `<p class="planner-note">No Walmart products yet for: ${without.map((e) => esc(e.meal.title)).join(", ")}. Add them as <code>walmart:</code> in the recipe file.</p>`
     : "";
-  return cartHTML + main + missing;
+  return cartHTML + missing;
 }
 
 function ingredientsHTML(entries) {
@@ -303,7 +277,7 @@ function ingredientsHTML(entries) {
         )
         .join("")}
     </ul>
-    <button type="button" class="btn btn-secondary btn-sm" id="planner-copy">📋 Copy list</button>
+    <button type="button" class="btn btn-secondary btn-sm" id="planner-copy">${icon("clipboard")}Copy list</button>
     <span class="planner-copied" id="planner-copied" aria-live="polite"></span>`;
 }
 
@@ -353,22 +327,6 @@ function wire(entries) {
       savePlan();
     }
   });
-
-  const next = root.querySelector("#planner-walmart-next");
-  if (next)
-    next.addEventListener("click", () => {
-      // The link itself opens Walmart in a new tab; advance the step-through.
-      plan.shopped.push(next.dataset.slug);
-      savePlan();
-      setTimeout(render, 0);
-    });
-  const reset = root.querySelector("#planner-walmart-reset");
-  if (reset)
-    reset.addEventListener("click", () => {
-      plan.shopped = [];
-      savePlan();
-      render();
-    });
 
   root.querySelectorAll(".planner-ingredients input[data-item]").forEach((box) =>
     box.addEventListener("change", () => {

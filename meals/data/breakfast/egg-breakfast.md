@@ -14,7 +14,6 @@ categories:
   - Budget Friendly
 tags:
   - Breakfast for Dinner
-walmartList: https://www.walmart.com/lists/WL/8ec74abe-0818-4797-9f62-cee9d4a3d3ad
 walmart:
   - 172844767 | 1 | Great Value Large White Eggs, 18 Count | eggs
   - 46575468 | 1 | Great Value Original Premium Sausage Roll, 16 oz | sausage
