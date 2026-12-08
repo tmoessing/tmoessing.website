@@ -7,12 +7,8 @@ servings: 48
 estimatedCost: 16
 categories:
   - Side Dish
-  - Vegetarian
-  - Budget Friendly
 tags:
   - Grandma
-  - Bread
-  - Big Batch
 walmart:
   - 453472924 | 2 | Great Value Active Dry Yeast, 0.25 oz, 3 Count | yeast
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar

@@ -7,11 +7,8 @@ servings: 8
 estimatedCost: 8
 categories:
   - Side Dish
-  - Vegetarian
-  - Comfort Food
 tags:
   - Grandma
-  - Party
 walmart:
   - 152351343 | 1 | Great Value Swiss Deli Style Sliced Cheese, 8 oz | Swiss cheese
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter

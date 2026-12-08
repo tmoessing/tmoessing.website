@@ -7,12 +7,8 @@ servings: 32
 estimatedCost: 12
 categories:
   - Snack
-  - Vegetarian
-  - Gluten Free
 tags:
   - Grandma
-  - Canning
-  - Holiday
 walmart:
   - 44391581 | 3 | Fresh Red Bell Pepper, Each | red bell peppers
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar

@@ -7,14 +7,6 @@ servings: 6
 estimatedCost: 20
 categories:
   - Main Course
-  - Chicken
-  - Pasta
-  - Comfort Food
-  - Quick Meals
-tags:
-  - Instant Pot
-  - One Pot
-  - Weeknight
 walmart:
   - 10451002 | 1 | Great Value Vegetable Oil, 48 fl oz | oil
   - 367014931 | 1 | Great Value Minced Garlic in Water, 8 oz | minced garlic

@@ -7,11 +7,8 @@ servings: 7
 estimatedCost: 3
 categories:
   - Dessert
-  - Vegetarian
-  - Gluten Free
 tags:
   - Grandma
-  - Canning
 walmart:
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar
 ---

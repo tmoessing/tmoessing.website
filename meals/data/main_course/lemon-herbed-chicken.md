@@ -7,11 +7,6 @@ servings: 4
 estimatedCost: 13
 categories:
   - Main Course
-  - Chicken
-  - High Protein
-  - Low Carb
-  - Gluten Free
-  - Healthy
 tags:
   - Want to Try
 recipeSource: https://www.walmart.com/i/recipes/Lemon-herbed-chicken/1766788

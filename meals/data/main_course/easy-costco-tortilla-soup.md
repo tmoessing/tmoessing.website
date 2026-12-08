@@ -7,12 +7,8 @@ servings: 6
 estimatedCost: 8
 categories:
   - Main Course
-  - Chicken
-  - Mexican
-  - Quick Meals
 tags:
   - Grandma
-  - Soup
 walmart:
   - 10315427 | 1 | Great Value Golden Sweet Whole Kernel Corn, 15.25 oz | corn
   - 10534038 | 1 | Great Value Black Beans, 15 oz | black beans

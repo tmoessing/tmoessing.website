@@ -7,14 +7,6 @@ servings: 4
 estimatedCost: 16
 categories:
   - Main Course
-  - Chicken
-  - High Protein
-  - Mexican
-  - Quick Meals
-  - Budget Friendly
-tags:
-  - One Pan
-  - Weeknight
 walmart:
   - 338508084 | 1 | Freshness Guaranteed Thin-Sliced Chicken Breasts, 0.8-3.5 lb | chicken breasts
   - 13448693 | 1 | Pace Chunky Medium Salsa, 16 oz | salsa

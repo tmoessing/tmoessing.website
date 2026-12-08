@@ -9,8 +9,6 @@ categories:
   - Dessert
 tags:
   - Grandma
-  - Bars
-  - Holiday
 walmart:
   - 10403017 | 1 | Great Value All-Purpose Flour, 5 lb | flour
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter

@@ -7,12 +7,6 @@ servings: 12
 estimatedCost: 12
 categories:
   - Side Dish
-  - Vegetarian
-  - American
-  - Comfort Food
-tags:
-  - Holiday
-  - Thanksgiving
 recipeSource: https://www.allrecipes.com/recipe/21261/yummy-sweet-potato-casserole/
 walmart:
   - 44390964 | 5 | Fresh Whole Sweet Potato | sweet potatoes

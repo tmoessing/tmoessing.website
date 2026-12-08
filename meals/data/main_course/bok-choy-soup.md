@@ -7,11 +7,8 @@ servings: 4
 estimatedCost: 6
 categories:
   - Main Course
-  - Asian
-  - Quick Meals
 tags:
   - Grandma
-  - Soup
 walmart:
   - 10899013 | 1 | Great Value Chicken Broth, 32 oz | chicken broth
   - 51259361 | 1 | Fresh Green Onions, 1 Bunch | green onion

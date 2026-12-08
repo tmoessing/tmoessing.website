@@ -7,14 +7,6 @@ servings: 6
 estimatedCost: 16
 categories:
   - Main Course
-  - Chicken
-  - Mexican
-  - Slow Cooker
-  - Comfort Food
-  - Budget Friendly
-tags:
-  - Soup
-  - Dump and Go
 walmart:
   - 10534044 | 1 | Great Value Chili Beans, 15.5 oz | chili beans
   - 10315427 | 1 | Great Value Golden Sweet Whole Kernel Corn, 15.25 oz | corn

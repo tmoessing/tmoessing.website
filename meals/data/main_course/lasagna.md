@@ -7,13 +7,6 @@ servings: 6
 estimatedCost: 14
 categories:
   - Main Course
-  - Beef
-  - Pasta
-  - Italian
-  - Comfort Food
-tags:
-  - No-Boil Noodles
-  - Casserole
 walmart:
   - 936536712 | 1 | 73% Lean Ground Beef, 1 lb Roll (Frozen) | ground beef
   - 14123535 | 1 | Prego Roasted Garlic & Herb Sauce, 24 oz | spaghetti sauce

@@ -7,13 +7,6 @@ servings: 5
 estimatedCost: 12
 categories:
   - Main Course
-  - Chicken
-  - Rice
-  - Comfort Food
-  - Budget Friendly
-tags:
-  - Casserole
-  - One Pan
 walmart:
   - 10315395 | 1 | Great Value Long Grain Rice, 5 lb | rice
   - 51259070 | 1 | Great Value Chicken Breast Tenderloins, 3 lb (Frozen) | chicken tenders

@@ -7,14 +7,6 @@ servings: 2
 estimatedCost: 41
 categories:
   - Main Course
-  - Low Carb
-  - High Protein
-  - Asian
-  - Quick Meals
-  - Healthy
-tags:
-  - Ground Turkey
-  - One Pan
 walmart:
   - 535864229 | 1 | Great Value Avocado Oil, 25.5 fl oz | avocado oil (optional, any oil works)
   - 826479176 | 1 | Jennie-O Lean Ground Turkey 93/7, 16 oz | ground turkey

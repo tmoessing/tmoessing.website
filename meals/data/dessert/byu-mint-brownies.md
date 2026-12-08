@@ -7,10 +7,6 @@ servings: 24
 estimatedCost: 14
 categories:
   - Dessert
-tags:
-  - Brownies
-  - BYU
-  - Crowd Pleaser
 recipeSource: https://magazine.byu.edu/article/byu-mint-brownies/
 walmart:
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter

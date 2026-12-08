@@ -9,7 +9,6 @@ categories:
   - Dessert
 tags:
   - Grandma
-  - Cookies
 walmart:
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar
   - 10315012 | 1 | Great Value Light Brown Sugar, 32 oz | brown sugar

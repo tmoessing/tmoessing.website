@@ -8,12 +8,8 @@ estimatedCost: 14
 categories:
   - Dessert
   - Snack
-  - Vegetarian
 tags:
   - Grandma
-  - Christmas
-  - Kid Friendly
-  - Holiday
 walmart:
   - 21368021 | 1 | Great Value Pure Vanilla Extract, 1 fl oz | vanilla
   - 24929610 | 1 | Wilton Kelly Green Gel Food Coloring, 1 oz | green food coloring

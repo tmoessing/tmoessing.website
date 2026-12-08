@@ -7,13 +7,6 @@ servings: 4
 estimatedCost: 10
 categories:
   - Main Course
-  - Beef
-  - American
-  - Comfort Food
-  - Quick Meals
-tags:
-  - Lunch
-  - Sandwich
 walmart:
   - 46491756 | 1 | Freshness Guaranteed French Bread Loaf, 14 oz | French bread
   - 15543985 | 1 | Land O'Frost Premium Roast Beef, 10 oz | roast beef

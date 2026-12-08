@@ -7,12 +7,8 @@ servings: 8
 estimatedCost: 15
 categories:
   - Main Course
-  - Chicken
-  - Comfort Food
-  - High Protein
 tags:
   - Grandma
-  - Soup
 walmart:
   - 10414680 | 1 | Great Value Boneless Skinless Chicken Breasts, 3 lb (Frozen) | chicken breasts
   - 10451315 | 1 | Baby Peeled Carrots, 1 lb | carrots

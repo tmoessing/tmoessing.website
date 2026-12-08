@@ -7,9 +7,6 @@ servings: 4
 estimatedCost: 15
 categories:
   - Main Course
-  - Chicken
-  - High Protein
-  - Low Carb
 tags:
   - Grandma
 walmart:

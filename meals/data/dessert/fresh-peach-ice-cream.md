@@ -7,11 +7,8 @@ servings: 16
 estimatedCost: 12
 categories:
   - Dessert
-  - Vegetarian
-  - Gluten Free
 tags:
   - Grandma
-  - Summer
 walmart:
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar
   - 41752773 | 3 | Fresh Lemon, Each | lemons

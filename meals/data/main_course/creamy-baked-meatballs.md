@@ -7,12 +7,6 @@ servings: 5
 estimatedCost: 13
 categories:
   - Main Course
-  - Beef
-  - Comfort Food
-tags:
-  - Mission Friend
-  - Recipe Card
-  - Casserole
 walmart:
   - 10315355 | 1 | Great Value White Bread, 20 oz | bread
   - 10450114 | 1 | Great Value Whole Vitamin D Milk, Gallon | milk

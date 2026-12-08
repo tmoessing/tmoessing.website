@@ -8,11 +8,8 @@ estimatedCost: 10
 categories:
   - Dessert
   - Snack
-  - Vegetarian
-  - Quick Meals
 tags:
   - Grandma
-  - Kid Friendly
 walmart:
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter
   - 826143995 | 1 | Jet-Puffed Marshmallows, 12 oz | marshmallows

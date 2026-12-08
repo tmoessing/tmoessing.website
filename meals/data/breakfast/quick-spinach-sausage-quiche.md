@@ -7,8 +7,6 @@ servings: 6
 estimatedCost: 13
 categories:
   - Breakfast
-  - Pork
-  - Comfort Food
 tags:
   - Grandma
 walmart:

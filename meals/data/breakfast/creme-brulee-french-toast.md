@@ -7,12 +7,8 @@ servings: 12
 estimatedCost: 25
 categories:
   - Breakfast
-  - Vegetarian
-  - Meal Prep
 tags:
   - Grandma
-  - Make Ahead
-  - Holiday
 walmart:
   - 24269854 | 2 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter
   - 10315012 | 1 | Great Value Light Brown Sugar, 32 oz | brown sugar

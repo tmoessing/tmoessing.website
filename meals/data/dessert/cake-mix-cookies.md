@@ -7,11 +7,6 @@ servings: 24
 estimatedCost: 8
 categories:
   - Dessert
-  - Quick Meals
-  - Budget Friendly
-tags:
-  - Cookies
-  - Cake Mix
 walmart:
   - 3948888871 | 1 | Betty Crocker Super Moist Yellow Cake Mix, 13.25 oz | cake mix
   - 10403017 | 1 | Great Value All-Purpose Flour, 5 lb | flour

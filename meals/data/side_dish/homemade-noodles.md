@@ -7,9 +7,6 @@ servings: 4
 estimatedCost: 7
 categories:
   - Side Dish
-  - Pasta
-  - Vegetarian
-  - Budget Friendly
 tags:
   - Grandma
 walmart:

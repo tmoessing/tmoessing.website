@@ -7,11 +7,8 @@ servings: 8
 estimatedCost: 19
 categories:
   - Dessert
-  - American
 tags:
   - Grandma
-  - Pie
-  - Holiday
 walmart:
   - 10315162 | 1 | Great Value Pure Granulated Sugar, 4 lb | sugar
   - 10403017 | 1 | Great Value All-Purpose Flour, 5 lb | flour

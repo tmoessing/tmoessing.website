@@ -7,10 +7,6 @@ servings: 6
 estimatedCost: 2
 categories:
   - Snack
-  - Mexican
-  - Vegan
-  - Gluten Free
-  - Healthy
 tags:
   - Grandma
 walmart:

@@ -7,11 +7,8 @@ servings: 6
 estimatedCost: 22
 categories:
   - Main Course
-  - Beef
-  - Comfort Food
 tags:
   - Grandma
-  - Holiday
 walmart:
   - 44391004 | 4 | Russet Baking Potato, Each | potatoes
   - 10451315 | 1 | Baby Peeled Carrots, 1 lb | carrots

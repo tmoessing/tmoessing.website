@@ -7,13 +7,6 @@ servings: 4
 estimatedCost: 15
 categories:
   - Main Course
-  - Chicken
-  - High Protein
-  - Low Carb
-  - Italian
-tags:
-  - Weeknight
-  - Easy
 walmart:
   - 10414680 | 1 | Great Value Boneless Skinless Chicken Breasts, 3 lb (Frozen) | chicken breasts
   - 1416793108 | 1 | Great Value Basil Pesto, 6.7 oz | pesto

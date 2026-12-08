@@ -7,8 +7,6 @@ servings: 8
 estimatedCost: 16
 categories:
   - Side Dish
-  - Pork
-  - Comfort Food
 tags:
   - Grandma
 walmart:

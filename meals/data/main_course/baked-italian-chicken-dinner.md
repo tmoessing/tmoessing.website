@@ -7,13 +7,6 @@ servings: 4
 estimatedCost: 14
 categories:
   - Main Course
-  - Chicken
-  - High Protein
-  - Italian
-  - Comfort Food
-tags:
-  - One Pan
-  - Sheet Pan
 walmart:
   - 338508084 | 1 | Freshness Guaranteed Thin-Sliced Chicken Breasts, 0.8-3.5 lb | chicken breast
   - 735585383 | 1 | Great Value Broccoli Florets, 12 oz (Frozen) | frozen broccoli

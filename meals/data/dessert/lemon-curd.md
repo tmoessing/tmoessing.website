@@ -7,8 +7,6 @@ servings: 8
 estimatedCost: 3
 categories:
   - Dessert
-  - Vegetarian
-  - Gluten Free
 tags:
   - Grandma
 walmart:

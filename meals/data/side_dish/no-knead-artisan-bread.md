@@ -7,15 +7,6 @@ servings: 10
 estimatedCost: 9
 categories:
   - Side Dish
-  - Vegetarian
-  - Vegan
-  - American
-  - Budget Friendly
-tags:
-  - Bread
-  - No Knead
-  - Overnight
-  - Dutch Oven
 recipeSource: https://www.theclevercarrot.com/2013/03/no-knead-artisan-bread/
 walmart:
   - 453570042 | 1 | Great Value Unbleached Bread Flour, 5 lb | bread flour
