@@ -4,6 +4,7 @@ description: "Thin, rustic egg noodles for chicken noodle soup."
 prepTime: 20
 cookTime: 5
 servings: 4
+estimatedCost: 7
 categories:
   - Side Dish
   - Pasta

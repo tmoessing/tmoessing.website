@@ -4,6 +4,7 @@ description: "Rich, creamy clam chowder in the style of Bratten's."
 prepTime: 15
 cookTime: 25
 servings: 6
+estimatedCost: 14
 categories:
   - Main Course
   - Seafood

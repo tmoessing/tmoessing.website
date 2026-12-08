@@ -4,6 +4,7 @@ description: "Soft peanut butter cookies with the classic fork crisscross."
 prepTime: 15
 cookTime: 8
 servings: 36
+estimatedCost: 10
 categories:
   - Dessert
 tags:

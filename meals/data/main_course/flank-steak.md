@@ -4,6 +4,7 @@ description: "Flank steak marinated overnight in Yoshida's and grilled."
 prepTime: 5
 cookTime: 15
 servings: 4
+estimatedCost: 38
 categories:
   - Main Course
   - Beef

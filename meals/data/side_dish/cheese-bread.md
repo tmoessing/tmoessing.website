@@ -4,6 +4,7 @@ description: "Pull-apart sourdough stuffed with Swiss and drenched in butter."
 prepTime: 10
 cookTime: 15
 servings: 8
+estimatedCost: 8
 categories:
   - Side Dish
   - Vegetarian

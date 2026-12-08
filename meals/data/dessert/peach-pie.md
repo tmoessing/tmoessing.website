@@ -4,6 +4,7 @@ description: "Fresh peach pie with a lattice top and turbinado crunch."
 prepTime: 45
 cookTime: 60
 servings: 8
+estimatedCost: 13
 categories:
   - Dessert
   - American

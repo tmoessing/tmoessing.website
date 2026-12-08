@@ -4,6 +4,7 @@ description: A buttery, oven-puffed blender pancake with just four ingredients.
 prepTime: 5
 cookTime: 25
 servings: 4
+estimatedCost: 12
 categories:
   - Breakfast
   - Vegetarian

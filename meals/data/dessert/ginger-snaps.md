@@ -4,6 +4,7 @@ description: "Chewy molasses-spice cookies rolled in sugar."
 prepTime: 15
 cookTime: 10
 servings: 36
+estimatedCost: 29
 categories:
   - Dessert
   - Budget Friendly

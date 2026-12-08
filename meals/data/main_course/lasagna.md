@@ -4,6 +4,7 @@ description: Easy no-boil beef lasagna with spaghetti sauce, cottage cheese, and
 prepTime: 15
 cookTime: 55
 servings: 6
+estimatedCost: 14
 categories:
   - Main Course
   - Beef

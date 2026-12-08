@@ -4,6 +4,7 @@ description: "Doctored-up Kirkland tortilla soup with rotisserie chicken, corn, 
 prepTime: 10
 cookTime: 10
 servings: 6
+estimatedCost: 8
 categories:
   - Main Course
   - Chicken

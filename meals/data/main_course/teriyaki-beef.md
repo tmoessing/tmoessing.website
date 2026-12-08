@@ -4,6 +4,7 @@ description: "Tender round steak strips braised in soy sauce with crisp vegetabl
 prepTime: 25
 cookTime: 60
 servings: 6
+estimatedCost: 44
 categories:
   - Main Course
   - Beef

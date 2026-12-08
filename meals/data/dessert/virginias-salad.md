@@ -4,6 +4,7 @@ description: "Orange Jell-O salad with pineapple, fruit cocktail, whipped cream,
 prepTime: 15
 cookTime: 5
 servings: 8
+estimatedCost: 10
 categories:
   - Side Dish
   - Dessert

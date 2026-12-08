@@ -4,6 +4,7 @@ description: "Puffy, golden oven pudding baked in butter or roast drippings."
 prepTime: 10
 cookTime: 30
 servings: 8
+estimatedCost: 12
 categories:
   - Side Dish
   - Comfort Food

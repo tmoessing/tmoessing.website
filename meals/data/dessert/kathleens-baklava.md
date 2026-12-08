@@ -4,6 +4,7 @@ description: "Layers of buttered filo and cinnamon walnuts soaked in lemon syrup
 prepTime: 60
 cookTime: 35
 servings: 36
+estimatedCost: 21
 categories:
   - Dessert
 tags:

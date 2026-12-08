@@ -4,6 +4,7 @@ description: "Fluffy drop dumplings to steam on top of chicken soup or stew."
 prepTime: 5
 cookTime: 20
 servings: 6
+estimatedCost: 7
 categories:
   - Side Dish
   - Comfort Food

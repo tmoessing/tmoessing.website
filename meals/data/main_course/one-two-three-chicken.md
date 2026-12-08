@@ -4,6 +4,7 @@ description: Skillet chicken simmered with salsa and black beans, then smothered
 prepTime: 5
 cookTime: 15
 servings: 4
+estimatedCost: 16
 categories:
   - Main Course
   - Chicken

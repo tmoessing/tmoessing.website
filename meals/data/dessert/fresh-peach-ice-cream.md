@@ -4,6 +4,7 @@ description: "Homemade peach ice cream with citrus, cream, and condensed milk."
 prepTime: 20
 cookTime: 0
 servings: 16
+estimatedCost: 12
 categories:
   - Dessert
   - Vegetarian

@@ -4,6 +4,7 @@ description: "Frozen dinner rolls dipped in orange-sugar butter and glazed."
 prepTime: 15
 cookTime: 15
 servings: 18
+estimatedCost: 6
 categories:
   - Breakfast
   - Side Dish

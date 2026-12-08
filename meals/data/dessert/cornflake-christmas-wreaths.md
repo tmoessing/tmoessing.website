@@ -4,6 +4,7 @@ description: "Green marshmallow cornflake wreaths dotted with red hots."
 prepTime: 20
 cookTime: 5
 servings: 18
+estimatedCost: 14
 categories:
   - Dessert
   - Snack

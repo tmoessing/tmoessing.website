@@ -4,6 +4,7 @@ description: "A big canning batch of garden tomato soup: about 12 quarts."
 prepTime: 90
 cookTime: 180
 servings: 48
+estimatedCost: 9
 categories:
   - Main Course
   - Vegetarian

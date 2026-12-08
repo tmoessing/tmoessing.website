@@ -4,6 +4,7 @@ description: "Grandma's big-batch honey whole wheat bread: 4 large or 8 small lo
 prepTime: 30
 cookTime: 30
 servings: 48
+estimatedCost: 16
 categories:
   - Side Dish
   - Vegetarian
@@ -19,7 +20,7 @@ walmart:
   - 10451002 | 1 | Great Value Vegetable Oil, 48 fl oz | oil
   - 10450114 | 1 | Great Value Whole Vitamin D Milk, Gallon | milk
   - 10403017 | 2 | Great Value All-Purpose Flour, 5 lb | white flour
-  - 19352066114 | 1 | Great Value Whole Wheat Flour, 5 lb | whole wheat flour
+  - 10311314 | 1 | Gold Medal Whole Wheat Flour, 5 lb | whole wheat flour
 hidden: true
 ---
 ## Ingredients

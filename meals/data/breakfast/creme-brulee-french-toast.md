@@ -4,6 +4,7 @@ description: "Overnight Texas-toast French toast on a caramel base, with maple s
 prepTime: 20
 cookTime: 30
 servings: 12
+estimatedCost: 25
 categories:
   - Breakfast
   - Vegetarian

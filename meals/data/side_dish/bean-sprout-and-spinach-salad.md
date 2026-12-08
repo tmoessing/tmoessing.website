@@ -4,6 +4,7 @@ description: "Crisp spinach and bean sprouts with water chestnuts and a sesame-s
 prepTime: 20
 cookTime: 15
 servings: 4
+estimatedCost: 31
 categories:
   - Side Dish
   - Vegetarian

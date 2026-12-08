@@ -4,6 +4,7 @@ description: An old prize-winning recipe card for tender meatballs baked in a cr
 prepTime: 25
 cookTime: 60
 servings: 5
+estimatedCost: 13
 categories:
   - Main Course
   - Beef

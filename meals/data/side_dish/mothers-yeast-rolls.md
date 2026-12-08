@@ -4,6 +4,7 @@ description: "Old-fashioned soft dinner rolls."
 prepTime: 30
 cookTime: 15
 servings: 24
+estimatedCost: 7
 categories:
   - Side Dish
   - Vegetarian

@@ -4,6 +4,7 @@ description: Simple, hearty beef and bean chili that's ready fast or happy to si
 prepTime: 10
 cookTime: 20
 servings: 4
+estimatedCost: 7
 categories:
   - Main Course
   - Beef

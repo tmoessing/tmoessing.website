@@ -4,6 +4,7 @@ description: "Soft sour cream rolled sugar cookies."
 prepTime: 25
 cookTime: 6
 servings: 36
+estimatedCost: 2
 categories:
   - Dessert
 tags:

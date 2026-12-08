@@ -4,6 +4,7 @@ description: "Open-kettle bottled tomatoes or tomato sauce."
 prepTime: 30
 cookTime: 30
 servings: 8
+estimatedCost: 3
 categories:
   - Side Dish
   - Vegetarian

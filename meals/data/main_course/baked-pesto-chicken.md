@@ -4,6 +4,7 @@ description: Bite-size chicken baked in pesto and finished with melted mozzarell
 prepTime: 10
 cookTime: 30
 servings: 4
+estimatedCost: 15
 categories:
   - Main Course
   - Chicken

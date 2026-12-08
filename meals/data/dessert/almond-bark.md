@@ -4,6 +4,7 @@ description: "Almonds and melted white chocolate, broken into bark."
 prepTime: 10
 cookTime: 5
 servings: 12
+estimatedCost: 22
 categories:
   - Dessert
   - Snack

@@ -4,6 +4,7 @@ description: Seasoned beef and salsa rolled in corn tortillas and baked in enchi
 prepTime: 15
 cookTime: 20
 servings: 6
+estimatedCost: 20
 categories:
   - Main Course
   - Beef

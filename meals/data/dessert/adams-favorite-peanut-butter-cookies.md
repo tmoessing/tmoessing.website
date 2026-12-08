@@ -4,6 +4,7 @@ description: "Sugar-rolled peanut butter cookies with a Hershey's Kiss in the mi
 prepTime: 20
 cookTime: 8
 servings: 36
+estimatedCost: 25
 categories:
   - Dessert
 tags:

@@ -4,6 +4,7 @@ description: The famous BYU campus brownie, with a mint icing layer and a chocol
 prepTime: 65
 cookTime: 25
 servings: 24
+estimatedCost: 14
 categories:
   - Dessert
 tags:

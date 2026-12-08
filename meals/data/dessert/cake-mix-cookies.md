@@ -4,6 +4,7 @@ description: Chocolate chip cookies from any flavor of cake mix, in about 20 min
 prepTime: 10
 cookTime: 10
 servings: 24
+estimatedCost: 8
 categories:
   - Dessert
   - Quick Meals
