@@ -3,14 +3,14 @@ title: Oatmeal Cookies
 description: A big-batch, old-fashioned cinnamon oatmeal cookie made with buttermilk.
 prepTime: 20
 cookTime: 10
-servings: 96
+servings: 48
+estimatedCost: 7
 categories:
   - Dessert
   - Budget Friendly
 tags:
   - Mission Friend
   - Cookies
-  - Big Batch
 walmart:
   - 10315012 | 1 | Great Value Light Brown Sugar, 32 oz | brown sugar
   - 24269854 | 1 | Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks | butter
@@ -23,15 +23,15 @@ walmart:
 ---
 
 ## Ingredients
-- 4 cups brown sugar
-- 2 cups butter, softened
-- 1 cup buttermilk
-- 2 tsp vanilla
-- 4 cups flour
-- 2 tsp salt
-- 2 tsp baking soda
-- 4 heaping tsp cinnamon
-- 8 cups old-fashioned oats
+- 2 cups brown sugar
+- 1 cup butter, softened
+- 1/2 cup buttermilk
+- 1 tsp vanilla
+- 2 cups flour
+- 1 tsp salt
+- 1 tsp baking soda
+- 2 heaping tsp cinnamon
+- 4 cups old-fashioned oats
 
 ## Instructions
 1. Preheat the oven to 375°F.
@@ -46,4 +46,4 @@ Shared by a friend from my mission.
 The original family recipe card lists only the ingredients and "Bake at 375 for 10 minutes." The mixing steps above are the standard method for this kind of cookie.
 
 ## Tips
-- This makes a *lot* of cookies. Halve everything for a normal-sized batch.
+- The original family card is double this (4 cups brown sugar, 8 cups oats, about 8 dozen cookies). Double everything for a big batch.

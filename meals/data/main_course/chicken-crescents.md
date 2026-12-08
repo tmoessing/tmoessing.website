@@ -4,6 +4,7 @@ description: Creamy chicken and cream cheese filling wrapped in flaky crescent r
 prepTime: 15
 cookTime: 15
 servings: 3
+estimatedCost: 7
 categories:
   - Main Course
   - Chicken

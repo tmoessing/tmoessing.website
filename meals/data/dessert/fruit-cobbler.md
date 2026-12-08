@@ -4,6 +4,7 @@ description: "A quart of fruit under a soft, biscuit-style cobbler topping."
 prepTime: 15
 cookTime: 30
 servings: 8
+estimatedCost: 7
 categories:
   - Dessert
   - Comfort Food

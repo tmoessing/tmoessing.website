@@ -4,6 +4,7 @@ description: "Pecan-pie filling baked over a buttery shortbread crust."
 prepTime: 20
 cookTime: 48
 servings: 24
+estimatedCost: 13
 categories:
   - Dessert
 tags:

@@ -4,6 +4,7 @@ description: "Simple fresh tomato salsa."
 prepTime: 15
 cookTime: 0
 servings: 6
+estimatedCost: 2
 categories:
   - Snack
   - Mexican

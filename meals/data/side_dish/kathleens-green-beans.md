@@ -4,6 +4,7 @@ description: "Fresh green beans sautéed with red pepper flakes, teriyaki, and s
 prepTime: 5
 cookTime: 15
 servings: 4
+estimatedCost: 23
 categories:
   - Side Dish
   - Vegetarian

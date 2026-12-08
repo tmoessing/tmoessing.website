@@ -4,6 +4,7 @@ description: "10-minute wonton soup with baby bok choy and green onion."
 prepTime: 5
 cookTime: 10
 servings: 4
+estimatedCost: 6
 categories:
   - Main Course
   - Asian

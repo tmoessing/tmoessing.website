@@ -4,6 +4,7 @@ description: Hearty Italian sausage and tortellini soup with zucchini and tomato
 prepTime: 10
 cookTime: 20
 servings: 8
+estimatedCost: 14
 categories:
   - Main Course
   - Pork

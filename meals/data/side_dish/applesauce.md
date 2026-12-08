@@ -4,6 +4,7 @@ description: "Open-kettle homemade applesauce, bottled."
 prepTime: 30
 cookTime: 30
 servings: 8
+estimatedCost: 6
 categories:
   - Side Dish
   - Vegetarian

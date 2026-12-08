@@ -4,6 +4,7 @@ description: "Chicken breasts simmered in lemon butter with mushrooms and capers
 prepTime: 10
 cookTime: 35
 servings: 4
+estimatedCost: 15
 categories:
   - Main Course
   - Chicken

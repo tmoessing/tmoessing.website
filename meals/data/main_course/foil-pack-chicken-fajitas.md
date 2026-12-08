@@ -4,6 +4,7 @@ description: Seasoned rice, chicken, peppers, salsa, and cheese baked in individ
 prepTime: 10
 cookTime: 35
 servings: 4
+estimatedCost: 17
 categories:
   - Main Course
   - Chicken

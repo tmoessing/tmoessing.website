@@ -4,6 +4,7 @@ description: Classic chewy chocolate chip cookies with dark brown sugar, baked l
 prepTime: 15
 cookTime: 15
 servings: 36
+estimatedCost: 4
 categories:
   - Dessert
   - Budget Friendly

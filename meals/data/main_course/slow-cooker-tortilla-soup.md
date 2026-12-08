@@ -4,6 +4,7 @@ description: Dump-and-go chicken tortilla soup with beans, corn, tomatoes, and g
 prepTime: 10
 cookTime: 240
 servings: 6
+estimatedCost: 16
 categories:
   - Main Course
   - Chicken

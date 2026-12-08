@@ -4,6 +4,7 @@ description: Crispy-skinned oven baked potatoes, plus a quick microwave method.
 prepTime: 15
 cookTime: 45
 servings: 4
+estimatedCost: 5
 categories:
   - Side Dish
   - Vegetarian

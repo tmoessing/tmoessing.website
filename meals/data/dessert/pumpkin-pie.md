@@ -4,6 +4,7 @@ description: "Old-fashioned spiced pumpkin pie with molasses."
 prepTime: 15
 cookTime: 60
 servings: 8
+estimatedCost: 27
 categories:
   - Dessert
   - American

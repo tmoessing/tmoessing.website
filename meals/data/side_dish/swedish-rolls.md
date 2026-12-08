@@ -4,6 +4,7 @@ description: "Buttery overnight crescent rolls made with cream and egg yolks."
 prepTime: 45
 cookTime: 12
 servings: 24
+estimatedCost: 6
 categories:
   - Side Dish
   - Vegetarian

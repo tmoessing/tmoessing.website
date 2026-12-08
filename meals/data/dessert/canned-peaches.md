@@ -4,6 +4,7 @@ description: "Bottled peach halves in light syrup, closed-kettle cold pack."
 prepTime: 45
 cookTime: 20
 servings: 7
+estimatedCost: 3
 categories:
   - Dessert
   - Vegetarian

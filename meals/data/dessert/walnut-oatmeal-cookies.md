@@ -4,6 +4,7 @@ description: "Classic chewy oatmeal cookies with cinnamon and walnuts."
 prepTime: 15
 cookTime: 12
 servings: 36
+estimatedCost: 18
 categories:
   - Dessert
 tags:

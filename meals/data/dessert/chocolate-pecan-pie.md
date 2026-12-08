@@ -4,6 +4,7 @@ description: "Pecan pie with melted chocolate, baked low and slow."
 prepTime: 15
 cookTime: 60
 servings: 8
+estimatedCost: 19
 categories:
   - Dessert
   - American

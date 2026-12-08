@@ -4,6 +4,7 @@ description: "Vanilla ice cream and fresh peaches, blended."
 prepTime: 5
 cookTime: 0
 servings: 2
+estimatedCost: 5
 categories:
   - Dessert
   - Vegetarian

@@ -4,6 +4,7 @@ description: "The classic marshmallow cereal bars."
 prepTime: 10
 cookTime: 5
 servings: 24
+estimatedCost: 10
 categories:
   - Dessert
   - Snack

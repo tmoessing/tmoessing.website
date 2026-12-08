@@ -4,6 +4,7 @@ description: "Silky, tangy stovetop lemon curd."
 prepTime: 10
 cookTime: 15
 servings: 8
+estimatedCost: 3
 categories:
   - Dessert
   - Vegetarian

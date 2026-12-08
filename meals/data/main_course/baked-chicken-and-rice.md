@@ -4,6 +4,7 @@ description: No-peek chicken and rice casserole baked in broth with cream of chi
 prepTime: 20
 cookTime: 60
 servings: 5
+estimatedCost: 12
 categories:
   - Main Course
   - Chicken

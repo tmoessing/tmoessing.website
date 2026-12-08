@@ -4,6 +4,7 @@ description: Chicken, mushrooms, and pasta pressure-cooked in one pot with a cre
 prepTime: 10
 cookTime: 15
 servings: 6
+estimatedCost: 20
 categories:
   - Main Course
   - Chicken

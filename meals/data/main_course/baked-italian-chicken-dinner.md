@@ -4,6 +4,7 @@ description: Chicken, broccoli, and potatoes baked in one pan with butter and It
 prepTime: 15
 cookTime: 45
 servings: 4
+estimatedCost: 14
 categories:
   - Main Course
   - Chicken

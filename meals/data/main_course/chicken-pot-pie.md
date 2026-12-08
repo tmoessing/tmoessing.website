@@ -4,6 +4,7 @@ description: Easy Bisquick chicken pot pie with mixed veggies and a golden crust
 prepTime: 5
 cookTime: 30
 servings: 6
+estimatedCost: 8
 categories:
   - Main Course
   - Chicken

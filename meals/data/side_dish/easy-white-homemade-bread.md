@@ -4,6 +4,7 @@ description: Soft homemade white bread that makes two loaves or two dozen rolls,
 prepTime: 90
 cookTime: 30
 servings: 24
+estimatedCost: 10
 categories:
   - Side Dish
   - Vegetarian

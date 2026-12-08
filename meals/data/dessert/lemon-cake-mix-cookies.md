@@ -4,6 +4,7 @@ description: Soft, crinkly lemon cookies made with just 5 simple ingredients.
 prepTime: 10
 cookTime: 10
 servings: 24
+estimatedCost: 2
 categories:
   - Dessert
   - Quick Meals

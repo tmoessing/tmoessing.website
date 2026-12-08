@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:58:57.210Z",
+  "generatedAt": "2026-12-07T23:27:31.358Z",
   "categories": [
     "Breakfast",
     "Main Course",
@@ -42,6 +42,7 @@
       "prepTime": 5,
       "cookTime": 15,
       "servings": 4,
+      "estimatedCost": 16,
       "categories": [
         "Main Course",
         "Chicken",
@@ -90,6 +91,7 @@
       "prepTime": 20,
       "cookTime": 8,
       "servings": 36,
+      "estimatedCost": 25,
       "categories": [
         "Dessert"
       ],
@@ -123,6 +125,7 @@
       "prepTime": 10,
       "cookTime": 5,
       "servings": 12,
+      "estimatedCost": 22,
       "categories": [
         "Dessert",
         "Snack",
@@ -159,6 +162,7 @@
       "prepTime": 30,
       "cookTime": 30,
       "servings": 8,
+      "estimatedCost": 6,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -194,6 +198,7 @@
       "prepTime": 5,
       "cookTime": 20,
       "servings": 4,
+      "estimatedCost": 15,
       "categories": [
         "Main Course",
         "Chicken",
@@ -229,6 +234,7 @@
       "prepTime": 20,
       "cookTime": 60,
       "servings": 5,
+      "estimatedCost": 12,
       "categories": [
         "Main Course",
         "Chicken",
@@ -282,6 +288,7 @@
       "prepTime": 15,
       "cookTime": 45,
       "servings": 4,
+      "estimatedCost": 14,
       "categories": [
         "Main Course",
         "Chicken",
@@ -335,6 +342,7 @@
       "prepTime": 10,
       "cookTime": 30,
       "servings": 4,
+      "estimatedCost": 15,
       "categories": [
         "Main Course",
         "Chicken",
@@ -376,6 +384,7 @@
       "prepTime": 15,
       "cookTime": 45,
       "servings": 4,
+      "estimatedCost": 5,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -478,6 +487,7 @@
       "prepTime": 20,
       "cookTime": 15,
       "servings": 4,
+      "estimatedCost": 31,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -555,6 +565,7 @@
       "prepTime": 5,
       "cookTime": 10,
       "servings": 4,
+      "estimatedCost": 6,
       "categories": [
         "Main Course",
         "Asian",
@@ -601,6 +612,7 @@
       "prepTime": 15,
       "cookTime": 25,
       "servings": 6,
+      "estimatedCost": 14,
       "categories": [
         "Main Course",
         "Seafood",
@@ -671,6 +683,7 @@
       "prepTime": 65,
       "cookTime": 25,
       "servings": 24,
+      "estimatedCost": 14,
       "categories": [
         "Dessert"
       ],
@@ -770,6 +783,7 @@
       "prepTime": 10,
       "cookTime": 10,
       "servings": 24,
+      "estimatedCost": 8,
       "categories": [
         "Dessert",
         "Quick Meals",
@@ -821,6 +835,7 @@
       "prepTime": 20,
       "cookTime": 20,
       "servings": 4,
+      "estimatedCost": 10,
       "categories": [
         "Main Course",
         "Vegetarian",
@@ -886,6 +901,7 @@
       "prepTime": 45,
       "cookTime": 20,
       "servings": 7,
+      "estimatedCost": 3,
       "categories": [
         "Dessert",
         "Vegetarian",
@@ -914,6 +930,7 @@
       "prepTime": 30,
       "cookTime": 30,
       "servings": 8,
+      "estimatedCost": 3,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -943,6 +960,7 @@
       "prepTime": 25,
       "cookTime": 6,
       "servings": 36,
+      "estimatedCost": 2,
       "categories": [
         "Dessert"
       ],
@@ -1000,6 +1018,7 @@
       "prepTime": 30,
       "cookTime": 30,
       "servings": 48,
+      "estimatedCost": 16,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -1042,9 +1061,9 @@
           "for": "sugar"
         },
         {
-          "id": "19352066114",
+          "id": "10311314",
           "qty": 1,
-          "name": "Great Value Whole Wheat Flour, 5 lb",
+          "name": "Gold Medal Whole Wheat Flour, 5 lb",
           "for": "whole wheat flour"
         }
       ],
@@ -1059,6 +1078,7 @@
       "prepTime": 10,
       "cookTime": 15,
       "servings": 8,
+      "estimatedCost": 8,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -1099,6 +1119,7 @@
       "prepTime": 15,
       "cookTime": 15,
       "servings": 3,
+      "estimatedCost": 7,
       "categories": [
         "Main Course",
         "Chicken",
@@ -1145,6 +1166,7 @@
       "prepTime": 30,
       "cookTime": 150,
       "servings": 8,
+      "estimatedCost": 15,
       "categories": [
         "Main Course",
         "Chicken",
@@ -1204,6 +1226,7 @@
       "prepTime": 5,
       "cookTime": 30,
       "servings": 6,
+      "estimatedCost": 8,
       "categories": [
         "Main Course",
         "Chicken",
@@ -1317,6 +1340,7 @@
       "prepTime": 15,
       "cookTime": 15,
       "servings": 36,
+      "estimatedCost": 4,
       "categories": [
         "Dessert",
         "Budget Friendly"
@@ -1385,6 +1409,7 @@
       "prepTime": 15,
       "cookTime": 60,
       "servings": 8,
+      "estimatedCost": 19,
       "categories": [
         "Dessert",
         "American"
@@ -1467,6 +1492,7 @@
       "prepTime": 10,
       "cookTime": 180,
       "servings": 6,
+      "estimatedCost": 22,
       "categories": [
         "Main Course",
         "Beef",
@@ -1490,9 +1516,9 @@
           "for": "carrots"
         },
         {
-          "id": "44391014",
+          "id": "874892530",
           "qty": 1,
-          "name": "Grobbel's Corned Beef Brisket Point, 3-4.2 lb",
+          "name": "Colorado Premium Fresh Corned Beef Brisket Point, 2-4.2 lb",
           "for": "corned beef"
         },
         {
@@ -1513,6 +1539,7 @@
       "prepTime": 20,
       "cookTime": 5,
       "servings": 18,
+      "estimatedCost": 14,
       "categories": [
         "Dessert",
         "Snack",
@@ -1573,6 +1600,7 @@
       "prepTime": 25,
       "cookTime": 60,
       "servings": 5,
+      "estimatedCost": 13,
       "categories": [
         "Main Course",
         "Beef",
@@ -1649,6 +1677,7 @@
       "prepTime": 20,
       "cookTime": 30,
       "servings": 12,
+      "estimatedCost": 25,
       "categories": [
         "Breakfast",
         "Vegetarian",
@@ -1720,6 +1749,7 @@
       "prepTime": 5,
       "cookTime": 20,
       "servings": 6,
+      "estimatedCost": 7,
       "categories": [
         "Side Dish",
         "Comfort Food",
@@ -1760,6 +1790,7 @@
       "prepTime": 10,
       "cookTime": 10,
       "servings": 6,
+      "estimatedCost": 8,
       "categories": [
         "Main Course",
         "Chicken",
@@ -1813,6 +1844,7 @@
       "prepTime": 90,
       "cookTime": 30,
       "servings": 24,
+      "estimatedCost": 10,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -1916,6 +1948,7 @@
       "prepTime": 5,
       "cookTime": 15,
       "servings": 2,
+      "estimatedCost": 41,
       "categories": [
         "Main Course",
         "Low Carb",
@@ -1928,6 +1961,86 @@
         "Ground Turkey",
         "One Pan"
       ],
+      "walmart": [
+        {
+          "id": "535864229",
+          "qty": 1,
+          "name": "Great Value Avocado Oil, 25.5 fl oz",
+          "for": "avocado oil (optional, any oil works)"
+        },
+        {
+          "id": "826479176",
+          "qty": 1,
+          "name": "Jennie-O Lean Ground Turkey 93/7, 16 oz",
+          "for": "ground turkey"
+        },
+        {
+          "id": "16785076",
+          "qty": 1,
+          "name": "Marketside Tri-Color Cole Slaw, 16 oz",
+          "for": "coleslaw mix"
+        },
+        {
+          "id": "10315653",
+          "qty": 1,
+          "name": "Great Value Naturally Brewed Soy Sauce, 15 fl oz",
+          "for": "soy sauce"
+        },
+        {
+          "id": "182770435",
+          "qty": 1,
+          "name": "Roland Sriracha Chili Sauce, 17 oz",
+          "for": "sriracha"
+        },
+        {
+          "id": "20647992",
+          "qty": 1,
+          "name": "Great Value Honey, 12 oz",
+          "for": "honey"
+        },
+        {
+          "id": "177236407",
+          "qty": 1,
+          "name": "Kadoya Pure Sesame Oil, 5.5 oz",
+          "for": "sesame oil"
+        },
+        {
+          "id": "705601418",
+          "qty": 1,
+          "name": "Great Value Onion Powder, 3.25 oz",
+          "for": "onion powder"
+        },
+        {
+          "id": "676979470",
+          "qty": 1,
+          "name": "Great Value Garlic Powder, 3.4 oz",
+          "for": "garlic powder"
+        },
+        {
+          "id": "165382310",
+          "qty": 1,
+          "name": "Great Value Ground Ginger, 1.5 oz",
+          "for": "ground ginger"
+        },
+        {
+          "id": "217612954",
+          "qty": 1,
+          "name": "Great Value Crushed Red Pepper, 1.75 oz",
+          "for": "chili flakes"
+        },
+        {
+          "id": "51259361",
+          "qty": 1,
+          "name": "Fresh Green Onions, 1 Bunch",
+          "for": "green onions"
+        },
+        {
+          "id": "780477258",
+          "qty": 1,
+          "name": "Spice Islands Sesame Seed, 2.2 oz",
+          "for": "sesame seeds"
+        }
+      ],
       "slug": "egg-roll-in-a-bowl",
       "body": "## Ingredients\n- 1 tbsp avocado oil\n- 1 lb ground turkey (or ground beef or pork)\n- 1 (16 oz) bag coleslaw mix\n- 4 tbsp coconut aminos or soy sauce\n- 2 tbsp sriracha, plus more to serve\n- 1 tbsp sugar-free honey (or regular honey)\n- 1 tsp sesame oil\n- 1 tsp onion powder\n- 1 tsp garlic powder\n- 1 tsp ground ginger\n- 1/2 tsp chili flakes\n- Pinch of salt and pepper\n- Green onions and sesame seeds, to top\n\n## Instructions\n1. Heat the avocado oil in a large skillet and cook the ground turkey until golden brown. Season with the onion powder, garlic powder, ginger, chili flakes, salt, and pepper.\n2. Add the coleslaw mix and let it cook down for 1–2 minutes.\n3. Stir in the coconut aminos (or soy sauce), sesame oil, sriracha, and honey.\n4. Top with green onions, sesame seeds, and extra sriracha if you like.\n\n## Notes\nUse coconut aminos instead of soy sauce to keep it gluten free.",
       "totalTime": 20
@@ -1938,6 +2051,7 @@
       "prepTime": 15,
       "cookTime": 15,
       "servings": 4,
+      "estimatedCost": 12,
       "categories": [
         "Main Course",
         "Seafood",
@@ -1983,6 +2097,7 @@
       "prepTime": 5,
       "cookTime": 15,
       "servings": 4,
+      "estimatedCost": 38,
       "categories": [
         "Main Course",
         "Beef",
@@ -2017,6 +2132,7 @@
       "prepTime": 10,
       "cookTime": 35,
       "servings": 4,
+      "estimatedCost": 17,
       "categories": [
         "Main Course",
         "Chicken",
@@ -2132,6 +2248,7 @@
       "prepTime": 20,
       "cookTime": 0,
       "servings": 16,
+      "estimatedCost": 12,
       "categories": [
         "Dessert",
         "Vegetarian",
@@ -2196,6 +2313,7 @@
       "prepTime": 15,
       "cookTime": 30,
       "servings": 8,
+      "estimatedCost": 7,
       "categories": [
         "Dessert",
         "Comfort Food",
@@ -2247,6 +2365,7 @@
       "prepTime": 15,
       "cookTime": 10,
       "servings": 36,
+      "estimatedCost": 29,
       "categories": [
         "Dessert",
         "Budget Friendly"
@@ -2322,6 +2441,7 @@
       "prepTime": 10,
       "cookTime": 20,
       "servings": 4,
+      "estimatedCost": 7,
       "categories": [
         "Main Course",
         "Beef",
@@ -2376,6 +2496,7 @@
       "prepTime": 15,
       "cookTime": 20,
       "servings": 6,
+      "estimatedCost": 20,
       "categories": [
         "Main Course",
         "Beef",
@@ -2470,6 +2591,7 @@
       "prepTime": 20,
       "cookTime": 5,
       "servings": 4,
+      "estimatedCost": 7,
       "categories": [
         "Side Dish",
         "Pasta",
@@ -2510,6 +2632,7 @@
       "prepTime": 90,
       "cookTime": 180,
       "servings": 48,
+      "estimatedCost": 9,
       "categories": [
         "Main Course",
         "Vegetarian",
@@ -2570,6 +2693,7 @@
       "prepTime": 10,
       "cookTime": 15,
       "servings": 6,
+      "estimatedCost": 20,
       "categories": [
         "Main Course",
         "Chicken",
@@ -2648,6 +2772,7 @@
       "prepTime": 15,
       "cookTime": 8,
       "servings": 36,
+      "estimatedCost": 10,
       "categories": [
         "Dessert"
       ],
@@ -2716,6 +2841,7 @@
       "prepTime": 60,
       "cookTime": 35,
       "servings": 36,
+      "estimatedCost": 21,
       "categories": [
         "Dessert"
       ],
@@ -2778,6 +2904,7 @@
       "prepTime": 5,
       "cookTime": 15,
       "servings": 4,
+      "estimatedCost": 23,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -2831,6 +2958,7 @@
       "prepTime": 15,
       "cookTime": 30,
       "servings": 10,
+      "estimatedCost": 17,
       "categories": [
         "Main Course",
         "Pasta",
@@ -2909,6 +3037,7 @@
       "prepTime": 15,
       "cookTime": 55,
       "servings": 6,
+      "estimatedCost": 14,
       "categories": [
         "Main Course",
         "Beef",
@@ -2962,6 +3091,7 @@
       "prepTime": 10,
       "cookTime": 10,
       "servings": 24,
+      "estimatedCost": 2,
       "categories": [
         "Dessert",
         "Quick Meals",
@@ -3016,6 +3146,7 @@
       "prepTime": 10,
       "cookTime": 15,
       "servings": 8,
+      "estimatedCost": 3,
       "categories": [
         "Dessert",
         "Vegetarian",
@@ -3116,6 +3247,7 @@
       "prepTime": 10,
       "cookTime": 35,
       "servings": 4,
+      "estimatedCost": 15,
       "categories": [
         "Main Course",
         "Chicken",
@@ -3180,6 +3312,7 @@
       "prepTime": 30,
       "cookTime": 15,
       "servings": 24,
+      "estimatedCost": 7,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -3232,6 +3365,7 @@
       "prepTime": 15,
       "cookTime": 60,
       "servings": 10,
+      "estimatedCost": 9,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -3246,6 +3380,26 @@
         "Dutch Oven"
       ],
       "recipeSource": "https://www.theclevercarrot.com/2013/03/no-knead-artisan-bread/",
+      "walmart": [
+        {
+          "id": "453570042",
+          "qty": 1,
+          "name": "Great Value Unbleached Bread Flour, 5 lb",
+          "for": "bread flour"
+        },
+        {
+          "id": "13448682",
+          "qty": 1,
+          "name": "Fleischmann's RapidRise Instant Yeast, 3 Count",
+          "for": "instant yeast"
+        },
+        {
+          "id": "571531674",
+          "qty": 1,
+          "name": "Great Value Fine Sea Salt, 17.6 oz",
+          "for": "fine sea salt"
+        }
+      ],
       "slug": "no-knead-artisan-bread",
       "body": "## Ingredients\n- 390 g (3 cups) bread flour (not all-purpose), plus more for dusting\n- 1/4 tsp instant yeast\n- 1 1/4 tsp fine sea salt\n- 320 g (about 1 1/3 cups) water\n\n## Instructions\n1. In a large bowl, stir together the flour, yeast, salt, and water until a rough dough forms. If it seems very dry, add a little more water.\n2. Move the dough to an oiled container and cover loosely with plastic wrap. Let it rise at room temperature (about 70°F) for 14 hours or overnight, until puffed up to about 1 1/2 to 2 times its size.\n3. Lightly flour a sheet of parchment paper and set the dough on it. Fold the dough in half, then in half again.\n4. Shape it into a ball by tucking the sides underneath, and set it seam side down on the parchment. Cover and let it rest until puffy but not fully risen, 30 minutes to 2 hours depending on how warm your kitchen is.\n5. Preheat the oven to 500°F with a 6-quart Dutch oven inside for 20 minutes. Take the pot out, slide your hand under the parchment, and flip the dough into the pot so the seam faces up. Cover with the lid.\n6. Put the pot in the oven and lower the temperature to 400°F. Bake covered for 40 minutes, then uncover and bake 15–20 minutes more, until golden brown.\n7. Check that it's cooked through: tip the loaf on its side and push a thermometer into the bottom. It should read 200–205°F. If not, put it back in (extra time is fine; put the lid back on if the top is browning too fast).\n8. Cool on a wire rack for at least 1 hour. It should feel light and sound hollow when you knock on the bottom. Cutting it too soon makes the crumb gummy.\n\n## Notes\nPlan ahead: the dough needs about 14 hours to rise, plus up to 2 more hours after shaping. Mix it after dinner and bake the next day.\n\nAdapted by The Clever Carrot from Jim Lahey's no-knead bread.\n\n## Tips\n- If the dough isn't puffy and bubbly after the first rise, put it in the microwave with the light on and the door cracked. The warmth from the bulb gives the yeast a boost in a chilly kitchen.\n- Great for sandwiches, crostini, and soaking up sauces.",
       "totalTime": 75
@@ -3255,15 +3409,15 @@
       "description": "A big-batch, old-fashioned cinnamon oatmeal cookie made with buttermilk.",
       "prepTime": 20,
       "cookTime": 10,
-      "servings": 96,
+      "servings": 48,
+      "estimatedCost": 7,
       "categories": [
         "Dessert",
         "Budget Friendly"
       ],
       "tags": [
         "Mission Friend",
-        "Cookies",
-        "Big Batch"
+        "Cookies"
       ],
       "walmart": [
         {
@@ -3316,7 +3470,7 @@
         }
       ],
       "slug": "oatmeal-cookies",
-      "body": "## Ingredients\n- 4 cups brown sugar\n- 2 cups butter, softened\n- 1 cup buttermilk\n- 2 tsp vanilla\n- 4 cups flour\n- 2 tsp salt\n- 2 tsp baking soda\n- 4 heaping tsp cinnamon\n- 8 cups old-fashioned oats\n\n## Instructions\n1. Preheat the oven to 375°F.\n2. Cream the butter and brown sugar together until smooth, then mix in the buttermilk and vanilla.\n3. In a separate bowl, whisk the flour, salt, baking soda, and cinnamon. Add to the wet mixture and stir until combined.\n4. Stir in the oats.\n5. Drop rounded spoonfuls onto a baking sheet and bake for 10 minutes.\n\n## Notes\nShared by a friend from my mission.\n\nThe original family recipe card lists only the ingredients and \"Bake at 375 for 10 minutes.\" The mixing steps above are the standard method for this kind of cookie.\n\n## Tips\n- This makes a *lot* of cookies. Halve everything for a normal-sized batch.",
+      "body": "## Ingredients\n- 2 cups brown sugar\n- 1 cup butter, softened\n- 1/2 cup buttermilk\n- 1 tsp vanilla\n- 2 cups flour\n- 1 tsp salt\n- 1 tsp baking soda\n- 2 heaping tsp cinnamon\n- 4 cups old-fashioned oats\n\n## Instructions\n1. Preheat the oven to 375°F.\n2. Cream the butter and brown sugar together until smooth, then mix in the buttermilk and vanilla.\n3. In a separate bowl, whisk the flour, salt, baking soda, and cinnamon. Add to the wet mixture and stir until combined.\n4. Stir in the oats.\n5. Drop rounded spoonfuls onto a baking sheet and bake for 10 minutes.\n\n## Notes\nShared by a friend from my mission.\n\nThe original family recipe card lists only the ingredients and \"Bake at 375 for 10 minutes.\" The mixing steps above are the standard method for this kind of cookie.\n\n## Tips\n- The original family card is double this (4 cups brown sugar, 8 cups oats, about 8 dozen cookies). Double everything for a big batch.",
       "totalTime": 30
     },
     {
@@ -3428,6 +3582,7 @@
       "prepTime": 15,
       "cookTime": 15,
       "servings": 18,
+      "estimatedCost": 6,
       "categories": [
         "Breakfast",
         "Side Dish",
@@ -3480,6 +3635,7 @@
       "prepTime": 5,
       "cookTime": 0,
       "servings": 2,
+      "estimatedCost": 5,
       "categories": [
         "Dessert",
         "Vegetarian",
@@ -3514,6 +3670,7 @@
       "prepTime": 45,
       "cookTime": 60,
       "servings": 8,
+      "estimatedCost": 13,
       "categories": [
         "Dessert",
         "American"
@@ -3584,6 +3741,7 @@
       "prepTime": 20,
       "cookTime": 48,
       "servings": 24,
+      "estimatedCost": 13,
       "categories": [
         "Dessert"
       ],
@@ -3641,6 +3799,7 @@
       "prepTime": 5,
       "cookTime": 25,
       "servings": 4,
+      "estimatedCost": 12,
       "categories": [
         "Breakfast",
         "Vegetarian",
@@ -3687,6 +3846,7 @@
       "prepTime": 15,
       "cookTime": 60,
       "servings": 8,
+      "estimatedCost": 27,
       "categories": [
         "Dessert",
         "American"
@@ -3770,6 +3930,7 @@
       "prepTime": 20,
       "cookTime": 35,
       "servings": 6,
+      "estimatedCost": 13,
       "categories": [
         "Breakfast",
         "Pork",
@@ -3816,10 +3977,10 @@
           "for": "milk"
         },
         {
-          "id": "14140837",
+          "id": "278655658",
           "qty": 1,
-          "name": "Stouffer's Spinach Souffle, 12 oz (Frozen)",
-          "for": "spinach souffle"
+          "name": "Birds Eye Creamy Spinach Bake, 13 oz (Frozen)",
+          "for": "spinach souffle (creamed spinach)"
         },
         {
           "id": "839181576",
@@ -3839,6 +4000,7 @@
       "prepTime": 15,
       "cookTime": 15,
       "servings": 32,
+      "estimatedCost": 12,
       "categories": [
         "Snack",
         "Vegetarian",
@@ -3898,6 +4060,7 @@
       "prepTime": 10,
       "cookTime": 5,
       "servings": 24,
+      "estimatedCost": 10,
       "categories": [
         "Dessert",
         "Snack",
@@ -3939,6 +4102,7 @@
       "prepTime": 15,
       "cookTime": 0,
       "servings": 6,
+      "estimatedCost": 2,
       "categories": [
         "Snack",
         "Mexican",
@@ -3992,6 +4156,7 @@
       "prepTime": 15,
       "cookTime": 25,
       "servings": 8,
+      "estimatedCost": 16,
       "categories": [
         "Side Dish",
         "Pork",
@@ -4043,6 +4208,7 @@
       "prepTime": 10,
       "cookTime": 240,
       "servings": 6,
+      "estimatedCost": 16,
       "categories": [
         "Main Course",
         "Chicken",
@@ -4109,6 +4275,7 @@
       "prepTime": 45,
       "cookTime": 12,
       "servings": 24,
+      "estimatedCost": 6,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -4175,6 +4342,7 @@
       "prepTime": 25,
       "cookTime": 60,
       "servings": 6,
+      "estimatedCost": 44,
       "categories": [
         "Main Course",
         "Beef",
@@ -4257,6 +4425,7 @@
       "prepTime": 10,
       "cookTime": 20,
       "servings": 8,
+      "estimatedCost": 14,
       "categories": [
         "Main Course",
         "Pork",
@@ -4415,6 +4584,7 @@
       "prepTime": 15,
       "cookTime": 10,
       "servings": 36,
+      "estimatedCost": 11,
       "categories": [
         "Dessert"
       ],
@@ -4489,6 +4659,7 @@
       "prepTime": 15,
       "cookTime": 5,
       "servings": 8,
+      "estimatedCost": 10,
       "categories": [
         "Side Dish",
         "Dessert",
@@ -4548,6 +4719,7 @@
       "prepTime": 15,
       "cookTime": 12,
       "servings": 36,
+      "estimatedCost": 18,
       "categories": [
         "Dessert"
       ],
@@ -4628,6 +4800,7 @@
       "prepTime": 30,
       "cookTime": 30,
       "servings": 48,
+      "estimatedCost": 16,
       "categories": [
         "Side Dish",
         "Vegetarian",
@@ -4676,9 +4849,9 @@
           "for": "white flour"
         },
         {
-          "id": "19352066114",
+          "id": "10311314",
           "qty": 1,
-          "name": "Great Value Whole Wheat Flour, 5 lb",
+          "name": "Gold Medal Whole Wheat Flour, 5 lb",
           "for": "whole wheat flour"
         }
       ],
@@ -4693,6 +4866,7 @@
       "prepTime": 10,
       "cookTime": 30,
       "servings": 8,
+      "estimatedCost": 12,
       "categories": [
         "Side Dish",
         "Comfort Food",
@@ -4738,6 +4912,7 @@
       "prepTime": 15,
       "cookTime": 45,
       "servings": 12,
+      "estimatedCost": 12,
       "categories": [
         "Side Dish",
         "Vegetarian",

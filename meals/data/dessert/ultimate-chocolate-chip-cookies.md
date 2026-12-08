@@ -4,6 +4,7 @@ description: "Butter-flavor Crisco chocolate chip cookies with pecans: chewy or 
 prepTime: 15
 cookTime: 10
 servings: 36
+estimatedCost: 11
 categories:
   - Dessert
 tags:

@@ -4,6 +4,7 @@ description: Crusty Dutch oven bread from four ingredients. Stir it together at 
 prepTime: 15
 cookTime: 60
 servings: 10
+estimatedCost: 9
 categories:
   - Side Dish
   - Vegetarian
@@ -16,6 +17,10 @@ tags:
   - Overnight
   - Dutch Oven
 recipeSource: https://www.theclevercarrot.com/2013/03/no-knead-artisan-bread/
+walmart:
+  - 453570042 | 1 | Great Value Unbleached Bread Flour, 5 lb | bread flour
+  - 13448682 | 1 | Fleischmann's RapidRise Instant Yeast, 3 Count | instant yeast
+  - 571531674 | 1 | Great Value Fine Sea Salt, 17.6 oz | fine sea salt
 ---
 
 ## Ingredients

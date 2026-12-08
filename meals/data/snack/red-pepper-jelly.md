@@ -4,6 +4,7 @@ description: "Sweet-hot red bell pepper jelly."
 prepTime: 15
 cookTime: 15
 servings: 32
+estimatedCost: 12
 categories:
   - Snack
   - Vegetarian

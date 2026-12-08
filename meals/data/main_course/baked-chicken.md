@@ -4,6 +4,7 @@ description: Juicy chicken breasts seasoned with a Grill Mates packet and baked 
 prepTime: 5
 cookTime: 20
 servings: 4
+estimatedCost: 15
 categories:
   - Main Course
   - Chicken

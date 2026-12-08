@@ -4,6 +4,7 @@ description: "Simple light batter for golden fried cod."
 prepTime: 15
 cookTime: 15
 servings: 4
+estimatedCost: 12
 categories:
   - Main Course
   - Seafood

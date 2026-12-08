@@ -4,6 +4,7 @@ description: "Buttery mashed sweet potatoes under a crisp brown sugar–pecan cr
 prepTime: 15
 cookTime: 45
 servings: 12
+estimatedCost: 12
 categories:
   - Side Dish
   - Vegetarian

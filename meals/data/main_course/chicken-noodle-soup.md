@@ -4,6 +4,7 @@ description: "Slow-simmered chicken soup with carrots, celery, and Grandma's hom
 prepTime: 30
 cookTime: 150
 servings: 8
+estimatedCost: 15
 categories:
   - Main Course
   - Chicken

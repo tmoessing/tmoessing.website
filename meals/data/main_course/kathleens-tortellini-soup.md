@@ -4,6 +4,7 @@ description: "Tomato-broth soup loaded with vegetables, herbs, and cheese tortel
 prepTime: 15
 cookTime: 30
 servings: 10
+estimatedCost: 17
 categories:
   - Main Course
   - Pasta

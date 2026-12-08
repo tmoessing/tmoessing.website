@@ -4,6 +4,7 @@ description: "Rinsed sauerkraut fried with bacon, golden onions, and caraway."
 prepTime: 15
 cookTime: 25
 servings: 8
+estimatedCost: 16
 categories:
   - Side Dish
   - Pork
