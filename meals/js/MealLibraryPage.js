@@ -42,7 +42,7 @@ export class MealLibraryPage {
     this.query = "";
     this.onlyGrandma = false; // "Grandma's" toggle: show only Grandma's recipes
     this.showTry = false; // "Show Want to Try" toggle
-    this.sortKey = "alpha";
+    this.sortKey = "time"; // matches the selected option in meal-library/index.html
     this.view = readStoredView();
     this.bySlug = {};
   }

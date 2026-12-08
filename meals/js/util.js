@@ -74,12 +74,24 @@ export function placeholderDataURI(meal) {
 
 /* ---------- sorting ---------- */
 
-/** Return a new, sorted array. key: alpha | time | cost | servings. */
+/**
+ * Return a new, sorted array. key: time (total) | prep | alpha | cost | servings.
+ * Time sorts put recipes with no time listed last; ties fall back to A–Z.
+ */
 export function sortMeals(meals, key) {
   const arr = [...meals];
+  const byTitle = (a, b) => String(a.title).localeCompare(String(b.title));
+  const byMinutes = (get) => (a, b) => {
+    const x = get(a) || Infinity;
+    const y = get(b) || Infinity;
+    return x === y ? byTitle(a, b) : x - y;
+  };
   switch (key) {
     case "time":
-      arr.sort((a, b) => totalMinutes(a) - totalMinutes(b));
+      arr.sort(byMinutes(totalMinutes));
+      break;
+    case "prep":
+      arr.sort(byMinutes((m) => num(m.prepTime)));
       break;
     case "cost":
       arr.sort((a, b) => num(a.estimatedCost) - num(b.estimatedCost));
