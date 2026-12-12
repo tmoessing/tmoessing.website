@@ -82,7 +82,12 @@ body.dark-mode .skill-tag.tag-chip {
 }
 body.dark-mode :is(a, button).skill-tag.tag-chip:hover,
 body.dark-mode :is(a, button).skill-tag.tag-chip:focus-visible,
-body.dark-mode :is(a, button).skill-tag.tag-chip.is-active { color: #0f172a; }
+body.dark-mode :is(a, button).skill-tag.tag-chip.is-active {
+  /* Restate the solid fill: the dark tint rule above has equal specificity and would win */
+  background: var(--tag-text);
+  border-color: var(--tag-text);
+  color: #0f172a;
+}
 
 @media (prefers-color-scheme: dark) {
   body:not(.light-mode) .skill-tag.tag-chip {
@@ -92,7 +97,11 @@ body.dark-mode :is(a, button).skill-tag.tag-chip.is-active { color: #0f172a; }
   }
   body:not(.light-mode) :is(a, button).skill-tag.tag-chip:hover,
   body:not(.light-mode) :is(a, button).skill-tag.tag-chip:focus-visible,
-  body:not(.light-mode) :is(a, button).skill-tag.tag-chip.is-active { color: #0f172a; }
+  body:not(.light-mode) :is(a, button).skill-tag.tag-chip.is-active {
+    background: var(--tag-text);
+    border-color: var(--tag-text);
+    color: #0f172a;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
