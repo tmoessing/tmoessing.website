@@ -112,3 +112,6 @@ body.dark-mode .social-link.kattis { border-color: #3b8fd9; color: #5aa9ec; }
   gap: var(--spacing-xs); 
   width: 100%;
 }
+
+/* Personal mode hides the work links (resume, email, LinkedIn, technical profiles, ORCID). */
+body[data-profile-mode="personal"] .professional-link { display: none !important; }
