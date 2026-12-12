@@ -314,6 +314,8 @@ export class Renderer {
         const slug = this.parser.slugify(project.title);
         card.className = project.image ? 'card has-image project-card' : 'card project-card';
         card.id = `card-${slug}`;
+        // Short name for the card's shareable link, '#/personal/creations/<slug>'
+        card.dataset.cardSlug = project.slug || slug;
 
         let statusHTML = '';
         if (project.status) {

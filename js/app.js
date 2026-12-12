@@ -121,17 +121,33 @@ export function initApp() {
     window.isCreationsHash = (hash) =>
         hash === '#/personal/creations' || hash.startsWith('#/personal/creations/') || hash === '#/personal/personal-projects';
 
-    window.scrollToThreadsIfRequested = (hash) => {
-        if (!hash.startsWith('#/personal/creations/threads')) return;
-        const target = document.getElementById('threads-section');
+    // '#/personal/creations/threads' jumps to the Threads posts; '#/personal/creations/<slug>'
+    // jumps to that project's card and makes it glow, so every build has a shareable link.
+    // <slug> is the project's `slug:` field, or else its slugified title.
+    window.scrollToCreationIfRequested = (hash) => {
+        const match = hash.match(/^#\/personal\/creations\/([\w-]+)/);
+        if (!match) return;
+        const section = document.getElementById('projects-section-personal');
+        const target = match[1] === 'threads'
+            ? document.getElementById('threads-section')
+            // Professional projects also render on the Professional page with the same id, so stay inside Creations.
+            : section?.querySelector(`[data-card-slug="${match[1]}"], #card-${match[1]}`);
+        if (!target) return;
         // Wait a frame so the view is visible (and switchView's scroll-to-top has started) first.
-        if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+        requestAnimationFrame(() => {
+            target.scrollIntoView({ behavior: 'smooth', block: match[1] === 'threads' ? 'start' : 'center' });
+            if (match[1] !== 'threads') {
+                target.classList.remove('highlight-card');
+                void target.offsetWidth; // restart the glow if the same card is linked again
+                target.classList.add('highlight-card');
+            }
+        });
     };
 
     const showCreations = (hash) => {
         window.switchView('library', false);
         window.switchPersonalView('creations', false);
-        window.scrollToThreadsIfRequested(hash);
+        window.scrollToCreationIfRequested(hash);
     };
 
     const showPicks = (hash) => {
