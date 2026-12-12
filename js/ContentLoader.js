@@ -452,8 +452,8 @@ export class ContentLoader {
             const hash = window.location.hash;
             if (window.isCreationsHash?.(hash)) {
                 window.switchPersonalView('creations', false);
-                // The Threads section did not exist yet when the router first ran.
-                window.scrollToThreadsIfRequested?.(hash);
+                // The project cards and Threads section did not exist yet when the router first ran.
+                window.scrollToCreationIfRequested?.(hash);
             } else if (hash.startsWith('#/personal')) {
                 window.switchPersonalView('picks', false);
                 if (typeof window.pickTagFromHash === 'function') jumpToPicks(window.pickTagFromHash(hash));
