@@ -18,3 +18,14 @@ slug: new-year-countdown
 analytics: new-year-countdown
 tags: JavaScript, HTML, CSS, Web App, Time Zones
 dates: December 2026
+
+### We Should Hang Out
+
+image: assets/personal_projects/we_should_hang_out.svg
+description: An app idea I have, inspired by Con Bro Chill's song "We Should Hang Out." College is supposed to be the most social time of your life, but between classes, work and our phones it's weirdly hard to meet anyone new. So the idea is to meet people through the stuff you already love: pitch a hang (tennis at 5, intramural sign-ups, a Saturday hike), rally a crew of verified students, and actually go. It works a bit like a dating app, except it's for meeting people, period: teammates, friends, a whole crew, and maybe someone you'd ask on a date. Hangs are groups of 3+ so it's never a weird one-on-one. More people, more chances. There's a demo and a waitlist on the site.
+link: https://weshouldhangout.com/
+slug: we-should-hang-out
+analytics: we-should-hang-out
+status: in-development
+tags: App Idea, Web App, Social, College
+dates: December 2026
