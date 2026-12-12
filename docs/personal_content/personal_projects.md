@@ -26,6 +26,6 @@ description: An app idea I have, inspired by Con Bro Chill's song "We Should Han
 link: https://weshouldhangout.com/
 slug: we-should-hang-out
 analytics: we-should-hang-out
-status: in-development
+status: Validation Phase
 tags: App Idea, Web App, Social, College
 dates: December 2026
