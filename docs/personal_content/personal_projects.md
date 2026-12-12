@@ -18,3 +18,13 @@ slug: new-year-countdown
 analytics: new-year-countdown
 tags: JavaScript, HTML, CSS, Web App, Time Zones
 dates: December 2026
+
+### We Should Hang Out
+
+description: An app idea I have. Everyone has said "we should hang out sometime" and then never actually done it. We Should Hang Out is about closing that gap: turning that half-promise into a real plan, so the people you care about don't slip away just because nobody picked a day. It's still early, but I'm excited to see where it goes.
+link: https://weshouldhangout.com/
+slug: we-should-hang-out
+analytics: we-should-hang-out
+status: in-development
+tags: App Idea, Friendship, Social
+dates: December 2026
