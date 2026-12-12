@@ -12,7 +12,7 @@
   overflow-y: auto; /* Fallback for very small screens */
 }
 .sidebar-profile { text-align: center; margin-bottom: var(--spacing-sm); }
-.menu-toggle, .mobile-core-links { display: none; }
+.menu-toggle, .mobile-core-links, .mobile-mode-toggle { display: none; }
 .profile-photo { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; border: 2px solid var(--border-color); margin-bottom: var(--spacing-xs); }
 .profile-name { font-size: 0.9rem; font-weight: 700; margin-bottom: 0; }
 .profile-title { 
