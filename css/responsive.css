@@ -263,6 +263,7 @@
     position: sticky;
     top: calc(-1 * var(--spacing-md));
     margin: calc(-1 * var(--spacing-md)) calc(-1 * var(--spacing-md)) 0;
+    width: calc(100% + 2 * var(--spacing-md)); /* grow into both negative margins, not just shift left */
     padding: var(--spacing-md);
     background: var(--card-bg);
     border-bottom: 1px solid var(--border-color);
