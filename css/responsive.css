@@ -124,8 +124,10 @@
     align-items: center;
     gap: var(--spacing-md);
     text-align: left;
+    min-width: 0; /* let the text wrap so the mode switch and hamburger always fit */
   }
-  .profile-photo { width: 48px; height: 48px; margin-bottom: 0; }
+  .profile-photo { width: 48px; height: 48px; margin-bottom: 0; flex-shrink: 0; }
+  .sidebar-profile-content > div { min-width: 0; }
   .profile-name { font-size: 1.1rem; }
   .profile-title { font-size: 0.6rem; text-align: left; padding: 0; }
   
@@ -177,6 +179,64 @@
   body[data-profile-mode="personal"] .mobile-action-link.professional-action { display: none; }
   body[data-profile-mode="personal"] .mobile-action-link.personal-action { display: flex; }
   
+  /* Professional/Personal quick switch beside the hamburger: one tap, no menu needed */
+  .mobile-top-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    margin-left: 8px;
+  }
+  .mobile-mode-toggle {
+    display: flex;
+    position: relative;
+    height: 40px;
+    padding: 3px;
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    isolation: isolate;
+  }
+  .mobile-mode-thumb {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 36px;
+    height: calc(100% - 6px);
+    background: var(--primary-blue);
+    border-radius: calc(var(--radius-md) - 3px);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: -1;
+  }
+  body[data-profile-mode="personal"] .mobile-mode-thumb { transform: translateX(36px); }
+  .mobile-mode-btn {
+    width: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: calc(var(--radius-md) - 3px);
+    color: var(--text-secondary);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .mobile-mode-btn .icon { width: 18px; height: 18px; }
+  body:not([data-profile-mode="personal"]) .mobile-mode-btn.professional,
+  body[data-profile-mode="personal"] .mobile-mode-btn.personal { color: white; }
+  @media (prefers-reduced-motion: reduce) {
+    .mobile-mode-thumb { transition: none; }
+  }
+  /* Smallest phones (~320px): tighten the profile row so everything fits */
+  @media (max-width: 360px) {
+    .sidebar-profile-content { gap: var(--spacing-sm); }
+    .profile-photo { width: 40px; height: 40px; }
+    .profile-name { font-size: 0.95rem; }
+    .profile-title span { white-space: normal; }
+    .mobile-top-actions { gap: 6px; margin-left: 6px; }
+  }
+
   /* Hamburger button */
   .menu-toggle {
     display: flex;

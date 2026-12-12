@@ -8,11 +8,23 @@
                         </div>
                     </div>
                     
-                    <button class="menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
+                    <div class="mobile-top-actions">
+                        <div class="mobile-mode-toggle" role="group" aria-label="Switch between Professional and Personal">
+                            <span class="mobile-mode-thumb" aria-hidden="true"></span>
+                            <button type="button" class="mobile-mode-btn professional" onclick="switchView('resume')" aria-label="Professional" title="Professional">
+                                <svg class="icon icon-stroke" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.25 14.15v4.25c0 .621-.504 1.125-1.125 1.125H4.875c-.621 0-1.125-.504-1.125-1.125v-4.25m16.5 0a2.25 2.25 0 0 0-2.25-2.25H5.25a2.25 2.25 0 0 0-2.25 2.25m16.5 0V9.45c0-.621-.504-1.125-1.125-1.125h-13.5c-.621 0-1.125.504-1.125 1.125v4.7M10.5 8.25V4.875c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V8.25" /></svg>
+                            </button>
+                            <button type="button" class="mobile-mode-btn personal" onclick="switchView('library')" aria-label="Personal" title="Personal">
+                                <svg class="icon icon-stroke" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18c-2.305 0-4.408.867-6 2.292m0-14.25v14.25" /></svg>
+                            </button>
+                        </div>
+
+                        <button class="menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
                 </div>
 
                 <div class="mobile-core-links">
